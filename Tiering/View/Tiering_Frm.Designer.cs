@@ -117,6 +117,7 @@
             this.button1.Text = "1号发车";
             this.button1.UseVisualStyleBackColor = true;
             this.button1.Click += new System.EventHandler(this.Button1_Click);
+            this.button1.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button1_MouseDown);
             // 
             // groupBox1
             // 
@@ -190,6 +191,7 @@
             this.button3.Text = "3号发车";
             this.button3.UseVisualStyleBackColor = true;
             this.button3.Click += new System.EventHandler(this.button3_Click_2);
+            this.button3.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button1_MouseDown);
             // 
             // button5
             // 
@@ -204,6 +206,7 @@
             this.button5.Text = "5号发车";
             this.button5.UseVisualStyleBackColor = true;
             this.button5.Click += new System.EventHandler(this.button5_Click);
+            this.button5.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button1_MouseDown);
             // 
             // button4
             // 
@@ -218,6 +221,7 @@
             this.button4.Text = "4号发车";
             this.button4.UseVisualStyleBackColor = true;
             this.button4.Click += new System.EventHandler(this.button4_Click);
+            this.button4.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button1_MouseDown);
             // 
             // button2
             // 
@@ -232,6 +236,7 @@
             this.button2.Text = "2号发车";
             this.button2.UseVisualStyleBackColor = true;
             this.button2.Click += new System.EventHandler(this.button2_Click);
+            this.button2.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button1_MouseDown);
             // 
             // help
             // 
@@ -499,7 +504,7 @@
             this.button18.Name = "button18";
             this.button18.Size = new System.Drawing.Size(150, 36);
             this.button18.TabIndex = 38;
-            this.button18.Text = "入库机台优先FALSE";
+            this.button18.Text = "入库机台优先";
             this.button18.UseVisualStyleBackColor = false;
             this.button18.Click += new System.EventHandler(this.button18_Click);
             // 

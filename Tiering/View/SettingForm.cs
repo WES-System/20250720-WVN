@@ -46,6 +46,7 @@ namespace Tiering
             end2.Text = list[0].end8;
             end3.Text = list[0].end9;
             endOOB.Text = list[0].endOOB;
+            oobmodel.Text = list[0].AGVOOBmodel;
             //kstart1.Text = list[0].KStart1;
             //kstart2.Text = list[0].KStart2;
             //kstart3.Text = list[0].KStart3;
@@ -127,7 +128,11 @@ namespace Tiering
             list[0].endOOB = endOOB.Text;
         }
 
-       
+        private void oobmodel_TextChanged(object sender, EventArgs e)
+        {
+            list[0].AGVOOBmodel = oobmodel.Text;
+        }
+
         #endregion
 
         private void save_Click(object sender, EventArgs e)
@@ -161,6 +166,7 @@ namespace Tiering
             //Tiering_Frm.kstart3 = kstart3.Text;
             //Tiering_Frm.kstart4 = kstart4.Text;
             //Tiering_Frm.kstart5 = kstart5.Text;
+            Tiering_Frm.oobmodel = oobmodel.Text;
             Tiering_Frm.model2 = model2.Text;
         }
         private void button1_Click(object sender, EventArgs e)
@@ -182,5 +188,7 @@ namespace Tiering
         {
 
         }
+
+        
     }
 }
