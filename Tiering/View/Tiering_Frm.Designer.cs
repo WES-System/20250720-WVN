@@ -33,6 +33,7 @@
             this.TB_Log = new System.Windows.Forms.RichTextBox();
             this.button1 = new System.Windows.Forms.Button();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.button7 = new System.Windows.Forms.Button();
             this.button17 = new System.Windows.Forms.Button();
             this.button3 = new System.Windows.Forms.Button();
             this.button5 = new System.Windows.Forms.Button();
@@ -81,7 +82,6 @@
             this.backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
             this.button6 = new System.Windows.Forms.Button();
             this.lab_ShowError = new System.Windows.Forms.Label();
-            this.button7 = new System.Windows.Forms.Button();
             this.groupBox1.SuspendLayout();
             this.groupBox3.SuspendLayout();
             this.groupBox4.SuspendLayout();
@@ -146,9 +146,25 @@
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "手动操作";
             // 
+            // button7
+            // 
+            this.button7.BackColor = System.Drawing.Color.Transparent;
+            this.button7.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.button7.Enabled = false;
+            this.button7.FlatAppearance.BorderSize = 0;
+            this.button7.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.button7.ForeColor = System.Drawing.Color.Black;
+            this.button7.Location = new System.Drawing.Point(9, 240);
+            this.button7.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
+            this.button7.Name = "button7";
+            this.button7.Size = new System.Drawing.Size(205, 41);
+            this.button7.TabIndex = 23;
+            this.button7.Text = "OOB计数清空";
+            this.button7.UseVisualStyleBackColor = false;
+            this.button7.Click += new System.EventHandler(this.button7_Click);
+            // 
             // button17
             // 
-            this.button17.Enabled = false;
             this.button17.FlatAppearance.BorderSize = 0;
             this.button17.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button17.ForeColor = System.Drawing.Color.Black;
@@ -163,7 +179,6 @@
             // 
             // button3
             // 
-            this.button3.Enabled = false;
             this.button3.FlatAppearance.BorderSize = 0;
             this.button3.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button3.ForeColor = System.Drawing.Color.Black;
@@ -178,7 +193,6 @@
             // 
             // button5
             // 
-            this.button5.Enabled = false;
             this.button5.FlatAppearance.BorderSize = 0;
             this.button5.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button5.ForeColor = System.Drawing.Color.Black;
@@ -193,7 +207,6 @@
             // 
             // button4
             // 
-            this.button4.Enabled = false;
             this.button4.FlatAppearance.BorderSize = 0;
             this.button4.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button4.ForeColor = System.Drawing.Color.Black;
@@ -253,7 +266,6 @@
             // 
             // btn5_BackDesk
             // 
-            this.btn5_BackDesk.Enabled = false;
             this.btn5_BackDesk.FlatAppearance.BorderSize = 0;
             this.btn5_BackDesk.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn5_BackDesk.ForeColor = System.Drawing.Color.Black;
@@ -268,7 +280,6 @@
             // 
             // btn4_BackDesk
             // 
-            this.btn4_BackDesk.Enabled = false;
             this.btn4_BackDesk.FlatAppearance.BorderSize = 0;
             this.btn4_BackDesk.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn4_BackDesk.ForeColor = System.Drawing.Color.Black;
@@ -490,7 +501,6 @@
             this.button18.TabIndex = 38;
             this.button18.Text = "入库机台优先FALSE";
             this.button18.UseVisualStyleBackColor = false;
-            this.button18.Visible = false;
             this.button18.Click += new System.EventHandler(this.button18_Click);
             // 
             // groupBox4
@@ -699,23 +709,6 @@
             this.lab_ShowError.Size = new System.Drawing.Size(397, 30);
             this.lab_ShowError.TabIndex = 39;
             this.lab_ShowError.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // button7
-            // 
-            this.button7.BackColor = System.Drawing.Color.Transparent;
-            this.button7.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.button7.Enabled = false;
-            this.button7.FlatAppearance.BorderSize = 0;
-            this.button7.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button7.ForeColor = System.Drawing.Color.Black;
-            this.button7.Location = new System.Drawing.Point(9, 240);
-            this.button7.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
-            this.button7.Name = "button7";
-            this.button7.Size = new System.Drawing.Size(205, 41);
-            this.button7.TabIndex = 23;
-            this.button7.Text = "OOB计数清空";
-            this.button7.UseVisualStyleBackColor = false;
-            this.button7.Click += new System.EventHandler(this.button7_Click);
             // 
             // Tiering_Frm
             // 
