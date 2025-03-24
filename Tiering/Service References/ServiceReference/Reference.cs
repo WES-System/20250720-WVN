@@ -16,6 +16,360 @@ namespace Tiering.ServiceReference {
     [System.ServiceModel.ServiceContractAttribute(Namespace="http://localhost/Tester.WebService/WebService", ConfigurationName="ServiceReference.WebServiceSoap")]
     public interface WebServiceSoap {
         
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetDefectUsnList", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.GetDefectUsnListResponse GetDefectUsnList(Tiering.ServiceReference.GetDefectUsnListRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetDefectUsnList", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.GetDefectUsnListResponse> GetDefectUsnListAsync(Tiering.ServiceReference.GetDefectUsnListRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUsnDefect", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.GetUsnDefectResponse GetUsnDefect(Tiering.ServiceReference.GetUsnDefectRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUsnDefect", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.GetUsnDefectResponse> GetUsnDefectAsync(Tiering.ServiceReference.GetUsnDefectRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/RosaHddMoLinkCRUD", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string RosaHddMoLinkCRUD(string MO, string HDDPPID, string CRUDType);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/RosaHddMoLinkCRUD", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> RosaHddMoLinkCRUDAsync(string MO, string HDDPPID, string CRUDType);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetLastTransactionData", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.GetLastTransactionDataResponse GetLastTransactionData(Tiering.ServiceReference.GetLastTransactionDataRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetLastTransactionData", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.GetLastTransactionDataResponse> GetLastTransactionDataAsync(Tiering.ServiceReference.GetLastTransactionDataRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetLastFixtureId", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.GetLastFixtureIdResponse GetLastFixtureId(Tiering.ServiceReference.GetLastFixtureIdRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetLastFixtureId", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.GetLastFixtureIdResponse> GetLastFixtureIdAsync(Tiering.ServiceReference.GetLastFixtureIdRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUsnRepair", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.GetUsnRepairResponse GetUsnRepair(Tiering.ServiceReference.GetUsnRepairRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUsnRepair", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.GetUsnRepairResponse> GetUsnRepairAsync(Tiering.ServiceReference.GetUsnRepairRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUsnInfoAtStage", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.GetUsnInfoAtStageResponse GetUsnInfoAtStage(Tiering.ServiceReference.GetUsnInfoAtStageRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUsnInfoAtStage", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.GetUsnInfoAtStageResponse> GetUsnInfoAtStageAsync(Tiering.ServiceReference.GetUsnInfoAtStageRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadRfEquTestTime", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string UploadRfEquTestTime(string PlantCode, string UnitSerialNumber, string StageCode, string EquipmentId, string TestStage, string TestStartTime, string TestEndTime, bool TestResult);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadRfEquTestTime", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> UploadRfEquTestTimeAsync(string PlantCode, string UnitSerialNumber, string StageCode, string EquipmentId, string TestStage, string TestStartTime, string TestEndTime, bool TestResult);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetAutoStickLabelPN", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.GetAutoStickLabelPNResponse GetAutoStickLabelPN(Tiering.ServiceReference.GetAutoStickLabelPNRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetAutoStickLabelPN", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.GetAutoStickLabelPNResponse> GetAutoStickLabelPNAsync(Tiering.ServiceReference.GetAutoStickLabelPNRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/RosaSwPoNackRuleCheck", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.RosaSwPoNackRuleCheckResponse RosaSwPoNackRuleCheck(Tiering.ServiceReference.RosaSwPoNackRuleCheckRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/RosaSwPoNackRuleCheck", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.RosaSwPoNackRuleCheckResponse> RosaSwPoNackRuleCheckAsync(Tiering.ServiceReference.RosaSwPoNackRuleCheckRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UpdateEDI860Signal", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.UpdateEDI860SignalResponse UpdateEDI860Signal(Tiering.ServiceReference.UpdateEDI860SignalRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UpdateEDI860Signal", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.UpdateEDI860SignalResponse> UpdateEDI860SignalAsync(Tiering.ServiceReference.UpdateEDI860SignalRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUsnById", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.GetUsnByIdResponse GetUsnById(Tiering.ServiceReference.GetUsnByIdRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUsnById", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.GetUsnByIdResponse> GetUsnByIdAsync(Tiering.ServiceReference.GetUsnByIdRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadPcbLot", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.UploadPcbLotResponse UploadPcbLot(Tiering.ServiceReference.UploadPcbLotRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadPcbLot", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.UploadPcbLotResponse> UploadPcbLotAsync(Tiering.ServiceReference.UploadPcbLotRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadPcbLot With PCB 2D Barcode", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.UploadPcbLotWithPCB2DBarcode1 UploadPcbLot1(Tiering.ServiceReference.UploadPcbLotWithPCB2DBarcode request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadPcbLot With PCB 2D Barcode", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.UploadPcbLotWithPCB2DBarcode1> UploadPcbLot1Async(Tiering.ServiceReference.UploadPcbLotWithPCB2DBarcode request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadPcbLot With 2D Barcode(includ" +
+            "e UnsealDate)", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.UploadPcbLotWith2DBarcodeincludeUnsealDate1 UploadPcbLotBy2DBarcode(Tiering.ServiceReference.UploadPcbLotWith2DBarcodeincludeUnsealDate request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadPcbLot With 2D Barcode(includ" +
+            "e UnsealDate)", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.UploadPcbLotWith2DBarcodeincludeUnsealDate1> UploadPcbLotBy2DBarcodeAsync(Tiering.ServiceReference.UploadPcbLotWith2DBarcodeincludeUnsealDate request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadEngravingResult", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string UploadEngravingResult(string UnitSerialNumber, string StageCode, string UserID, string EngravingResult);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadEngravingResult", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> UploadEngravingResultAsync(string UnitSerialNumber, string StageCode, string UserID, string EngravingResult);
+        
+        // CODEGEN: Parameter 'InfoNameValues' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlArrayItemAttribute'.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadAstroMoInfo", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.UploadAstroMoInfoResponse UploadAstroMoInfo(Tiering.ServiceReference.UploadAstroMoInfoRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadAstroMoInfo", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.UploadAstroMoInfoResponse> UploadAstroMoInfoAsync(Tiering.ServiceReference.UploadAstroMoInfoRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUpnInfoFromView", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.GetUpnInfoFromViewResponse GetUpnInfoFromView(Tiering.ServiceReference.GetUpnInfoFromViewRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUpnInfoFromView", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.GetUpnInfoFromViewResponse> GetUpnInfoFromViewAsync(Tiering.ServiceReference.GetUpnInfoFromViewRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetKeyInfoFromView", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.GetKeyInfoFromViewResponse GetKeyInfoFromView(Tiering.ServiceReference.GetKeyInfoFromViewRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetKeyInfoFromView", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.GetKeyInfoFromViewResponse> GetKeyInfoFromViewAsync(Tiering.ServiceReference.GetKeyInfoFromViewRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadRuninRackStatus", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string UploadRuninRackStatus(string MAC, string StageCode, string RuninRackID);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadRuninRackStatus", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> UploadRuninRackStatusAsync(string MAC, string StageCode, string RuninRackID);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/AllocateAndroidKey", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.AllocateAndroidKeyResponse AllocateAndroidKey(Tiering.ServiceReference.AllocateAndroidKeyRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/AllocateAndroidKey", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.AllocateAndroidKeyResponse> AllocateAndroidKeyAsync(Tiering.ServiceReference.AllocateAndroidKeyRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/CheckEngravingBoradBarcLotNo", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string CheckEngravingBoradBarcLotNo(string StageCode, string Barcode, string LotNo);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/CheckEngravingBoradBarcLotNo", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> CheckEngravingBoradBarcLotNoAsync(string StageCode, string Barcode, string LotNo);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/AllocateAwaitingUnitSnList", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.AllocateAwaitingUnitSnListResponse AllocateAwaitingUnitSnList(Tiering.ServiceReference.AllocateAwaitingUnitSnListRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/AllocateAwaitingUnitSnList", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.AllocateAwaitingUnitSnListResponse> AllocateAwaitingUnitSnListAsync(Tiering.ServiceReference.AllocateAwaitingUnitSnListRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/AllocateAwaitingUnitSnListForExtend" +
+            "Code/Zack", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.AllocateAwaitingUnitSnListForExtendCodeZack1 AllocateAwaitingUnitSnListForExtendCode(Tiering.ServiceReference.AllocateAwaitingUnitSnListForExtendCodeZack request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/AllocateAwaitingUnitSnListForExtend" +
+            "Code/Zack", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.AllocateAwaitingUnitSnListForExtendCodeZack1> AllocateAwaitingUnitSnListForExtendCodeAsync(Tiering.ServiceReference.AllocateAwaitingUnitSnListForExtendCodeZack request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadCompleteEngravingUnitSn", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string UploadCompleteEngravingUnitSn(string UnitSerialNumberList, string StageCode, string MachineID);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadCompleteEngravingUnitSn", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> UploadCompleteEngravingUnitSnAsync(string UnitSerialNumberList, string StageCode, string MachineID);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetMoAndBoardInfo", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.GetMoAndBoardInfoResponse GetMoAndBoardInfo(Tiering.ServiceReference.GetMoAndBoardInfoRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetMoAndBoardInfo", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.GetMoAndBoardInfoResponse> GetMoAndBoardInfoAsync(Tiering.ServiceReference.GetMoAndBoardInfoRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/Get2SLabelInfo", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.Get2SLabelInfoResponse Get2SLabelInfo(Tiering.ServiceReference.Get2SLabelInfoRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/Get2SLabelInfo", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.Get2SLabelInfoResponse> Get2SLabelInfoAsync(Tiering.ServiceReference.Get2SLabelInfoRequest request);
+        
+        // CODEGEN: Parameter 'Item2DBarcode' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlElementAttribute'.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/Upload2SLabelInfo", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.Upload2SLabelInfoResponse Upload2SLabelInfo(Tiering.ServiceReference.Upload2SLabelInfoRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/Upload2SLabelInfo", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.Upload2SLabelInfoResponse> Upload2SLabelInfoAsync(Tiering.ServiceReference.Upload2SLabelInfoRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUsnInformationList", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.GetUsnInformationListResponse GetUsnInformationList(Tiering.ServiceReference.GetUsnInformationListRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUsnInformationList", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.GetUsnInformationListResponse> GetUsnInformationListAsync(Tiering.ServiceReference.GetUsnInformationListRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetTvDacDataList", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.GetTvDacDataListResponse GetTvDacDataList(Tiering.ServiceReference.GetTvDacDataListRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetTvDacDataList", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.GetTvDacDataListResponse> GetTvDacDataListAsync(Tiering.ServiceReference.GetTvDacDataListRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/SwapUSN", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string SwapUSN(string UnitSerialNumber, string StageCode, string ViceUnitSN);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/SwapUSN", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> SwapUSNAsync(string UnitSerialNumber, string StageCode, string ViceUnitSN);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetEllaRackLoction", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.GetEllaRackLoctionResponse GetEllaRackLoction(Tiering.ServiceReference.GetEllaRackLoctionRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetEllaRackLoction", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.GetEllaRackLoctionResponse> GetEllaRackLoctionAsync(Tiering.ServiceReference.GetEllaRackLoctionRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadOCRInfo", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string UploadOCRInfo(string UnitSerialNumber, string StageCode, string CustomerPN, string LotNo, string VendorCode, string UserID);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadOCRInfo", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> UploadOCRInfoAsync(string UnitSerialNumber, string StageCode, string CustomerPN, string LotNo, string VendorCode, string UserID);
+        
+        // CODEGEN: Generating message contract since the wrapper name (UploadOCRInfo_x0020_With_x0020_PCB_x0020_2D_x0020_Barcode) of message UploadOCRInfo_x0020_With_x0020_PCB_x0020_2D_x0020_Barcode does not match the default value (UploadOCRInfo1)
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadOCRInfo With PCB 2D Barcode", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.UploadOCRInfoWithPCB2DBarcode1 UploadOCRInfo1(Tiering.ServiceReference.UploadOCRInfoWithPCB2DBarcode request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadOCRInfo With PCB 2D Barcode", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.UploadOCRInfoWithPCB2DBarcode1> UploadOCRInfo1Async(Tiering.ServiceReference.UploadOCRInfoWithPCB2DBarcode request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetBomPnDescription", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.clsBomPnDescription[] GetBomPnDescription(string TopPN, string Level);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetBomPnDescription", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.clsBomPnDescription[]> GetBomPnDescriptionAsync(string TopPN, string Level);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadBomTransferUPN", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string UploadBomTransferUPN(string UnitPartNumber);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadBomTransferUPN", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> UploadBomTransferUPNAsync(string UnitPartNumber);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/RecordLogMessage", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string RecordLogMessage(string ProcessID, string FileName, string DocumentNumber, string Status);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/RecordLogMessage", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> RecordLogMessageAsync(string ProcessID, string FileName, string DocumentNumber, string Status);
+        
+        // CODEGEN: Parameter 'MappingRelation' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlElementAttribute'.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/RecordESOPInfo", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.RecordESOPInfoResponse RecordESOPInfo(Tiering.ServiceReference.RecordESOPInfoRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/RecordESOPInfo", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.RecordESOPInfoResponse> RecordESOPInfoAsync(Tiering.ServiceReference.RecordESOPInfoRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/LinkUsnWorkingPalletId", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string LinkUsnWorkingPalletId(string UnitSerialNumber, string WorkingPalletID, string StageCode);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/LinkUsnWorkingPalletId", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> LinkUsnWorkingPalletIdAsync(string UnitSerialNumber, string WorkingPalletID, string StageCode);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetLinkUSN", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.GetLinkUSNResponse GetLinkUSN(Tiering.ServiceReference.GetLinkUSNRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetLinkUSN", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.GetLinkUSNResponse> GetLinkUSNAsync(Tiering.ServiceReference.GetLinkUSNRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/BarcodeValidationWithGivenCategory", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string BarcodeValidationWithGivenCategory(string UnitSerialNumber, string StageCode, string ComponentSerialNumber, string CheckUsedCategory, string Line, string Workstation, string UserID, string ValidateCategory);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/BarcodeValidationWithGivenCategory", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> BarcodeValidationWithGivenCategoryAsync(string UnitSerialNumber, string StageCode, string ComponentSerialNumber, string CheckUsedCategory, string Line, string Workstation, string UserID, string ValidateCategory);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/SetMoOnLine", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string SetMoOnLine(string MO, string Line, string UserID, bool CheckDipCpnFlag, string StageCode);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/SetMoOnLine", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> SetMoOnLineAsync(string MO, string Line, string UserID, bool CheckDipCpnFlag, string StageCode);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/LinkWorkingPalletCSN", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string LinkWorkingPalletCSN(string MO, string WorkingPalletID, string ComponentSerialNumber, string StageCode);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/LinkWorkingPalletCSN", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> LinkWorkingPalletCSNAsync(string MO, string WorkingPalletID, string ComponentSerialNumber, string StageCode);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/SwapPalletIDUSN", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string SwapPalletIDUSN(string WorkingPalletID, string UnitSerialNumber, string UserID, string WorkStation, string StageCode);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/SwapPalletIDUSN", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> SwapPalletIDUSNAsync(string WorkingPalletID, string UnitSerialNumber, string UserID, string WorkStation, string StageCode);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/SwapWorkingPallet", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string SwapWorkingPallet(string WorkingPalletID1, string WorkingPalletID2, string StageCode, string UserID, string WorkStation, bool CheckMOFlag);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/SwapWorkingPallet", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> SwapWorkingPalletAsync(string WorkingPalletID1, string WorkingPalletID2, string StageCode, string UserID, string WorkStation, bool CheckMOFlag);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UnlinkWorkingPallet", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string UnlinkWorkingPallet(string WorkingPalletID, string StageCode);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UnlinkWorkingPallet", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> UnlinkWorkingPalletAsync(string WorkingPalletID, string StageCode);
+        
         [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/RequestLabelPrint", ReplyAction="*")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
         string RequestLabelPrint(string UnitSerialNumber, int LabelType, int LabelCount, int CartonLevel, string StageCode, string PrintWorkStation);
@@ -206,638 +560,36 @@ namespace Tiering.ServiceReference {
         [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadTrnStartDatewithTrnStartDate", ReplyAction="*")]
         System.Threading.Tasks.Task<Tiering.ServiceReference.UploadTrnStartDatewithTrnStartDate1> UploadTrnStartDate1Async(Tiering.ServiceReference.UploadTrnStartDatewithTrnStartDate request);
         
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadTestDataWithString", ReplyAction="*")]
+        // CODEGEN: Parameter 'InfoNameValue' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlArrayItemAttribute'.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/BatchUploadUSNInfo", ReplyAction="*")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string UploadTestDataWithString(string StageCode, string UnitSerialNumber, string TestDataType, string TestData);
+        Tiering.ServiceReference.BatchUploadUSNInfoResponse BatchUploadUSNInfo(Tiering.ServiceReference.BatchUploadUSNInfoRequest request);
         
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadTestDataWithString", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> UploadTestDataWithStringAsync(string StageCode, string UnitSerialNumber, string TestDataType, string TestData);
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/BatchUploadUSNInfo", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.BatchUploadUSNInfoResponse> BatchUploadUSNInfoAsync(Tiering.ServiceReference.BatchUploadUSNInfoRequest request);
         
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadFGCode", ReplyAction="*")]
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/FromWebServicesToAPI", ReplyAction="*")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string UploadFGCode(string ProductCode, string Status);
+        Tiering.ServiceReference.RtnCallApiData FromWebServicesToAPI(Tiering.ServiceReference.CallApiData CallApiData);
         
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadFGCode", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> UploadFGCodeAsync(string ProductCode, string Status);
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/FromWebServicesToAPI", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.RtnCallApiData> FromWebServicesToAPIAsync(Tiering.ServiceReference.CallApiData CallApiData);
         
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetPreparedMOList", ReplyAction="*")]
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/Compare", ReplyAction="*")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.GetPreparedMOListResponse GetPreparedMOList(Tiering.ServiceReference.GetPreparedMOListRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetPreparedMOList", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.GetPreparedMOListResponse> GetPreparedMOListAsync(Tiering.ServiceReference.GetPreparedMOListRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUSNlistByRange", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.GetUSNlistByRangeResponse GetUSNlistByRange(Tiering.ServiceReference.GetUSNlistByRangeRequest request);
+        Tiering.ServiceReference.CompareResponse Compare(Tiering.ServiceReference.CompareRequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUSNlistByRange", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.GetUSNlistByRangeResponse> GetUSNlistByRangeAsync(Tiering.ServiceReference.GetUSNlistByRangeRequest request);
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/Compare", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.CompareResponse> CompareAsync(Tiering.ServiceReference.CompareRequest request);
         
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadRuninRackUnitState", ReplyAction="*")]
+        // CODEGEN: Parameter 'WO' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlElementAttribute'.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/Register2SLabel", ReplyAction="*")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string UploadRuninRackUnitState(string UnitSerialNumber, string StageCode, int State, int TimeOutMinutes);
+        Tiering.ServiceReference.Register2SLabelResponse Register2SLabel(Tiering.ServiceReference.Register2SLabelRequest request);
         
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadRuninRackUnitState", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> UploadRuninRackUnitStateAsync(string UnitSerialNumber, string StageCode, int State, int TimeOutMinutes);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadFixtureUsedTimes", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string UploadFixtureUsedTimes(string UnitSerialNumber, string StageCode, string ECID, int UsedTimes);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadFixtureUsedTimes", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> UploadFixtureUsedTimesAsync(string UnitSerialNumber, string StageCode, string ECID, int UsedTimes);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/CheckSFCDLSkill", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string CheckSFCDLSkill(string EmployeeID, string StageCode);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/CheckSFCDLSkill", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> CheckSFCDLSkillAsync(string EmployeeID, string StageCode);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadSonyIDData", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string UploadSonyIDData(string UnitSerialNumber, string StageCode, string Workstation, string IDCode, string IDData, string IDTag);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadSonyIDData", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> UploadSonyIDDataAsync(string UnitSerialNumber, string StageCode, string Workstation, string IDCode, string IDData, string IDTag);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadSonyIDDatas", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string UploadSonyIDDatas(string UnitSerialNumber, string StageCode, string Workstation, Tiering.ServiceReference.clsSonyIDData[] SonyIDDatas);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadSonyIDDatas", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> UploadSonyIDDatasAsync(string UnitSerialNumber, string StageCode, string Workstation, Tiering.ServiceReference.clsSonyIDData[] SonyIDDatas);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/AllocateSonyKey", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.AllocateSonyKeyResponse AllocateSonyKey(Tiering.ServiceReference.AllocateSonyKeyRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/AllocateSonyKey", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.AllocateSonyKeyResponse> AllocateSonyKeyAsync(Tiering.ServiceReference.AllocateSonyKeyRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/AllocateSonyKeys", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.AllocateSonyKeysResponse AllocateSonyKeys(Tiering.ServiceReference.AllocateSonyKeysRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/AllocateSonyKeys", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.AllocateSonyKeysResponse> AllocateSonyKeysAsync(Tiering.ServiceReference.AllocateSonyKeysRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/BindingUSNRIPalletID", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.BindingUSNRIPalletIDResponse BindingUSNRIPalletID(Tiering.ServiceReference.BindingUSNRIPalletIDRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/BindingUSNRIPalletID", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.BindingUSNRIPalletIDResponse> BindingUSNRIPalletIDAsync(Tiering.ServiceReference.BindingUSNRIPalletIDRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/LinkUSNRIPalletID", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string LinkUSNRIPalletID(string StageCode, string RIPalletID, string UnitSerialNumber);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/LinkUSNRIPalletID", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> LinkUSNRIPalletIDAsync(string StageCode, string RIPalletID, string UnitSerialNumber);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetDcsChassisInfo", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.GetDcsChassisInfoResponse GetDcsChassisInfo(Tiering.ServiceReference.GetDcsChassisInfoRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetDcsChassisInfo", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.GetDcsChassisInfoResponse> GetDcsChassisInfoAsync(Tiering.ServiceReference.GetDcsChassisInfoRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetCfiNewSiList", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string GetCfiNewSiList(string NeedRecordQty);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetCfiNewSiList", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> GetCfiNewSiListAsync(string NeedRecordQty);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetCfiSiInfo", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.clsSINumberInfo GetCfiSiInfo(string SINumber);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetCfiSiInfo", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.clsSINumberInfo> GetCfiSiInfoAsync(string SINumber);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UpdateCfiSiStatus", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string UpdateCfiSiStatus(string SINumber, string SISyncStatus);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UpdateCfiSiStatus", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> UpdateCfiSiStatusAsync(string SINumber, string SISyncStatus);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetCfiData", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.clsUnitCfiData GetCfiData(string UnitSerialNumber);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetCfiData", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.clsUnitCfiData> GetCfiDataAsync(string UnitSerialNumber);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadCfiHwInfo", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string UploadCfiHwInfo(Tiering.ServiceReference.clsUnitCfiHwInfo UnitCfiHwInfo);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadCfiHwInfo", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> UploadCfiHwInfoAsync(Tiering.ServiceReference.clsUnitCfiHwInfo UnitCfiHwInfo);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadBurnInRoomTemperature", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string UploadBurnInRoomTemperature(string BurnInRoomID, string Temperature);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadBurnInRoomTemperature", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> UploadBurnInRoomTemperatureAsync(string BurnInRoomID, string Temperature);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/IPCUSNPositionLinkage", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string IPCUSNPositionLinkage(string USN, string PositionID, string Command, string UserID);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/IPCUSNPositionLinkage", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> IPCUSNPositionLinkageAsync(string USN, string PositionID, string Command, string UserID);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/CheckInOutIPCBurnInRoom", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string CheckInOutIPCBurnInRoom(string CartID, string LocationID, string Command, string UserID);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/CheckInOutIPCBurnInRoom", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> CheckInOutIPCBurnInRoomAsync(string CartID, string LocationID, string Command, string UserID);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/TransferIPCBurnInLocation", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string TransferIPCBurnInLocation(string OriginalLocID, string NewLocID, string UserID);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/TransferIPCBurnInLocation", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> TransferIPCBurnInLocationAsync(string OriginalLocID, string NewLocID, string UserID);
-        
-        // CODEGEN: Parameter 'UnitSerialNumbers' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlArrayItemAttribute'.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/LinkMultiBoardUSN", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.LinkMultiBoardUSNResponse LinkMultiBoardUSN(Tiering.ServiceReference.LinkMultiBoardUSNRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/LinkMultiBoardUSN", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.LinkMultiBoardUSNResponse> LinkMultiBoardUSNAsync(Tiering.ServiceReference.LinkMultiBoardUSNRequest request);
-        
-        // CODEGEN: Parameter 'UnitSerialNumbers' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlArrayItemAttribute'.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/RequstJDMD3FileJob", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.RequstJDMD3FileJobResponse RequstJDMD3FileJob(Tiering.ServiceReference.RequstJDMD3FileJobRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/RequstJDMD3FileJob", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.RequstJDMD3FileJobResponse> RequstJDMD3FileJobAsync(Tiering.ServiceReference.RequstJDMD3FileJobRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetJDMD3FileJobInfo", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.clsJDMD3FileJobInfo[] GetJDMD3FileJobInfo(string RequestPlantCode, string Status);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetJDMD3FileJobInfo", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.clsJDMD3FileJobInfo[]> GetJDMD3FileJobInfoAsync(string RequestPlantCode, string Status);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UpdateJDMD3FileJobStatus", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string UpdateJDMD3FileJobStatus(string RequstID, string Status);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UpdateJDMD3FileJobStatus", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> UpdateJDMD3FileJobStatusAsync(string RequstID, string Status);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetAISImageFileName", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string GetAISImageFileName(string UnitSerialNumber, string Category, string StageCode);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetAISImageFileName", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> GetAISImageFileNameAsync(string UnitSerialNumber, string Category, string StageCode);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetAISImageFileNameSplit", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string GetAISImageFileNameSplit(string UnitSerialNumber, string Category, string StageCode, string FileNameSplitter);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetAISImageFileNameSplit", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> GetAISImageFileNameSplitAsync(string UnitSerialNumber, string Category, string StageCode, string FileNameSplitter);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetIDValueByMO", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.clsMOIDValue GetIDValueByMO(string MO, string StageCode, int IDType);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetIDValueByMO", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.clsMOIDValue> GetIDValueByMOAsync(string MO, string StageCode, int IDType);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetICPN", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string GetICPN(string UnitSerialNumber, string StageCode, string Location);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetICPN", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> GetICPNAsync(string UnitSerialNumber, string StageCode, string Location);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetEngravingInfo", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.clsEngravingInfo GetEngravingInfo(string UnitSerialNumber, string StageCode);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetEngravingInfo", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.clsEngravingInfo> GetEngravingInfoAsync(string UnitSerialNumber, string StageCode);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetMacSecurityKey", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string GetMacSecurityKey(string MAC, string StageCode);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetMacSecurityKey", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> GetMacSecurityKeyAsync(string MAC, string StageCode);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadRendyResult", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string UploadRendyResult(string UnitSerialNumber, string StageCode, string Workstation, string Name, string SubName, string MinValue, string MaxValue, string MeasuredValue, string Unit, string UserID, bool Pass);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadRendyResult", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> UploadRendyResultAsync(string UnitSerialNumber, string StageCode, string Workstation, string Name, string SubName, string MinValue, string MaxValue, string MeasuredValue, string Unit, string UserID, bool Pass);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadRendyAntiTheftCCID", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string UploadRendyAntiTheftCCID(string UnitSerialNumber, string StageCode, string Workstation, string ProductSerialNumber, string AntiTheftCode, string CCID, string UserID);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadRendyAntiTheftCCID", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> UploadRendyAntiTheftCCIDAsync(string UnitSerialNumber, string StageCode, string Workstation, string ProductSerialNumber, string AntiTheftCode, string CCID, string UserID);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadTpsUpnInfo", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string UploadTpsUpnInfo(string UnitPartNumber, string StageCode, string InfoName, string InfoValue);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadTpsUpnInfo", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> UploadTpsUpnInfoAsync(string UnitPartNumber, string StageCode, string InfoName, string InfoValue);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetTeNotReadyMoList", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.GetTeNotReadyMoListResponse GetTeNotReadyMoList(Tiering.ServiceReference.GetTeNotReadyMoListRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetTeNotReadyMoList", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.GetTeNotReadyMoListResponse> GetTeNotReadyMoListAsync(Tiering.ServiceReference.GetTeNotReadyMoListRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UpdateTeReadyFlagByMo", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string UpdateTeReadyFlagByMo(string MO, string StageCode, string TeProgramFlag);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UpdateTeReadyFlagByMo", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> UpdateTeReadyFlagByMoAsync(string MO, string StageCode, string TeProgramFlag);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetMoInfoByMo", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string GetMoInfoByMo(string MO, string StageCode, string InfoName);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetMoInfoByMo", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> GetMoInfoByMoAsync(string MO, string StageCode, string InfoName);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetMOItemByMo", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.GetMOItemByMoResponse GetMOItemByMo(Tiering.ServiceReference.GetMOItemByMoRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetMOItemByMo", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.GetMOItemByMoResponse> GetMOItemByMoAsync(Tiering.ServiceReference.GetMOItemByMoRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetTVKey", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.GetTVKeyResponse GetTVKey(Tiering.ServiceReference.GetTVKeyRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetTVKey", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.GetTVKeyResponse> GetTVKeyAsync(Tiering.ServiceReference.GetTVKeyRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadTVKey", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string UploadTVKey(string UnitSerialNumber, string StageCode, string WorkStation, Tiering.ServiceReference.clsTVKeyItem[] TVKeyItems, bool UniqueCheckFlag);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadTVKey", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> UploadTVKeyAsync(string UnitSerialNumber, string StageCode, string WorkStation, Tiering.ServiceReference.clsTVKeyItem[] TVKeyItems, bool UniqueCheckFlag);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetDefectUsnList", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.GetDefectUsnListResponse GetDefectUsnList(Tiering.ServiceReference.GetDefectUsnListRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetDefectUsnList", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.GetDefectUsnListResponse> GetDefectUsnListAsync(Tiering.ServiceReference.GetDefectUsnListRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUsnDefect", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.GetUsnDefectResponse GetUsnDefect(Tiering.ServiceReference.GetUsnDefectRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUsnDefect", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.GetUsnDefectResponse> GetUsnDefectAsync(Tiering.ServiceReference.GetUsnDefectRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/RosaHddMoLinkCRUD", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string RosaHddMoLinkCRUD(string MO, string HDDPPID, string CRUDType);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/RosaHddMoLinkCRUD", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> RosaHddMoLinkCRUDAsync(string MO, string HDDPPID, string CRUDType);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetLastTransactionData", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.GetLastTransactionDataResponse GetLastTransactionData(Tiering.ServiceReference.GetLastTransactionDataRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetLastTransactionData", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.GetLastTransactionDataResponse> GetLastTransactionDataAsync(Tiering.ServiceReference.GetLastTransactionDataRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetLastFixtureId", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.GetLastFixtureIdResponse GetLastFixtureId(Tiering.ServiceReference.GetLastFixtureIdRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetLastFixtureId", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.GetLastFixtureIdResponse> GetLastFixtureIdAsync(Tiering.ServiceReference.GetLastFixtureIdRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUsnRepair", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.GetUsnRepairResponse GetUsnRepair(Tiering.ServiceReference.GetUsnRepairRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUsnRepair", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.GetUsnRepairResponse> GetUsnRepairAsync(Tiering.ServiceReference.GetUsnRepairRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUsnInfoAtStage", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.GetUsnInfoAtStageResponse GetUsnInfoAtStage(Tiering.ServiceReference.GetUsnInfoAtStageRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUsnInfoAtStage", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.GetUsnInfoAtStageResponse> GetUsnInfoAtStageAsync(Tiering.ServiceReference.GetUsnInfoAtStageRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadRfEquTestTime", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string UploadRfEquTestTime(string PlantCode, string UnitSerialNumber, string StageCode, string EquipmentId, string TestStage, string TestStartTime, string TestEndTime, bool TestResult);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadRfEquTestTime", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> UploadRfEquTestTimeAsync(string PlantCode, string UnitSerialNumber, string StageCode, string EquipmentId, string TestStage, string TestStartTime, string TestEndTime, bool TestResult);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetAutoStickLabelPN", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.GetAutoStickLabelPNResponse GetAutoStickLabelPN(Tiering.ServiceReference.GetAutoStickLabelPNRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetAutoStickLabelPN", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.GetAutoStickLabelPNResponse> GetAutoStickLabelPNAsync(Tiering.ServiceReference.GetAutoStickLabelPNRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/RosaSwPoNackRuleCheck", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.RosaSwPoNackRuleCheckResponse RosaSwPoNackRuleCheck(Tiering.ServiceReference.RosaSwPoNackRuleCheckRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/RosaSwPoNackRuleCheck", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.RosaSwPoNackRuleCheckResponse> RosaSwPoNackRuleCheckAsync(Tiering.ServiceReference.RosaSwPoNackRuleCheckRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UpdateEDI860Signal", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.UpdateEDI860SignalResponse UpdateEDI860Signal(Tiering.ServiceReference.UpdateEDI860SignalRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UpdateEDI860Signal", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.UpdateEDI860SignalResponse> UpdateEDI860SignalAsync(Tiering.ServiceReference.UpdateEDI860SignalRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUsnById", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.GetUsnByIdResponse GetUsnById(Tiering.ServiceReference.GetUsnByIdRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUsnById", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.GetUsnByIdResponse> GetUsnByIdAsync(Tiering.ServiceReference.GetUsnByIdRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadPcbLot", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.UploadPcbLotResponse UploadPcbLot(Tiering.ServiceReference.UploadPcbLotRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadPcbLot", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.UploadPcbLotResponse> UploadPcbLotAsync(Tiering.ServiceReference.UploadPcbLotRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadEngravingResult", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string UploadEngravingResult(string UnitSerialNumber, string StageCode, string UserID, string EngravingResult);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadEngravingResult", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> UploadEngravingResultAsync(string UnitSerialNumber, string StageCode, string UserID, string EngravingResult);
-        
-        // CODEGEN: Parameter 'InfoNameValues' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlArrayItemAttribute'.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadAstroMoInfo", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.UploadAstroMoInfoResponse UploadAstroMoInfo(Tiering.ServiceReference.UploadAstroMoInfoRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadAstroMoInfo", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.UploadAstroMoInfoResponse> UploadAstroMoInfoAsync(Tiering.ServiceReference.UploadAstroMoInfoRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUpnInfoFromView", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.GetUpnInfoFromViewResponse GetUpnInfoFromView(Tiering.ServiceReference.GetUpnInfoFromViewRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUpnInfoFromView", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.GetUpnInfoFromViewResponse> GetUpnInfoFromViewAsync(Tiering.ServiceReference.GetUpnInfoFromViewRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetKeyInfoFromView", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.GetKeyInfoFromViewResponse GetKeyInfoFromView(Tiering.ServiceReference.GetKeyInfoFromViewRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetKeyInfoFromView", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.GetKeyInfoFromViewResponse> GetKeyInfoFromViewAsync(Tiering.ServiceReference.GetKeyInfoFromViewRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadRuninRackStatus", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string UploadRuninRackStatus(string MAC, string StageCode, string RuninRackID);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadRuninRackStatus", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> UploadRuninRackStatusAsync(string MAC, string StageCode, string RuninRackID);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/AllocateAndroidKey", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.AllocateAndroidKeyResponse AllocateAndroidKey(Tiering.ServiceReference.AllocateAndroidKeyRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/AllocateAndroidKey", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.AllocateAndroidKeyResponse> AllocateAndroidKeyAsync(Tiering.ServiceReference.AllocateAndroidKeyRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/CheckEngravingBoradBarcLotNo", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string CheckEngravingBoradBarcLotNo(string StageCode, string Barcode, string LotNo);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/CheckEngravingBoradBarcLotNo", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> CheckEngravingBoradBarcLotNoAsync(string StageCode, string Barcode, string LotNo);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/AllocateAwaitingUnitSnList", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.AllocateAwaitingUnitSnListResponse AllocateAwaitingUnitSnList(Tiering.ServiceReference.AllocateAwaitingUnitSnListRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/AllocateAwaitingUnitSnList", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.AllocateAwaitingUnitSnListResponse> AllocateAwaitingUnitSnListAsync(Tiering.ServiceReference.AllocateAwaitingUnitSnListRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/AllocateAwaitingUnitSnListForExtend" +
-            "Code/Zack", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.AllocateAwaitingUnitSnListForExtendCodeZack1 AllocateAwaitingUnitSnListForExtendCode(Tiering.ServiceReference.AllocateAwaitingUnitSnListForExtendCodeZack request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/AllocateAwaitingUnitSnListForExtend" +
-            "Code/Zack", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.AllocateAwaitingUnitSnListForExtendCodeZack1> AllocateAwaitingUnitSnListForExtendCodeAsync(Tiering.ServiceReference.AllocateAwaitingUnitSnListForExtendCodeZack request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadCompleteEngravingUnitSn", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string UploadCompleteEngravingUnitSn(string UnitSerialNumberList, string StageCode, string MachineID);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadCompleteEngravingUnitSn", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> UploadCompleteEngravingUnitSnAsync(string UnitSerialNumberList, string StageCode, string MachineID);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetMoAndBoardInfo", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.GetMoAndBoardInfoResponse GetMoAndBoardInfo(Tiering.ServiceReference.GetMoAndBoardInfoRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetMoAndBoardInfo", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.GetMoAndBoardInfoResponse> GetMoAndBoardInfoAsync(Tiering.ServiceReference.GetMoAndBoardInfoRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/Get2SLabelInfo", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.Get2SLabelInfoResponse Get2SLabelInfo(Tiering.ServiceReference.Get2SLabelInfoRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/Get2SLabelInfo", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.Get2SLabelInfoResponse> Get2SLabelInfoAsync(Tiering.ServiceReference.Get2SLabelInfoRequest request);
-        
-        // CODEGEN: Parameter 'Item2DBarcode' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlElementAttribute'.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/Upload2SLabelInfo", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.Upload2SLabelInfoResponse Upload2SLabelInfo(Tiering.ServiceReference.Upload2SLabelInfoRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/Upload2SLabelInfo", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.Upload2SLabelInfoResponse> Upload2SLabelInfoAsync(Tiering.ServiceReference.Upload2SLabelInfoRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUsnInformationList", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.GetUsnInformationListResponse GetUsnInformationList(Tiering.ServiceReference.GetUsnInformationListRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUsnInformationList", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.GetUsnInformationListResponse> GetUsnInformationListAsync(Tiering.ServiceReference.GetUsnInformationListRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetTvDacDataList", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.GetTvDacDataListResponse GetTvDacDataList(Tiering.ServiceReference.GetTvDacDataListRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetTvDacDataList", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.GetTvDacDataListResponse> GetTvDacDataListAsync(Tiering.ServiceReference.GetTvDacDataListRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/SwapUSN", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string SwapUSN(string UnitSerialNumber, string StageCode, string ViceUnitSN);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/SwapUSN", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> SwapUSNAsync(string UnitSerialNumber, string StageCode, string ViceUnitSN);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetEllaRackLoction", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.GetEllaRackLoctionResponse GetEllaRackLoction(Tiering.ServiceReference.GetEllaRackLoctionRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetEllaRackLoction", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.GetEllaRackLoctionResponse> GetEllaRackLoctionAsync(Tiering.ServiceReference.GetEllaRackLoctionRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadOCRInfo", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string UploadOCRInfo(string UnitSerialNumber, string StageCode, string CustomerPN, string LotNo, string VendorCode, string UserID);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadOCRInfo", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> UploadOCRInfoAsync(string UnitSerialNumber, string StageCode, string CustomerPN, string LotNo, string VendorCode, string UserID);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetBomPnDescription", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.clsBomPnDescription[] GetBomPnDescription(string TopPN, string Level);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetBomPnDescription", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.clsBomPnDescription[]> GetBomPnDescriptionAsync(string TopPN, string Level);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadBomTransferUPN", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string UploadBomTransferUPN(string UnitPartNumber);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadBomTransferUPN", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> UploadBomTransferUPNAsync(string UnitPartNumber);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/RecordLogMessage", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string RecordLogMessage(string ProcessID, string FileName, string DocumentNumber, string Status);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/RecordLogMessage", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> RecordLogMessageAsync(string ProcessID, string FileName, string DocumentNumber, string Status);
-        
-        // CODEGEN: Parameter 'MappingRelation' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlElementAttribute'.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/RecordESOPInfo", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.RecordESOPInfoResponse RecordESOPInfo(Tiering.ServiceReference.RecordESOPInfoRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/RecordESOPInfo", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.RecordESOPInfoResponse> RecordESOPInfoAsync(Tiering.ServiceReference.RecordESOPInfoRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/LinkUsnWorkingPalletId", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string LinkUsnWorkingPalletId(string UnitSerialNumber, string WorkingPalletID, string StageCode);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/LinkUsnWorkingPalletId", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> LinkUsnWorkingPalletIdAsync(string UnitSerialNumber, string WorkingPalletID, string StageCode);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetLinkUSN", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        Tiering.ServiceReference.GetLinkUSNResponse GetLinkUSN(Tiering.ServiceReference.GetLinkUSNRequest request);
-        
-        // CODEGEN: Generating message contract since the operation has multiple return values.
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetLinkUSN", ReplyAction="*")]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.GetLinkUSNResponse> GetLinkUSNAsync(Tiering.ServiceReference.GetLinkUSNRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/BarcodeValidationWithGivenCategory", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string BarcodeValidationWithGivenCategory(string UnitSerialNumber, string StageCode, string ComponentSerialNumber, string CheckUsedCategory, string Line, string Workstation, string UserID, string ValidateCategory);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/BarcodeValidationWithGivenCategory", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> BarcodeValidationWithGivenCategoryAsync(string UnitSerialNumber, string StageCode, string ComponentSerialNumber, string CheckUsedCategory, string Line, string Workstation, string UserID, string ValidateCategory);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/SetMoOnLine", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string SetMoOnLine(string MO, string Line, string UserID, bool CheckDipCpnFlag, string StageCode);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/SetMoOnLine", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> SetMoOnLineAsync(string MO, string Line, string UserID, bool CheckDipCpnFlag, string StageCode);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/LinkWorkingPalletCSN", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string LinkWorkingPalletCSN(string MO, string WorkingPalletID, string ComponentSerialNumber, string StageCode);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/LinkWorkingPalletCSN", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> LinkWorkingPalletCSNAsync(string MO, string WorkingPalletID, string ComponentSerialNumber, string StageCode);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/SwapPalletIDUSN", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string SwapPalletIDUSN(string WorkingPalletID, string UnitSerialNumber, string UserID, string WorkStation, string StageCode);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/SwapPalletIDUSN", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> SwapPalletIDUSNAsync(string WorkingPalletID, string UnitSerialNumber, string UserID, string WorkStation, string StageCode);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/SwapWorkingPallet", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string SwapWorkingPallet(string WorkingPalletID1, string WorkingPalletID2, string StageCode, string UserID, string WorkStation, bool CheckMOFlag);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/SwapWorkingPallet", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> SwapWorkingPalletAsync(string WorkingPalletID1, string WorkingPalletID2, string StageCode, string UserID, string WorkStation, bool CheckMOFlag);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UnlinkWorkingPallet", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string UnlinkWorkingPallet(string WorkingPalletID, string StageCode);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UnlinkWorkingPallet", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> UnlinkWorkingPalletAsync(string WorkingPalletID, string StageCode);
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/Register2SLabel", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.Register2SLabelResponse> Register2SLabelAsync(Tiering.ServiceReference.Register2SLabelRequest request);
         
         [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetDynamicData", ReplyAction="*")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
@@ -974,10 +726,10 @@ namespace Tiering.ServiceReference {
         
         [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUSNItem", ReplyAction="*")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        string GetUSNItem(string UnitSerialNumber, string StageCode, string Category, int Sequence);
+        string GetUSNItem(string UnitSerialNumber, string StageCode, string Category, string Sequence);
         
         [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUSNItem", ReplyAction="*")]
-        System.Threading.Tasks.Task<string> GetUSNItemAsync(string UnitSerialNumber, string StageCode, string Category, int Sequence);
+        System.Threading.Tasks.Task<string> GetUSNItemAsync(string UnitSerialNumber, string StageCode, string Category, string Sequence);
         
         [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadUSNItem", ReplyAction="*")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
@@ -1437,6 +1189,545 @@ namespace Tiering.ServiceReference {
         
         [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadTestEquipmentsWithString", ReplyAction="*")]
         System.Threading.Tasks.Task<string> UploadTestEquipmentsWithStringAsync(string StageCode, string TestEquipments, string Model);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadTestDataWithString", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string UploadTestDataWithString(string StageCode, string UnitSerialNumber, string TestDataType, string TestData);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadTestDataWithString", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> UploadTestDataWithStringAsync(string StageCode, string UnitSerialNumber, string TestDataType, string TestData);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadFGCode", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string UploadFGCode(string ProductCode, string Status);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadFGCode", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> UploadFGCodeAsync(string ProductCode, string Status);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetPreparedMOList", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.GetPreparedMOListResponse GetPreparedMOList(Tiering.ServiceReference.GetPreparedMOListRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetPreparedMOList", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.GetPreparedMOListResponse> GetPreparedMOListAsync(Tiering.ServiceReference.GetPreparedMOListRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUSNlistByRange", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.GetUSNlistByRangeResponse GetUSNlistByRange(Tiering.ServiceReference.GetUSNlistByRangeRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetUSNlistByRange", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.GetUSNlistByRangeResponse> GetUSNlistByRangeAsync(Tiering.ServiceReference.GetUSNlistByRangeRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadRuninRackUnitState", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string UploadRuninRackUnitState(string UnitSerialNumber, string StageCode, int State, int TimeOutMinutes);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadRuninRackUnitState", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> UploadRuninRackUnitStateAsync(string UnitSerialNumber, string StageCode, int State, int TimeOutMinutes);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadFixtureUsedTimes", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string UploadFixtureUsedTimes(string UnitSerialNumber, string StageCode, string ECID, int UsedTimes);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadFixtureUsedTimes", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> UploadFixtureUsedTimesAsync(string UnitSerialNumber, string StageCode, string ECID, int UsedTimes);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/CheckSFCDLSkill", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string CheckSFCDLSkill(string EmployeeID, string StageCode);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/CheckSFCDLSkill", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> CheckSFCDLSkillAsync(string EmployeeID, string StageCode);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadSonyIDData", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string UploadSonyIDData(string UnitSerialNumber, string StageCode, string Workstation, string IDCode, string IDData, string IDTag);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadSonyIDData", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> UploadSonyIDDataAsync(string UnitSerialNumber, string StageCode, string Workstation, string IDCode, string IDData, string IDTag);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadSonyIDDatas", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string UploadSonyIDDatas(string UnitSerialNumber, string StageCode, string Workstation, Tiering.ServiceReference.clsSonyIDData[] SonyIDDatas);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadSonyIDDatas", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> UploadSonyIDDatasAsync(string UnitSerialNumber, string StageCode, string Workstation, Tiering.ServiceReference.clsSonyIDData[] SonyIDDatas);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/AllocateSonyKey", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.AllocateSonyKeyResponse AllocateSonyKey(Tiering.ServiceReference.AllocateSonyKeyRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/AllocateSonyKey", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.AllocateSonyKeyResponse> AllocateSonyKeyAsync(Tiering.ServiceReference.AllocateSonyKeyRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/AllocateSonyKeys", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.AllocateSonyKeysResponse AllocateSonyKeys(Tiering.ServiceReference.AllocateSonyKeysRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/AllocateSonyKeys", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.AllocateSonyKeysResponse> AllocateSonyKeysAsync(Tiering.ServiceReference.AllocateSonyKeysRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/BindingUSNRIPalletID", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.BindingUSNRIPalletIDResponse BindingUSNRIPalletID(Tiering.ServiceReference.BindingUSNRIPalletIDRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/BindingUSNRIPalletID", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.BindingUSNRIPalletIDResponse> BindingUSNRIPalletIDAsync(Tiering.ServiceReference.BindingUSNRIPalletIDRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/LinkUSNRIPalletID", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string LinkUSNRIPalletID(string StageCode, string RIPalletID, string UnitSerialNumber);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/LinkUSNRIPalletID", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> LinkUSNRIPalletIDAsync(string StageCode, string RIPalletID, string UnitSerialNumber);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetDcsChassisInfo", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.GetDcsChassisInfoResponse GetDcsChassisInfo(Tiering.ServiceReference.GetDcsChassisInfoRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetDcsChassisInfo", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.GetDcsChassisInfoResponse> GetDcsChassisInfoAsync(Tiering.ServiceReference.GetDcsChassisInfoRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetCfiNewSiList", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string GetCfiNewSiList(string NeedRecordQty);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetCfiNewSiList", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> GetCfiNewSiListAsync(string NeedRecordQty);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetCfiSiInfo", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.clsSINumberInfo GetCfiSiInfo(string SINumber);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetCfiSiInfo", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.clsSINumberInfo> GetCfiSiInfoAsync(string SINumber);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UpdateCfiSiStatus", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string UpdateCfiSiStatus(string SINumber, string SISyncStatus);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UpdateCfiSiStatus", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> UpdateCfiSiStatusAsync(string SINumber, string SISyncStatus);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetCfiData", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.clsUnitCfiData GetCfiData(string UnitSerialNumber);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetCfiData", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.clsUnitCfiData> GetCfiDataAsync(string UnitSerialNumber);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadCfiHwInfo", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string UploadCfiHwInfo(Tiering.ServiceReference.clsUnitCfiHwInfo UnitCfiHwInfo);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadCfiHwInfo", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> UploadCfiHwInfoAsync(Tiering.ServiceReference.clsUnitCfiHwInfo UnitCfiHwInfo);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadBurnInRoomTemperature", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string UploadBurnInRoomTemperature(string BurnInRoomID, string Temperature);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadBurnInRoomTemperature", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> UploadBurnInRoomTemperatureAsync(string BurnInRoomID, string Temperature);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/IPCUSNPositionLinkage", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string IPCUSNPositionLinkage(string USN, string PositionID, string Command, string UserID);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/IPCUSNPositionLinkage", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> IPCUSNPositionLinkageAsync(string USN, string PositionID, string Command, string UserID);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/CheckInOutIPCBurnInRoom", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string CheckInOutIPCBurnInRoom(string CartID, string LocationID, string Command, string UserID);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/CheckInOutIPCBurnInRoom", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> CheckInOutIPCBurnInRoomAsync(string CartID, string LocationID, string Command, string UserID);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/TransferIPCBurnInLocation", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string TransferIPCBurnInLocation(string OriginalLocID, string NewLocID, string UserID);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/TransferIPCBurnInLocation", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> TransferIPCBurnInLocationAsync(string OriginalLocID, string NewLocID, string UserID);
+        
+        // CODEGEN: Parameter 'UnitSerialNumbers' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlArrayItemAttribute'.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/LinkMultiBoardUSN", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.LinkMultiBoardUSNResponse LinkMultiBoardUSN(Tiering.ServiceReference.LinkMultiBoardUSNRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/LinkMultiBoardUSN", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.LinkMultiBoardUSNResponse> LinkMultiBoardUSNAsync(Tiering.ServiceReference.LinkMultiBoardUSNRequest request);
+        
+        // CODEGEN: Parameter 'UnitSerialNumbers' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlArrayItemAttribute'.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/RequstJDMD3FileJob", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.RequstJDMD3FileJobResponse RequstJDMD3FileJob(Tiering.ServiceReference.RequstJDMD3FileJobRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/RequstJDMD3FileJob", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.RequstJDMD3FileJobResponse> RequstJDMD3FileJobAsync(Tiering.ServiceReference.RequstJDMD3FileJobRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetJDMD3FileJobInfo", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.clsJDMD3FileJobInfo[] GetJDMD3FileJobInfo(string RequestPlantCode, string Status);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetJDMD3FileJobInfo", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.clsJDMD3FileJobInfo[]> GetJDMD3FileJobInfoAsync(string RequestPlantCode, string Status);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UpdateJDMD3FileJobStatus", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string UpdateJDMD3FileJobStatus(string RequstID, string Status);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UpdateJDMD3FileJobStatus", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> UpdateJDMD3FileJobStatusAsync(string RequstID, string Status);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetAISImageFileName", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string GetAISImageFileName(string UnitSerialNumber, string Category, string StageCode);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetAISImageFileName", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> GetAISImageFileNameAsync(string UnitSerialNumber, string Category, string StageCode);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetAISImageFileNameSplit", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string GetAISImageFileNameSplit(string UnitSerialNumber, string Category, string StageCode, string FileNameSplitter);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetAISImageFileNameSplit", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> GetAISImageFileNameSplitAsync(string UnitSerialNumber, string Category, string StageCode, string FileNameSplitter);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetIDValueByMO", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.clsMOIDValue GetIDValueByMO(string MO, string StageCode, int IDType);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetIDValueByMO", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.clsMOIDValue> GetIDValueByMOAsync(string MO, string StageCode, int IDType);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetICPN", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string GetICPN(string UnitSerialNumber, string StageCode, string Location);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetICPN", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> GetICPNAsync(string UnitSerialNumber, string StageCode, string Location);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetEngravingInfo", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.clsEngravingInfo GetEngravingInfo(string UnitSerialNumber, string StageCode);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetEngravingInfo", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.clsEngravingInfo> GetEngravingInfoAsync(string UnitSerialNumber, string StageCode);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetMacSecurityKey", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string GetMacSecurityKey(string MAC, string StageCode);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetMacSecurityKey", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> GetMacSecurityKeyAsync(string MAC, string StageCode);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadRendyResult", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string UploadRendyResult(string UnitSerialNumber, string StageCode, string Workstation, string Name, string SubName, string MinValue, string MaxValue, string MeasuredValue, string Unit, string UserID, bool Pass);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadRendyResult", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> UploadRendyResultAsync(string UnitSerialNumber, string StageCode, string Workstation, string Name, string SubName, string MinValue, string MaxValue, string MeasuredValue, string Unit, string UserID, bool Pass);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadRendyAntiTheftCCID", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string UploadRendyAntiTheftCCID(string UnitSerialNumber, string StageCode, string Workstation, string ProductSerialNumber, string AntiTheftCode, string CCID, string UserID);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadRendyAntiTheftCCID", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> UploadRendyAntiTheftCCIDAsync(string UnitSerialNumber, string StageCode, string Workstation, string ProductSerialNumber, string AntiTheftCode, string CCID, string UserID);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadTpsUpnInfo", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string UploadTpsUpnInfo(string UnitPartNumber, string StageCode, string InfoName, string InfoValue);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadTpsUpnInfo", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> UploadTpsUpnInfoAsync(string UnitPartNumber, string StageCode, string InfoName, string InfoValue);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetTeNotReadyMoList", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.GetTeNotReadyMoListResponse GetTeNotReadyMoList(Tiering.ServiceReference.GetTeNotReadyMoListRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetTeNotReadyMoList", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.GetTeNotReadyMoListResponse> GetTeNotReadyMoListAsync(Tiering.ServiceReference.GetTeNotReadyMoListRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UpdateTeReadyFlagByMo", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string UpdateTeReadyFlagByMo(string MO, string StageCode, string TeProgramFlag);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UpdateTeReadyFlagByMo", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> UpdateTeReadyFlagByMoAsync(string MO, string StageCode, string TeProgramFlag);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetMoInfoByMo", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string GetMoInfoByMo(string MO, string StageCode, string InfoName);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetMoInfoByMo", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> GetMoInfoByMoAsync(string MO, string StageCode, string InfoName);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetMOItemByMo", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.GetMOItemByMoResponse GetMOItemByMo(Tiering.ServiceReference.GetMOItemByMoRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetMOItemByMo", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.GetMOItemByMoResponse> GetMOItemByMoAsync(Tiering.ServiceReference.GetMOItemByMoRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetTVKey", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        Tiering.ServiceReference.GetTVKeyResponse GetTVKey(Tiering.ServiceReference.GetTVKeyRequest request);
+        
+        // CODEGEN: Generating message contract since the operation has multiple return values.
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/GetTVKey", ReplyAction="*")]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.GetTVKeyResponse> GetTVKeyAsync(Tiering.ServiceReference.GetTVKeyRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadTVKey", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        string UploadTVKey(string UnitSerialNumber, string StageCode, string WorkStation, Tiering.ServiceReference.clsTVKeyItem[] TVKeyItems, bool UniqueCheckFlag);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://localhost/Tester.WebService/WebService/UploadTVKey", ReplyAction="*")]
+        System.Threading.Tasks.Task<string> UploadTVKeyAsync(string UnitSerialNumber, string StageCode, string WorkStation, Tiering.ServiceReference.clsTVKeyItem[] TVKeyItems, bool UniqueCheckFlag);
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetDefectUsnList", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetDefectUsnListRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string StageCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public System.DateTime DefectDateFrom;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        public System.DateTime DefectDateTo;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
+        [System.Xml.Serialization.XmlArrayItemAttribute("UnitSerialNumber")]
+        public string[] UnitSerialNumbers;
+        
+        public GetDefectUsnListRequest() {
+        }
+        
+        public GetDefectUsnListRequest(string StageCode, System.DateTime DefectDateFrom, System.DateTime DefectDateTo, string[] UnitSerialNumbers) {
+            this.StageCode = StageCode;
+            this.DefectDateFrom = DefectDateFrom;
+            this.DefectDateTo = DefectDateTo;
+            this.UnitSerialNumbers = UnitSerialNumbers;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetDefectUsnListResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetDefectUsnListResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string GetDefectUsnListResult;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        [System.Xml.Serialization.XmlArrayItemAttribute("UnitSerialNumber")]
+        public string[] UnitSerialNumbers;
+        
+        public GetDefectUsnListResponse() {
+        }
+        
+        public GetDefectUsnListResponse(string GetDefectUsnListResult, string[] UnitSerialNumbers) {
+            this.GetDefectUsnListResult = GetDefectUsnListResult;
+            this.UnitSerialNumbers = UnitSerialNumbers;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetUsnDefect", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetUsnDefectRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string UnitSerialNumber;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string StageCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        public System.Data.DataSet DataTable;
+        
+        public GetUsnDefectRequest() {
+        }
+        
+        public GetUsnDefectRequest(string UnitSerialNumber, string StageCode, System.Data.DataSet DataTable) {
+            this.UnitSerialNumber = UnitSerialNumber;
+            this.StageCode = StageCode;
+            this.DataTable = DataTable;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetUsnDefectResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetUsnDefectResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string GetUsnDefectResult;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public System.Data.DataSet DataTable;
+        
+        public GetUsnDefectResponse() {
+        }
+        
+        public GetUsnDefectResponse(string GetUsnDefectResult, System.Data.DataSet DataTable) {
+            this.GetUsnDefectResult = GetUsnDefectResult;
+            this.DataTable = DataTable;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetLastTransactionData", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetLastTransactionDataRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string UnitSerialNumber;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string StageCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        public string Workstation;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
+        public string TransactionDate;
+        
+        public GetLastTransactionDataRequest() {
+        }
+        
+        public GetLastTransactionDataRequest(string UnitSerialNumber, string StageCode, string Workstation, string TransactionDate) {
+            this.UnitSerialNumber = UnitSerialNumber;
+            this.StageCode = StageCode;
+            this.Workstation = Workstation;
+            this.TransactionDate = TransactionDate;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetLastTransactionDataResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetLastTransactionDataResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string GetLastTransactionDataResult;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string Workstation;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        public string TransactionDate;
+        
+        public GetLastTransactionDataResponse() {
+        }
+        
+        public GetLastTransactionDataResponse(string GetLastTransactionDataResult, string Workstation, string TransactionDate) {
+            this.GetLastTransactionDataResult = GetLastTransactionDataResult;
+            this.Workstation = Workstation;
+            this.TransactionDate = TransactionDate;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetLastFixtureId", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetLastFixtureIdRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string UnitSerialNumber;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string StageCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        public string FixtureId;
+        
+        public GetLastFixtureIdRequest() {
+        }
+        
+        public GetLastFixtureIdRequest(string UnitSerialNumber, string StageCode, string FixtureId) {
+            this.UnitSerialNumber = UnitSerialNumber;
+            this.StageCode = StageCode;
+            this.FixtureId = FixtureId;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetLastFixtureIdResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetLastFixtureIdResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string GetLastFixtureIdResult;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string FixtureId;
+        
+        public GetLastFixtureIdResponse() {
+        }
+        
+        public GetLastFixtureIdResponse(string GetLastFixtureIdResult, string FixtureId) {
+            this.GetLastFixtureIdResult = GetLastFixtureIdResult;
+            this.FixtureId = FixtureId;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetUsnRepair", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetUsnRepairRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string UnitSerialNumber;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string StageCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        public System.Data.DataSet DataTable;
+        
+        public GetUsnRepairRequest() {
+        }
+        
+        public GetUsnRepairRequest(string UnitSerialNumber, string StageCode, System.Data.DataSet DataTable) {
+            this.UnitSerialNumber = UnitSerialNumber;
+            this.StageCode = StageCode;
+            this.DataTable = DataTable;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetUsnRepairResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetUsnRepairResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string GetUsnRepairResult;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public System.Data.DataSet DataTable;
+        
+        public GetUsnRepairResponse() {
+        }
+        
+        public GetUsnRepairResponse(string GetUsnRepairResult, System.Data.DataSet DataTable) {
+            this.GetUsnRepairResult = GetUsnRepairResult;
+            this.DataTable = DataTable;
+        }
     }
     
     /// <remarks/>
@@ -1445,25 +1736,335 @@ namespace Tiering.ServiceReference {
     [System.Diagnostics.DebuggerStepThroughAttribute()]
     [System.ComponentModel.DesignerCategoryAttribute("code")]
     [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class clsKtlOutEvent : object, System.ComponentModel.INotifyPropertyChanged {
+    public partial class clsKeyValue : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private string resultField;
+        
+        private string keyField;
+        
+        private string valueField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public string Result {
+            get {
+                return this.resultField;
+            }
+            set {
+                this.resultField = value;
+                this.RaisePropertyChanged("Result");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string Key {
+            get {
+                return this.keyField;
+            }
+            set {
+                this.keyField = value;
+                this.RaisePropertyChanged("Key");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public string Value {
+            get {
+                return this.valueField;
+            }
+            set {
+                this.valueField = value;
+                this.RaisePropertyChanged("Value");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class clsTVKeyItem : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private string keyTypeField;
+        
+        private string keyValueField;
+        
+        private string keyValue2Field;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public string KeyType {
+            get {
+                return this.keyTypeField;
+            }
+            set {
+                this.keyTypeField = value;
+                this.RaisePropertyChanged("KeyType");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string KeyValue {
+            get {
+                return this.keyValueField;
+            }
+            set {
+                this.keyValueField = value;
+                this.RaisePropertyChanged("KeyValue");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public string KeyValue2 {
+            get {
+                return this.keyValue2Field;
+            }
+            set {
+                this.keyValue2Field = value;
+                this.RaisePropertyChanged("KeyValue2");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class clsTVKeyData : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private clsTVKeyItem[] tVKeyItemsField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlArrayAttribute(Order=0)]
+        public clsTVKeyItem[] TVKeyItems {
+            get {
+                return this.tVKeyItemsField;
+            }
+            set {
+                this.tVKeyItemsField = value;
+                this.RaisePropertyChanged("TVKeyItems");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class clsEngravingInfo : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private string resultField;
         
         private string uSNField;
         
-        private string lineField;
+        private string nextStageField;
         
-        private string workstationField;
+        private string uPNField;
         
-        private string locationField;
+        private string snField;
         
-        private string ipField;
+        private string moField;
         
-        private string portField;
+        private string createDateField;
         
-        private string hardwareNodeIdField;
+        private string cPNField;
         
-        private string commandField;
+        private string wLANCPNField;
         
-        private string dataField;
+        private string rATINGCPNField;
+        
+        private string eNGRAVINGFLAGField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public string Result {
+            get {
+                return this.resultField;
+            }
+            set {
+                this.resultField = value;
+                this.RaisePropertyChanged("Result");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string USN {
+            get {
+                return this.uSNField;
+            }
+            set {
+                this.uSNField = value;
+                this.RaisePropertyChanged("USN");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public string NextStage {
+            get {
+                return this.nextStageField;
+            }
+            set {
+                this.nextStageField = value;
+                this.RaisePropertyChanged("NextStage");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
+        public string UPN {
+            get {
+                return this.uPNField;
+            }
+            set {
+                this.uPNField = value;
+                this.RaisePropertyChanged("UPN");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
+        public string SN {
+            get {
+                return this.snField;
+            }
+            set {
+                this.snField = value;
+                this.RaisePropertyChanged("SN");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=5)]
+        public string MO {
+            get {
+                return this.moField;
+            }
+            set {
+                this.moField = value;
+                this.RaisePropertyChanged("MO");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=6)]
+        public string CreateDate {
+            get {
+                return this.createDateField;
+            }
+            set {
+                this.createDateField = value;
+                this.RaisePropertyChanged("CreateDate");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=7)]
+        public string CPN {
+            get {
+                return this.cPNField;
+            }
+            set {
+                this.cPNField = value;
+                this.RaisePropertyChanged("CPN");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=8)]
+        public string WLANCPN {
+            get {
+                return this.wLANCPNField;
+            }
+            set {
+                this.wLANCPNField = value;
+                this.RaisePropertyChanged("WLANCPN");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=9)]
+        public string RATINGCPN {
+            get {
+                return this.rATINGCPNField;
+            }
+            set {
+                this.rATINGCPNField = value;
+                this.RaisePropertyChanged("RATINGCPN");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=10)]
+        public string ENGRAVINGFLAG {
+            get {
+                return this.eNGRAVINGFLAGField;
+            }
+            set {
+                this.eNGRAVINGFLAGField = value;
+                this.RaisePropertyChanged("ENGRAVINGFLAG");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class clsUSNIDValue : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private string uSNField;
+        
+        private string iDValueField;
         
         /// <remarks/>
         [System.Xml.Serialization.XmlElementAttribute(Order=0)]
@@ -1479,97 +2080,767 @@ namespace Tiering.ServiceReference {
         
         /// <remarks/>
         [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string Line {
+        public string IDValue {
             get {
-                return this.lineField;
+                return this.iDValueField;
             }
             set {
-                this.lineField = value;
-                this.RaisePropertyChanged("Line");
+                this.iDValueField = value;
+                this.RaisePropertyChanged("IDValue");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class clsMOIDValue : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private string moField;
+        
+        private clsUSNIDValue[] uSNIDValueField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public string MO {
+            get {
+                return this.moField;
+            }
+            set {
+                this.moField = value;
+                this.RaisePropertyChanged("MO");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlArrayAttribute(Order=1)]
+        public clsUSNIDValue[] USNIDValue {
+            get {
+                return this.uSNIDValueField;
+            }
+            set {
+                this.uSNIDValueField = value;
+                this.RaisePropertyChanged("USNIDValue");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class clsJDMD3FileJobInfo : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private string resultField;
+        
+        private string requestIDField;
+        
+        private string plantField;
+        
+        private string requestDateField;
+        
+        private string statusField;
+        
+        private string requestTypeField;
+        
+        private string fileNameField;
+        
+        private string localFilePathField;
+        
+        private string errorMessageField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public string Result {
+            get {
+                return this.resultField;
+            }
+            set {
+                this.resultField = value;
+                this.RaisePropertyChanged("Result");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string RequestID {
+            get {
+                return this.requestIDField;
+            }
+            set {
+                this.requestIDField = value;
+                this.RaisePropertyChanged("RequestID");
             }
         }
         
         /// <remarks/>
         [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public string Workstation {
+        public string Plant {
             get {
-                return this.workstationField;
+                return this.plantField;
             }
             set {
-                this.workstationField = value;
-                this.RaisePropertyChanged("Workstation");
+                this.plantField = value;
+                this.RaisePropertyChanged("Plant");
             }
         }
         
         /// <remarks/>
         [System.Xml.Serialization.XmlElementAttribute(Order=3)]
-        public string Location {
+        public string RequestDate {
             get {
-                return this.locationField;
+                return this.requestDateField;
             }
             set {
-                this.locationField = value;
-                this.RaisePropertyChanged("Location");
+                this.requestDateField = value;
+                this.RaisePropertyChanged("RequestDate");
             }
         }
         
         /// <remarks/>
         [System.Xml.Serialization.XmlElementAttribute(Order=4)]
-        public string Ip {
+        public string Status {
             get {
-                return this.ipField;
+                return this.statusField;
             }
             set {
-                this.ipField = value;
-                this.RaisePropertyChanged("Ip");
+                this.statusField = value;
+                this.RaisePropertyChanged("Status");
             }
         }
         
         /// <remarks/>
         [System.Xml.Serialization.XmlElementAttribute(Order=5)]
-        public string Port {
+        public string RequestType {
             get {
-                return this.portField;
+                return this.requestTypeField;
             }
             set {
-                this.portField = value;
-                this.RaisePropertyChanged("Port");
+                this.requestTypeField = value;
+                this.RaisePropertyChanged("RequestType");
             }
         }
         
         /// <remarks/>
         [System.Xml.Serialization.XmlElementAttribute(Order=6)]
-        public string HardwareNodeId {
+        public string FileName {
             get {
-                return this.hardwareNodeIdField;
+                return this.fileNameField;
             }
             set {
-                this.hardwareNodeIdField = value;
-                this.RaisePropertyChanged("HardwareNodeId");
+                this.fileNameField = value;
+                this.RaisePropertyChanged("FileName");
             }
         }
         
         /// <remarks/>
         [System.Xml.Serialization.XmlElementAttribute(Order=7)]
-        public string Command {
+        public string LocalFilePath {
             get {
-                return this.commandField;
+                return this.localFilePathField;
             }
             set {
-                this.commandField = value;
-                this.RaisePropertyChanged("Command");
+                this.localFilePathField = value;
+                this.RaisePropertyChanged("LocalFilePath");
             }
         }
         
         /// <remarks/>
         [System.Xml.Serialization.XmlElementAttribute(Order=8)]
-        public string Data {
+        public string ErrorMessage {
             get {
-                return this.dataField;
+                return this.errorMessageField;
             }
             set {
-                this.dataField = value;
-                this.RaisePropertyChanged("Data");
+                this.errorMessageField = value;
+                this.RaisePropertyChanged("ErrorMessage");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class clsUnitCfiHwInfo : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private string unitSerialNumberField;
+        
+        private string soundCardField;
+        
+        private string vIDMemoryField;
+        
+        private string cDTypeField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public string UnitSerialNumber {
+            get {
+                return this.unitSerialNumberField;
+            }
+            set {
+                this.unitSerialNumberField = value;
+                this.RaisePropertyChanged("UnitSerialNumber");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string SoundCard {
+            get {
+                return this.soundCardField;
+            }
+            set {
+                this.soundCardField = value;
+                this.RaisePropertyChanged("SoundCard");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public string VIDMemory {
+            get {
+                return this.vIDMemoryField;
+            }
+            set {
+                this.vIDMemoryField = value;
+                this.RaisePropertyChanged("VIDMemory");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
+        public string CDType {
+            get {
+                return this.cDTypeField;
+            }
+            set {
+                this.cDTypeField = value;
+                this.RaisePropertyChanged("CDType");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class clsUnitCfiData : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private string resultField;
+        
+        private string unitSerialNumberField;
+        
+        private string sINumberField;
+        
+        private string isCFIField;
+        
+        private string isK661HField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public string Result {
+            get {
+                return this.resultField;
+            }
+            set {
+                this.resultField = value;
+                this.RaisePropertyChanged("Result");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string UnitSerialNumber {
+            get {
+                return this.unitSerialNumberField;
+            }
+            set {
+                this.unitSerialNumberField = value;
+                this.RaisePropertyChanged("UnitSerialNumber");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public string SINumber {
+            get {
+                return this.sINumberField;
+            }
+            set {
+                this.sINumberField = value;
+                this.RaisePropertyChanged("SINumber");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
+        public string IsCFI {
+            get {
+                return this.isCFIField;
+            }
+            set {
+                this.isCFIField = value;
+                this.RaisePropertyChanged("IsCFI");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
+        public string IsK661H {
+            get {
+                return this.isK661HField;
+            }
+            set {
+                this.isK661HField = value;
+                this.RaisePropertyChanged("IsK661H");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class clsSINumberInfo : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private string resultField;
+        
+        private string sINumberField;
+        
+        private string revisionField;
+        
+        private string sISyncStatusField;
+        
+        private string lastUseTimeField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public string Result {
+            get {
+                return this.resultField;
+            }
+            set {
+                this.resultField = value;
+                this.RaisePropertyChanged("Result");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string SINumber {
+            get {
+                return this.sINumberField;
+            }
+            set {
+                this.sINumberField = value;
+                this.RaisePropertyChanged("SINumber");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public string Revision {
+            get {
+                return this.revisionField;
+            }
+            set {
+                this.revisionField = value;
+                this.RaisePropertyChanged("Revision");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
+        public string SISyncStatus {
+            get {
+                return this.sISyncStatusField;
+            }
+            set {
+                this.sISyncStatusField = value;
+                this.RaisePropertyChanged("SISyncStatus");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
+        public string LastUseTime {
+            get {
+                return this.lastUseTimeField;
+            }
+            set {
+                this.lastUseTimeField = value;
+                this.RaisePropertyChanged("LastUseTime");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class clsComponent : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private string componentPNField;
+        
+        private string componentSNField;
+        
+        private string componentCategoryField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public string ComponentPN {
+            get {
+                return this.componentPNField;
+            }
+            set {
+                this.componentPNField = value;
+                this.RaisePropertyChanged("ComponentPN");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string ComponentSN {
+            get {
+                return this.componentSNField;
+            }
+            set {
+                this.componentSNField = value;
+                this.RaisePropertyChanged("ComponentSN");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public string ComponentCategory {
+            get {
+                return this.componentCategoryField;
+            }
+            set {
+                this.componentCategoryField = value;
+                this.RaisePropertyChanged("ComponentCategory");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class clsNodeData : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private int nodeSeqField;
+        
+        private string nodeSerialNumberField;
+        
+        private string nodeServiceTagField;
+        
+        private clsComponent[] componentsField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public int NodeSeq {
+            get {
+                return this.nodeSeqField;
+            }
+            set {
+                this.nodeSeqField = value;
+                this.RaisePropertyChanged("NodeSeq");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string NodeSerialNumber {
+            get {
+                return this.nodeSerialNumberField;
+            }
+            set {
+                this.nodeSerialNumberField = value;
+                this.RaisePropertyChanged("NodeSerialNumber");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public string NodeServiceTag {
+            get {
+                return this.nodeServiceTagField;
+            }
+            set {
+                this.nodeServiceTagField = value;
+                this.RaisePropertyChanged("NodeServiceTag");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlArrayAttribute(Order=3)]
+        public clsComponent[] Components {
+            get {
+                return this.componentsField;
+            }
+            set {
+                this.componentsField = value;
+                this.RaisePropertyChanged("Components");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class clsDcsChassisInfo : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private string cRDNumberField;
+        
+        private clsNodeData[] nodesField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public string CRDNumber {
+            get {
+                return this.cRDNumberField;
+            }
+            set {
+                this.cRDNumberField = value;
+                this.RaisePropertyChanged("CRDNumber");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlArrayAttribute(Order=1)]
+        public clsNodeData[] Nodes {
+            get {
+                return this.nodesField;
+            }
+            set {
+                this.nodesField = value;
+                this.RaisePropertyChanged("Nodes");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class clsSonyIDData : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private string iDCodeField;
+        
+        private string iDDataField;
+        
+        private string iDTagField;
+        
+        private short scrapFlagField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public string IDCode {
+            get {
+                return this.iDCodeField;
+            }
+            set {
+                this.iDCodeField = value;
+                this.RaisePropertyChanged("IDCode");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string IDData {
+            get {
+                return this.iDDataField;
+            }
+            set {
+                this.iDDataField = value;
+                this.RaisePropertyChanged("IDData");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public string IDTag {
+            get {
+                return this.iDTagField;
+            }
+            set {
+                this.iDTagField = value;
+                this.RaisePropertyChanged("IDTag");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
+        public short ScrapFlag {
+            get {
+                return this.scrapFlagField;
+            }
+            set {
+                this.scrapFlagField = value;
+                this.RaisePropertyChanged("ScrapFlag");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class clsPreparedMO : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private string moField;
+        
+        private short minSeqField;
+        
+        private short maxSeqField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public string MO {
+            get {
+                return this.moField;
+            }
+            set {
+                this.moField = value;
+                this.RaisePropertyChanged("MO");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public short MinSeq {
+            get {
+                return this.minSeqField;
+            }
+            set {
+                this.minSeqField = value;
+                this.RaisePropertyChanged("MinSeq");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public short MaxSeq {
+            get {
+                return this.maxSeqField;
+            }
+            set {
+                this.maxSeqField = value;
+                this.RaisePropertyChanged("MaxSeq");
             }
         }
         
@@ -2542,6 +3813,66 @@ namespace Tiering.ServiceReference {
             set {
                 this.typeField = value;
                 this.RaisePropertyChanged("Type");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(TypeName="clsMOItem", Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class clsMOItem1 : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private string resultField;
+        
+        private string cPNField;
+        
+        private string categoryField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public string Result {
+            get {
+                return this.resultField;
+            }
+            set {
+                this.resultField = value;
+                this.RaisePropertyChanged("Result");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string CPN {
+            get {
+                return this.cPNField;
+            }
+            set {
+                this.cPNField = value;
+                this.RaisePropertyChanged("CPN");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public string Category {
+            get {
+                return this.categoryField;
+            }
+            set {
+                this.categoryField = value;
+                this.RaisePropertyChanged("Category");
             }
         }
         
@@ -3746,6 +5077,2826 @@ namespace Tiering.ServiceReference {
             set {
                 this.codeField = value;
                 this.RaisePropertyChanged("Code");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class clsCompareItem : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private string compareItemField;
+        
+        private bool compareResultField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public string CompareItem {
+            get {
+                return this.compareItemField;
+            }
+            set {
+                this.compareItemField = value;
+                this.RaisePropertyChanged("CompareItem");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public bool CompareResult {
+            get {
+                return this.compareResultField;
+            }
+            set {
+                this.compareResultField = value;
+                this.RaisePropertyChanged("CompareResult");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class RtnCallApiData : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private bool resultField;
+        
+        private string infoField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public bool result {
+            get {
+                return this.resultField;
+            }
+            set {
+                this.resultField = value;
+                this.RaisePropertyChanged("result");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string info {
+            get {
+                return this.infoField;
+            }
+            set {
+                this.infoField = value;
+                this.RaisePropertyChanged("info");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class CallApiData : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private string m_apiFunctionField;
+        
+        private string m_apiUrlField;
+        
+        private string m_tokenField;
+        
+        private string m_headerField;
+        
+        private string m_methodField;
+        
+        private string m_dataJsonField;
+        
+        private string apiFunctionField;
+        
+        private string apiUrlField;
+        
+        private string tokenField;
+        
+        private string headerField;
+        
+        private string methodField;
+        
+        private string dataJsonField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public string m_apiFunction {
+            get {
+                return this.m_apiFunctionField;
+            }
+            set {
+                this.m_apiFunctionField = value;
+                this.RaisePropertyChanged("m_apiFunction");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string m_apiUrl {
+            get {
+                return this.m_apiUrlField;
+            }
+            set {
+                this.m_apiUrlField = value;
+                this.RaisePropertyChanged("m_apiUrl");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public string m_token {
+            get {
+                return this.m_tokenField;
+            }
+            set {
+                this.m_tokenField = value;
+                this.RaisePropertyChanged("m_token");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
+        public string m_header {
+            get {
+                return this.m_headerField;
+            }
+            set {
+                this.m_headerField = value;
+                this.RaisePropertyChanged("m_header");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
+        public string m_method {
+            get {
+                return this.m_methodField;
+            }
+            set {
+                this.m_methodField = value;
+                this.RaisePropertyChanged("m_method");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=5)]
+        public string m_dataJson {
+            get {
+                return this.m_dataJsonField;
+            }
+            set {
+                this.m_dataJsonField = value;
+                this.RaisePropertyChanged("m_dataJson");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=6)]
+        public string apiFunction {
+            get {
+                return this.apiFunctionField;
+            }
+            set {
+                this.apiFunctionField = value;
+                this.RaisePropertyChanged("apiFunction");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=7)]
+        public string apiUrl {
+            get {
+                return this.apiUrlField;
+            }
+            set {
+                this.apiUrlField = value;
+                this.RaisePropertyChanged("apiUrl");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=8)]
+        public string token {
+            get {
+                return this.tokenField;
+            }
+            set {
+                this.tokenField = value;
+                this.RaisePropertyChanged("token");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=9)]
+        public string header {
+            get {
+                return this.headerField;
+            }
+            set {
+                this.headerField = value;
+                this.RaisePropertyChanged("header");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=10)]
+        public string method {
+            get {
+                return this.methodField;
+            }
+            set {
+                this.methodField = value;
+                this.RaisePropertyChanged("method");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=11)]
+        public string dataJson {
+            get {
+                return this.dataJsonField;
+            }
+            set {
+                this.dataJsonField = value;
+                this.RaisePropertyChanged("dataJson");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class stcGetLocInfo : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private int retcodeField;
+        
+        private string messageField;
+        
+        private System.Data.DataSet dataField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public int retcode {
+            get {
+                return this.retcodeField;
+            }
+            set {
+                this.retcodeField = value;
+                this.RaisePropertyChanged("retcode");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string message {
+            get {
+                return this.messageField;
+            }
+            set {
+                this.messageField = value;
+                this.RaisePropertyChanged("message");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public System.Data.DataSet data {
+            get {
+                return this.dataField;
+            }
+            set {
+                this.dataField = value;
+                this.RaisePropertyChanged("data");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class stcDeductCPN : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private int retcodeField;
+        
+        private string messageField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public int retcode {
+            get {
+                return this.retcodeField;
+            }
+            set {
+                this.retcodeField = value;
+                this.RaisePropertyChanged("retcode");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string message {
+            get {
+                return this.messageField;
+            }
+            set {
+                this.messageField = value;
+                this.RaisePropertyChanged("message");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class stcD2PickUpReturn : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private int retcodeField;
+        
+        private string messageField;
+        
+        private System.Data.DataSet dataField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public int retcode {
+            get {
+                return this.retcodeField;
+            }
+            set {
+                this.retcodeField = value;
+                this.RaisePropertyChanged("retcode");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string message {
+            get {
+                return this.messageField;
+            }
+            set {
+                this.messageField = value;
+                this.RaisePropertyChanged("message");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public System.Data.DataSet data {
+            get {
+                return this.dataField;
+            }
+            set {
+                this.dataField = value;
+                this.RaisePropertyChanged("data");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Basic.WebService/WebService")]
+    public partial class clsUSNItem : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private int positionField;
+        
+        private string moField;
+        
+        private string cSNField;
+        
+        private string cPNField;
+        
+        private string cATEGORYField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public int Position {
+            get {
+                return this.positionField;
+            }
+            set {
+                this.positionField = value;
+                this.RaisePropertyChanged("Position");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string MO {
+            get {
+                return this.moField;
+            }
+            set {
+                this.moField = value;
+                this.RaisePropertyChanged("MO");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public string CSN {
+            get {
+                return this.cSNField;
+            }
+            set {
+                this.cSNField = value;
+                this.RaisePropertyChanged("CSN");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
+        public string CPN {
+            get {
+                return this.cPNField;
+            }
+            set {
+                this.cPNField = value;
+                this.RaisePropertyChanged("CPN");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
+        public string CATEGORY {
+            get {
+                return this.cATEGORYField;
+            }
+            set {
+                this.cATEGORYField = value;
+                this.RaisePropertyChanged("CATEGORY");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Basic.WebService/WebService")]
+    public partial class clsUSN : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private string uSNField;
+        
+        private string uPNField;
+        
+        private string moField;
+        
+        private string cATEGORYField;
+        
+        private string lineField;
+        
+        private string stageField;
+        
+        private string nextStageField;
+        
+        private string tourField;
+        
+        private string statusField;
+        
+        private string oldUSNField;
+        
+        private System.DateTime createDateField;
+        
+        private System.DateTime updateDateField;
+        
+        private int eSOPCPNSeqField;
+        
+        private string routeNameField;
+        
+        private string startFromStageField;
+        
+        private string routeTourField;
+        
+        private string erpPalletIDField;
+        
+        private string lotNoField;
+        
+        private int groupSeqField;
+        
+        private bool needInsertSFCUSNINPROCESSField;
+        
+        private clsUSNItem[] uSNItemsField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public string USN {
+            get {
+                return this.uSNField;
+            }
+            set {
+                this.uSNField = value;
+                this.RaisePropertyChanged("USN");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string UPN {
+            get {
+                return this.uPNField;
+            }
+            set {
+                this.uPNField = value;
+                this.RaisePropertyChanged("UPN");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public string MO {
+            get {
+                return this.moField;
+            }
+            set {
+                this.moField = value;
+                this.RaisePropertyChanged("MO");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
+        public string CATEGORY {
+            get {
+                return this.cATEGORYField;
+            }
+            set {
+                this.cATEGORYField = value;
+                this.RaisePropertyChanged("CATEGORY");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
+        public string Line {
+            get {
+                return this.lineField;
+            }
+            set {
+                this.lineField = value;
+                this.RaisePropertyChanged("Line");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=5)]
+        public string Stage {
+            get {
+                return this.stageField;
+            }
+            set {
+                this.stageField = value;
+                this.RaisePropertyChanged("Stage");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=6)]
+        public string NextStage {
+            get {
+                return this.nextStageField;
+            }
+            set {
+                this.nextStageField = value;
+                this.RaisePropertyChanged("NextStage");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=7)]
+        public string Tour {
+            get {
+                return this.tourField;
+            }
+            set {
+                this.tourField = value;
+                this.RaisePropertyChanged("Tour");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=8)]
+        public string Status {
+            get {
+                return this.statusField;
+            }
+            set {
+                this.statusField = value;
+                this.RaisePropertyChanged("Status");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=9)]
+        public string OldUSN {
+            get {
+                return this.oldUSNField;
+            }
+            set {
+                this.oldUSNField = value;
+                this.RaisePropertyChanged("OldUSN");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=10)]
+        public System.DateTime CreateDate {
+            get {
+                return this.createDateField;
+            }
+            set {
+                this.createDateField = value;
+                this.RaisePropertyChanged("CreateDate");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=11)]
+        public System.DateTime UpdateDate {
+            get {
+                return this.updateDateField;
+            }
+            set {
+                this.updateDateField = value;
+                this.RaisePropertyChanged("UpdateDate");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=12)]
+        public int ESOPCPNSeq {
+            get {
+                return this.eSOPCPNSeqField;
+            }
+            set {
+                this.eSOPCPNSeqField = value;
+                this.RaisePropertyChanged("ESOPCPNSeq");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=13)]
+        public string RouteName {
+            get {
+                return this.routeNameField;
+            }
+            set {
+                this.routeNameField = value;
+                this.RaisePropertyChanged("RouteName");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=14)]
+        public string StartFromStage {
+            get {
+                return this.startFromStageField;
+            }
+            set {
+                this.startFromStageField = value;
+                this.RaisePropertyChanged("StartFromStage");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=15)]
+        public string RouteTour {
+            get {
+                return this.routeTourField;
+            }
+            set {
+                this.routeTourField = value;
+                this.RaisePropertyChanged("RouteTour");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=16)]
+        public string ErpPalletID {
+            get {
+                return this.erpPalletIDField;
+            }
+            set {
+                this.erpPalletIDField = value;
+                this.RaisePropertyChanged("ErpPalletID");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=17)]
+        public string LotNo {
+            get {
+                return this.lotNoField;
+            }
+            set {
+                this.lotNoField = value;
+                this.RaisePropertyChanged("LotNo");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=18)]
+        public int GroupSeq {
+            get {
+                return this.groupSeqField;
+            }
+            set {
+                this.groupSeqField = value;
+                this.RaisePropertyChanged("GroupSeq");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=19)]
+        public bool NeedInsertSFCUSNINPROCESS {
+            get {
+                return this.needInsertSFCUSNINPROCESSField;
+            }
+            set {
+                this.needInsertSFCUSNINPROCESSField = value;
+                this.RaisePropertyChanged("NeedInsertSFCUSNINPROCESS");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlArrayAttribute(Order=20)]
+        public clsUSNItem[] USNItems {
+            get {
+                return this.uSNItemsField;
+            }
+            set {
+                this.uSNItemsField = value;
+                this.RaisePropertyChanged("USNItems");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Basic.WebService/WebService")]
+    public partial class clsMOItem : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private int positionField;
+        
+        private string cPNField;
+        
+        private string cSNRuleField;
+        
+        private string categoryField;
+        
+        private int categorySeqField;
+        
+        private int sequenceField;
+        
+        private int eSOPStepField;
+        
+        private string stageCodeField;
+        
+        private int dayNField;
+        
+        private string aLTCPNField;
+        
+        private string aLTCSNRuleField;
+        
+        private int groupSeqField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public int Position {
+            get {
+                return this.positionField;
+            }
+            set {
+                this.positionField = value;
+                this.RaisePropertyChanged("Position");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string CPN {
+            get {
+                return this.cPNField;
+            }
+            set {
+                this.cPNField = value;
+                this.RaisePropertyChanged("CPN");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public string CSNRule {
+            get {
+                return this.cSNRuleField;
+            }
+            set {
+                this.cSNRuleField = value;
+                this.RaisePropertyChanged("CSNRule");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
+        public string Category {
+            get {
+                return this.categoryField;
+            }
+            set {
+                this.categoryField = value;
+                this.RaisePropertyChanged("Category");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
+        public int CategorySeq {
+            get {
+                return this.categorySeqField;
+            }
+            set {
+                this.categorySeqField = value;
+                this.RaisePropertyChanged("CategorySeq");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=5)]
+        public int Sequence {
+            get {
+                return this.sequenceField;
+            }
+            set {
+                this.sequenceField = value;
+                this.RaisePropertyChanged("Sequence");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=6)]
+        public int ESOPStep {
+            get {
+                return this.eSOPStepField;
+            }
+            set {
+                this.eSOPStepField = value;
+                this.RaisePropertyChanged("ESOPStep");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=7)]
+        public string StageCode {
+            get {
+                return this.stageCodeField;
+            }
+            set {
+                this.stageCodeField = value;
+                this.RaisePropertyChanged("StageCode");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=8)]
+        public int DayN {
+            get {
+                return this.dayNField;
+            }
+            set {
+                this.dayNField = value;
+                this.RaisePropertyChanged("DayN");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=9)]
+        public string ALTCPN {
+            get {
+                return this.aLTCPNField;
+            }
+            set {
+                this.aLTCPNField = value;
+                this.RaisePropertyChanged("ALTCPN");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=10)]
+        public string ALTCSNRule {
+            get {
+                return this.aLTCSNRuleField;
+            }
+            set {
+                this.aLTCSNRuleField = value;
+                this.RaisePropertyChanged("ALTCSNRule");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=11)]
+        public int GroupSeq {
+            get {
+                return this.groupSeqField;
+            }
+            set {
+                this.groupSeqField = value;
+                this.RaisePropertyChanged("GroupSeq");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Basic.WebService/WebService")]
+    public partial class clsMoInfo : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private int x3CField;
+        
+        private string productGroupField;
+        
+        private int k3TypeField;
+        
+        private string countryCodeField;
+        
+        private string pCIDField;
+        
+        private int bSaMField;
+        
+        private string specSheetVerField;
+        
+        private string specLabelVerField;
+        
+        private string crdModelField;
+        
+        private string softloadPNField;
+        
+        private string crdNumberField;
+        
+        private int is220VField;
+        
+        private int potomacField;
+        
+        private int cFIField;
+        
+        private int picassoField;
+        
+        private string hardwareField;
+        
+        private string versionField;
+        
+        private int urgentMoField;
+        
+        private string fwField;
+        
+        private string vintageField;
+        
+        private string biosField;
+        
+        private string headCodeField;
+        
+        private string mBSNFRUField;
+        
+        private string mBSNECNumberField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public int X3C {
+            get {
+                return this.x3CField;
+            }
+            set {
+                this.x3CField = value;
+                this.RaisePropertyChanged("X3C");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string ProductGroup {
+            get {
+                return this.productGroupField;
+            }
+            set {
+                this.productGroupField = value;
+                this.RaisePropertyChanged("ProductGroup");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public int K3Type {
+            get {
+                return this.k3TypeField;
+            }
+            set {
+                this.k3TypeField = value;
+                this.RaisePropertyChanged("K3Type");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
+        public string CountryCode {
+            get {
+                return this.countryCodeField;
+            }
+            set {
+                this.countryCodeField = value;
+                this.RaisePropertyChanged("CountryCode");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
+        public string PCID {
+            get {
+                return this.pCIDField;
+            }
+            set {
+                this.pCIDField = value;
+                this.RaisePropertyChanged("PCID");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=5)]
+        public int BSaM {
+            get {
+                return this.bSaMField;
+            }
+            set {
+                this.bSaMField = value;
+                this.RaisePropertyChanged("BSaM");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=6)]
+        public string SpecSheetVer {
+            get {
+                return this.specSheetVerField;
+            }
+            set {
+                this.specSheetVerField = value;
+                this.RaisePropertyChanged("SpecSheetVer");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=7)]
+        public string SpecLabelVer {
+            get {
+                return this.specLabelVerField;
+            }
+            set {
+                this.specLabelVerField = value;
+                this.RaisePropertyChanged("SpecLabelVer");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=8)]
+        public string CrdModel {
+            get {
+                return this.crdModelField;
+            }
+            set {
+                this.crdModelField = value;
+                this.RaisePropertyChanged("CrdModel");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=9)]
+        public string SoftloadPN {
+            get {
+                return this.softloadPNField;
+            }
+            set {
+                this.softloadPNField = value;
+                this.RaisePropertyChanged("SoftloadPN");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=10)]
+        public string CrdNumber {
+            get {
+                return this.crdNumberField;
+            }
+            set {
+                this.crdNumberField = value;
+                this.RaisePropertyChanged("CrdNumber");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=11)]
+        public int Is220V {
+            get {
+                return this.is220VField;
+            }
+            set {
+                this.is220VField = value;
+                this.RaisePropertyChanged("Is220V");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=12)]
+        public int Potomac {
+            get {
+                return this.potomacField;
+            }
+            set {
+                this.potomacField = value;
+                this.RaisePropertyChanged("Potomac");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=13)]
+        public int CFI {
+            get {
+                return this.cFIField;
+            }
+            set {
+                this.cFIField = value;
+                this.RaisePropertyChanged("CFI");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=14)]
+        public int Picasso {
+            get {
+                return this.picassoField;
+            }
+            set {
+                this.picassoField = value;
+                this.RaisePropertyChanged("Picasso");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=15)]
+        public string Hardware {
+            get {
+                return this.hardwareField;
+            }
+            set {
+                this.hardwareField = value;
+                this.RaisePropertyChanged("Hardware");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=16)]
+        public string Version {
+            get {
+                return this.versionField;
+            }
+            set {
+                this.versionField = value;
+                this.RaisePropertyChanged("Version");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=17)]
+        public int UrgentMo {
+            get {
+                return this.urgentMoField;
+            }
+            set {
+                this.urgentMoField = value;
+                this.RaisePropertyChanged("UrgentMo");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=18)]
+        public string FW {
+            get {
+                return this.fwField;
+            }
+            set {
+                this.fwField = value;
+                this.RaisePropertyChanged("FW");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=19)]
+        public string Vintage {
+            get {
+                return this.vintageField;
+            }
+            set {
+                this.vintageField = value;
+                this.RaisePropertyChanged("Vintage");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=20)]
+        public string Bios {
+            get {
+                return this.biosField;
+            }
+            set {
+                this.biosField = value;
+                this.RaisePropertyChanged("Bios");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=21)]
+        public string HeadCode {
+            get {
+                return this.headCodeField;
+            }
+            set {
+                this.headCodeField = value;
+                this.RaisePropertyChanged("HeadCode");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=22)]
+        public string MBSNFRU {
+            get {
+                return this.mBSNFRUField;
+            }
+            set {
+                this.mBSNFRUField = value;
+                this.RaisePropertyChanged("MBSNFRU");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=23)]
+        public string MBSNECNumber {
+            get {
+                return this.mBSNECNumberField;
+            }
+            set {
+                this.mBSNECNumberField = value;
+                this.RaisePropertyChanged("MBSNECNumber");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Basic.WebService/WebService")]
+    public partial class clsMOReady : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private bool tPSFlagField;
+        
+        private bool labelFlagField;
+        
+        private bool uSNFlagField;
+        
+        private bool eSOPFlagField;
+        
+        private bool readyFlagField;
+        
+        private bool pTLFlagField;
+        
+        private bool lCFlagField;
+        
+        private bool cISFlagField;
+        
+        private bool rFIDFlagField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public bool TPSFlag {
+            get {
+                return this.tPSFlagField;
+            }
+            set {
+                this.tPSFlagField = value;
+                this.RaisePropertyChanged("TPSFlag");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public bool LabelFlag {
+            get {
+                return this.labelFlagField;
+            }
+            set {
+                this.labelFlagField = value;
+                this.RaisePropertyChanged("LabelFlag");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public bool USNFlag {
+            get {
+                return this.uSNFlagField;
+            }
+            set {
+                this.uSNFlagField = value;
+                this.RaisePropertyChanged("USNFlag");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
+        public bool ESOPFlag {
+            get {
+                return this.eSOPFlagField;
+            }
+            set {
+                this.eSOPFlagField = value;
+                this.RaisePropertyChanged("ESOPFlag");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
+        public bool ReadyFlag {
+            get {
+                return this.readyFlagField;
+            }
+            set {
+                this.readyFlagField = value;
+                this.RaisePropertyChanged("ReadyFlag");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=5)]
+        public bool PTLFlag {
+            get {
+                return this.pTLFlagField;
+            }
+            set {
+                this.pTLFlagField = value;
+                this.RaisePropertyChanged("PTLFlag");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=6)]
+        public bool LCFlag {
+            get {
+                return this.lCFlagField;
+            }
+            set {
+                this.lCFlagField = value;
+                this.RaisePropertyChanged("LCFlag");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=7)]
+        public bool CISFlag {
+            get {
+                return this.cISFlagField;
+            }
+            set {
+                this.cISFlagField = value;
+                this.RaisePropertyChanged("CISFlag");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=8)]
+        public bool RFIDFlag {
+            get {
+                return this.rFIDFlagField;
+            }
+            set {
+                this.rFIDFlagField = value;
+                this.RaisePropertyChanged("RFIDFlag");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Basic.WebService/WebService")]
+    public partial class clsMO : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private string moField;
+        
+        private int lotField;
+        
+        private string uPNField;
+        
+        private string customerPNField;
+        
+        private string lineField;
+        
+        private System.DateTime planDateField;
+        
+        private System.DateTime createDateField;
+        
+        private System.DateTime updateDateField;
+        
+        private int inputField;
+        
+        private int outputField;
+        
+        private string statusField;
+        
+        private string soField;
+        
+        private string sOLineField;
+        
+        private string bIOSVerField;
+        
+        private string prodTypeField;
+        
+        private int shippingTypeField;
+        
+        private string routeField;
+        
+        private string uSNRuleField;
+        
+        private string prodBrandField;
+        
+        private string mFGTypeField;
+        
+        private string customNumField;
+        
+        private string customPOField;
+        
+        private string endCustomPOField;
+        
+        private string mBVersionField;
+        
+        private int mOTypeField;
+        
+        private string modelField;
+        
+        private string modelFamilyField;
+        
+        private string eCNumberField;
+        
+        private int unitPerPCBField;
+        
+        private string fRUField;
+        
+        private string cPNOField;
+        
+        private string mBSNCPNField;
+        
+        private string mBSNVERField;
+        
+        private string storageLocField;
+        
+        private clsMOReady moReadyField;
+        
+        private clsMoInfo moInfoField;
+        
+        private clsMOItem[] moItemsField;
+        
+        private int moConfigIDField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public string MO {
+            get {
+                return this.moField;
+            }
+            set {
+                this.moField = value;
+                this.RaisePropertyChanged("MO");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public int Lot {
+            get {
+                return this.lotField;
+            }
+            set {
+                this.lotField = value;
+                this.RaisePropertyChanged("Lot");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public string UPN {
+            get {
+                return this.uPNField;
+            }
+            set {
+                this.uPNField = value;
+                this.RaisePropertyChanged("UPN");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
+        public string CustomerPN {
+            get {
+                return this.customerPNField;
+            }
+            set {
+                this.customerPNField = value;
+                this.RaisePropertyChanged("CustomerPN");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
+        public string Line {
+            get {
+                return this.lineField;
+            }
+            set {
+                this.lineField = value;
+                this.RaisePropertyChanged("Line");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=5)]
+        public System.DateTime PlanDate {
+            get {
+                return this.planDateField;
+            }
+            set {
+                this.planDateField = value;
+                this.RaisePropertyChanged("PlanDate");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=6)]
+        public System.DateTime CreateDate {
+            get {
+                return this.createDateField;
+            }
+            set {
+                this.createDateField = value;
+                this.RaisePropertyChanged("CreateDate");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=7)]
+        public System.DateTime UpdateDate {
+            get {
+                return this.updateDateField;
+            }
+            set {
+                this.updateDateField = value;
+                this.RaisePropertyChanged("UpdateDate");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=8)]
+        public int Input {
+            get {
+                return this.inputField;
+            }
+            set {
+                this.inputField = value;
+                this.RaisePropertyChanged("Input");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=9)]
+        public int Output {
+            get {
+                return this.outputField;
+            }
+            set {
+                this.outputField = value;
+                this.RaisePropertyChanged("Output");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=10)]
+        public string Status {
+            get {
+                return this.statusField;
+            }
+            set {
+                this.statusField = value;
+                this.RaisePropertyChanged("Status");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=11)]
+        public string SO {
+            get {
+                return this.soField;
+            }
+            set {
+                this.soField = value;
+                this.RaisePropertyChanged("SO");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=12)]
+        public string SOLine {
+            get {
+                return this.sOLineField;
+            }
+            set {
+                this.sOLineField = value;
+                this.RaisePropertyChanged("SOLine");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=13)]
+        public string BIOSVer {
+            get {
+                return this.bIOSVerField;
+            }
+            set {
+                this.bIOSVerField = value;
+                this.RaisePropertyChanged("BIOSVer");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=14)]
+        public string ProdType {
+            get {
+                return this.prodTypeField;
+            }
+            set {
+                this.prodTypeField = value;
+                this.RaisePropertyChanged("ProdType");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=15)]
+        public int ShippingType {
+            get {
+                return this.shippingTypeField;
+            }
+            set {
+                this.shippingTypeField = value;
+                this.RaisePropertyChanged("ShippingType");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=16)]
+        public string Route {
+            get {
+                return this.routeField;
+            }
+            set {
+                this.routeField = value;
+                this.RaisePropertyChanged("Route");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=17)]
+        public string USNRule {
+            get {
+                return this.uSNRuleField;
+            }
+            set {
+                this.uSNRuleField = value;
+                this.RaisePropertyChanged("USNRule");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=18)]
+        public string ProdBrand {
+            get {
+                return this.prodBrandField;
+            }
+            set {
+                this.prodBrandField = value;
+                this.RaisePropertyChanged("ProdBrand");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=19)]
+        public string MFGType {
+            get {
+                return this.mFGTypeField;
+            }
+            set {
+                this.mFGTypeField = value;
+                this.RaisePropertyChanged("MFGType");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=20)]
+        public string CustomNum {
+            get {
+                return this.customNumField;
+            }
+            set {
+                this.customNumField = value;
+                this.RaisePropertyChanged("CustomNum");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=21)]
+        public string CustomPO {
+            get {
+                return this.customPOField;
+            }
+            set {
+                this.customPOField = value;
+                this.RaisePropertyChanged("CustomPO");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=22)]
+        public string EndCustomPO {
+            get {
+                return this.endCustomPOField;
+            }
+            set {
+                this.endCustomPOField = value;
+                this.RaisePropertyChanged("EndCustomPO");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=23)]
+        public string MBVersion {
+            get {
+                return this.mBVersionField;
+            }
+            set {
+                this.mBVersionField = value;
+                this.RaisePropertyChanged("MBVersion");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=24)]
+        public int MOType {
+            get {
+                return this.mOTypeField;
+            }
+            set {
+                this.mOTypeField = value;
+                this.RaisePropertyChanged("MOType");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=25)]
+        public string Model {
+            get {
+                return this.modelField;
+            }
+            set {
+                this.modelField = value;
+                this.RaisePropertyChanged("Model");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=26)]
+        public string ModelFamily {
+            get {
+                return this.modelFamilyField;
+            }
+            set {
+                this.modelFamilyField = value;
+                this.RaisePropertyChanged("ModelFamily");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=27)]
+        public string ECNumber {
+            get {
+                return this.eCNumberField;
+            }
+            set {
+                this.eCNumberField = value;
+                this.RaisePropertyChanged("ECNumber");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=28)]
+        public int UnitPerPCB {
+            get {
+                return this.unitPerPCBField;
+            }
+            set {
+                this.unitPerPCBField = value;
+                this.RaisePropertyChanged("UnitPerPCB");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=29)]
+        public string FRU {
+            get {
+                return this.fRUField;
+            }
+            set {
+                this.fRUField = value;
+                this.RaisePropertyChanged("FRU");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=30)]
+        public string CPNO {
+            get {
+                return this.cPNOField;
+            }
+            set {
+                this.cPNOField = value;
+                this.RaisePropertyChanged("CPNO");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=31)]
+        public string MBSNCPN {
+            get {
+                return this.mBSNCPNField;
+            }
+            set {
+                this.mBSNCPNField = value;
+                this.RaisePropertyChanged("MBSNCPN");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=32)]
+        public string MBSNVER {
+            get {
+                return this.mBSNVERField;
+            }
+            set {
+                this.mBSNVERField = value;
+                this.RaisePropertyChanged("MBSNVER");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=33)]
+        public string StorageLoc {
+            get {
+                return this.storageLocField;
+            }
+            set {
+                this.storageLocField = value;
+                this.RaisePropertyChanged("StorageLoc");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=34)]
+        public clsMOReady MoReady {
+            get {
+                return this.moReadyField;
+            }
+            set {
+                this.moReadyField = value;
+                this.RaisePropertyChanged("MoReady");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=35)]
+        public clsMoInfo MoInfo {
+            get {
+                return this.moInfoField;
+            }
+            set {
+                this.moInfoField = value;
+                this.RaisePropertyChanged("MoInfo");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlArrayAttribute(Order=36)]
+        public clsMOItem[] MoItems {
+            get {
+                return this.moItemsField;
+            }
+            set {
+                this.moItemsField = value;
+                this.RaisePropertyChanged("MoItems");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=37)]
+        public int MoConfigID {
+            get {
+                return this.moConfigIDField;
+            }
+            set {
+                this.moConfigIDField = value;
+                this.RaisePropertyChanged("MoConfigID");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Basic.WebService/WebService")]
+    public partial class clsMOCheckFlag : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private bool sequenceField;
+        
+        private bool eSOPField;
+        
+        private bool includeAltCPNField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public bool Sequence {
+            get {
+                return this.sequenceField;
+            }
+            set {
+                this.sequenceField = value;
+                this.RaisePropertyChanged("Sequence");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public bool ESOP {
+            get {
+                return this.eSOPField;
+            }
+            set {
+                this.eSOPField = value;
+                this.RaisePropertyChanged("ESOP");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public bool IncludeAltCPN {
+            get {
+                return this.includeAltCPNField;
+            }
+            set {
+                this.includeAltCPNField = value;
+                this.RaisePropertyChanged("IncludeAltCPN");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class clsWSConfig : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private int seqField;
+        
+        private string keyField;
+        
+        private string valueField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public int Seq {
+            get {
+                return this.seqField;
+            }
+            set {
+                this.seqField = value;
+                this.RaisePropertyChanged("Seq");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string Key {
+            get {
+                return this.keyField;
+            }
+            set {
+                this.keyField = value;
+                this.RaisePropertyChanged("Key");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public string Value {
+            get {
+                return this.valueField;
+            }
+            set {
+                this.valueField = value;
+                this.RaisePropertyChanged("Value");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class clsWSInfo : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private string assemblyTitleField;
+        
+        private string assemblyDescriptionField;
+        
+        private string assemblyCompanyField;
+        
+        private string assemblyProductField;
+        
+        private string assemblyCopyrightField;
+        
+        private string assemblyTrademarkField;
+        
+        private string assemblyVersionField;
+        
+        private string cLSCompliantField;
+        
+        private string debuggableField;
+        
+        private string guidField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public string AssemblyTitle {
+            get {
+                return this.assemblyTitleField;
+            }
+            set {
+                this.assemblyTitleField = value;
+                this.RaisePropertyChanged("AssemblyTitle");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string AssemblyDescription {
+            get {
+                return this.assemblyDescriptionField;
+            }
+            set {
+                this.assemblyDescriptionField = value;
+                this.RaisePropertyChanged("AssemblyDescription");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public string AssemblyCompany {
+            get {
+                return this.assemblyCompanyField;
+            }
+            set {
+                this.assemblyCompanyField = value;
+                this.RaisePropertyChanged("AssemblyCompany");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
+        public string AssemblyProduct {
+            get {
+                return this.assemblyProductField;
+            }
+            set {
+                this.assemblyProductField = value;
+                this.RaisePropertyChanged("AssemblyProduct");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
+        public string AssemblyCopyright {
+            get {
+                return this.assemblyCopyrightField;
+            }
+            set {
+                this.assemblyCopyrightField = value;
+                this.RaisePropertyChanged("AssemblyCopyright");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=5)]
+        public string AssemblyTrademark {
+            get {
+                return this.assemblyTrademarkField;
+            }
+            set {
+                this.assemblyTrademarkField = value;
+                this.RaisePropertyChanged("AssemblyTrademark");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=6)]
+        public string AssemblyVersion {
+            get {
+                return this.assemblyVersionField;
+            }
+            set {
+                this.assemblyVersionField = value;
+                this.RaisePropertyChanged("AssemblyVersion");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=7)]
+        public string CLSCompliant {
+            get {
+                return this.cLSCompliantField;
+            }
+            set {
+                this.cLSCompliantField = value;
+                this.RaisePropertyChanged("CLSCompliant");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=8)]
+        public string Debuggable {
+            get {
+                return this.debuggableField;
+            }
+            set {
+                this.debuggableField = value;
+                this.RaisePropertyChanged("Debuggable");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=9)]
+        public string Guid {
+            get {
+                return this.guidField;
+            }
+            set {
+                this.guidField = value;
+                this.RaisePropertyChanged("Guid");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class clsDynamicParameter : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private string strParamField;
+        
+        private string strValueField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public string strParam {
+            get {
+                return this.strParamField;
+            }
+            set {
+                this.strParamField = value;
+                this.RaisePropertyChanged("strParam");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string strValue {
+            get {
+                return this.strValueField;
+            }
+            set {
+                this.strValueField = value;
+                this.RaisePropertyChanged("strValue");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class clsTestItemResult : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private string strTestItemField;
+        
+        private string strFaiLagField;
+        
+        private string strTestResultField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public string strTestItem {
+            get {
+                return this.strTestItemField;
+            }
+            set {
+                this.strTestItemField = value;
+                this.RaisePropertyChanged("strTestItem");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string strFaiLag {
+            get {
+                return this.strFaiLagField;
+            }
+            set {
+                this.strFaiLagField = value;
+                this.RaisePropertyChanged("strFaiLag");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public string strTestResult {
+            get {
+                return this.strTestResultField;
+            }
+            set {
+                this.strTestResultField = value;
+                this.RaisePropertyChanged("strTestResult");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class clsRaiseMTDLRequest : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private string strModelFamilyField;
+        
+        private string strTestLevelField;
+        
+        private string strSampleRateField;
+        
+        private string strTestItemField;
+        
+        private string strTestItemYRField;
+        
+        private string strAccumuLateQtyField;
+        
+        private string strQtyField;
+        
+        private string strFaiFinishField;
+        
+        private string strFailQtyField;
+        
+        private string strFailCheckBaseField;
+        
+        private string strNormalizationField;
+        
+        private string strDailyFaiBaseField;
+        
+        private string strUSNField;
+        
+        private string strStageField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public string strModelFamily {
+            get {
+                return this.strModelFamilyField;
+            }
+            set {
+                this.strModelFamilyField = value;
+                this.RaisePropertyChanged("strModelFamily");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string strTestLevel {
+            get {
+                return this.strTestLevelField;
+            }
+            set {
+                this.strTestLevelField = value;
+                this.RaisePropertyChanged("strTestLevel");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public string strSampleRate {
+            get {
+                return this.strSampleRateField;
+            }
+            set {
+                this.strSampleRateField = value;
+                this.RaisePropertyChanged("strSampleRate");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
+        public string strTestItem {
+            get {
+                return this.strTestItemField;
+            }
+            set {
+                this.strTestItemField = value;
+                this.RaisePropertyChanged("strTestItem");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
+        public string strTestItemYR {
+            get {
+                return this.strTestItemYRField;
+            }
+            set {
+                this.strTestItemYRField = value;
+                this.RaisePropertyChanged("strTestItemYR");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=5)]
+        public string strAccumuLateQty {
+            get {
+                return this.strAccumuLateQtyField;
+            }
+            set {
+                this.strAccumuLateQtyField = value;
+                this.RaisePropertyChanged("strAccumuLateQty");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=6)]
+        public string strQty {
+            get {
+                return this.strQtyField;
+            }
+            set {
+                this.strQtyField = value;
+                this.RaisePropertyChanged("strQty");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=7)]
+        public string strFaiFinish {
+            get {
+                return this.strFaiFinishField;
+            }
+            set {
+                this.strFaiFinishField = value;
+                this.RaisePropertyChanged("strFaiFinish");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=8)]
+        public string strFailQty {
+            get {
+                return this.strFailQtyField;
+            }
+            set {
+                this.strFailQtyField = value;
+                this.RaisePropertyChanged("strFailQty");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=9)]
+        public string strFailCheckBase {
+            get {
+                return this.strFailCheckBaseField;
+            }
+            set {
+                this.strFailCheckBaseField = value;
+                this.RaisePropertyChanged("strFailCheckBase");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=10)]
+        public string strNormalization {
+            get {
+                return this.strNormalizationField;
+            }
+            set {
+                this.strNormalizationField = value;
+                this.RaisePropertyChanged("strNormalization");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=11)]
+        public string strDailyFaiBase {
+            get {
+                return this.strDailyFaiBaseField;
+            }
+            set {
+                this.strDailyFaiBaseField = value;
+                this.RaisePropertyChanged("strDailyFaiBase");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=12)]
+        public string strUSN {
+            get {
+                return this.strUSNField;
+            }
+            set {
+                this.strUSNField = value;
+                this.RaisePropertyChanged("strUSN");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=13)]
+        public string strStage {
+            get {
+                return this.strStageField;
+            }
+            set {
+                this.strStageField = value;
+                this.RaisePropertyChanged("strStage");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
+    public partial class clsKtlOutEvent : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private string uSNField;
+        
+        private string lineField;
+        
+        private string workstationField;
+        
+        private string locationField;
+        
+        private string ipField;
+        
+        private string portField;
+        
+        private string hardwareNodeIdField;
+        
+        private string commandField;
+        
+        private string dataField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
+        public string USN {
+            get {
+                return this.uSNField;
+            }
+            set {
+                this.uSNField = value;
+                this.RaisePropertyChanged("USN");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
+        public string Line {
+            get {
+                return this.lineField;
+            }
+            set {
+                this.lineField = value;
+                this.RaisePropertyChanged("Line");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
+        public string Workstation {
+            get {
+                return this.workstationField;
+            }
+            set {
+                this.workstationField = value;
+                this.RaisePropertyChanged("Workstation");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
+        public string Location {
+            get {
+                return this.locationField;
+            }
+            set {
+                this.locationField = value;
+                this.RaisePropertyChanged("Location");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
+        public string Ip {
+            get {
+                return this.ipField;
+            }
+            set {
+                this.ipField = value;
+                this.RaisePropertyChanged("Ip");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=5)]
+        public string Port {
+            get {
+                return this.portField;
+            }
+            set {
+                this.portField = value;
+                this.RaisePropertyChanged("Port");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=6)]
+        public string HardwareNodeId {
+            get {
+                return this.hardwareNodeIdField;
+            }
+            set {
+                this.hardwareNodeIdField = value;
+                this.RaisePropertyChanged("HardwareNodeId");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=7)]
+        public string Command {
+            get {
+                return this.commandField;
+            }
+            set {
+                this.commandField = value;
+                this.RaisePropertyChanged("Command");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=8)]
+        public string Data {
+            get {
+                return this.dataField;
+            }
+            set {
+                this.dataField = value;
+                this.RaisePropertyChanged("Data");
             }
         }
         
@@ -5953,6 +10104,8 @@ namespace Tiering.ServiceReference {
         
         private int mOLotField;
         
+        private string destinationField;
+        
         /// <remarks/>
         [System.Xml.Serialization.XmlElementAttribute(Order=0)]
         public clsPL clsPL {
@@ -6046,6 +10199,18 @@ namespace Tiering.ServiceReference {
             set {
                 this.mOLotField = value;
                 this.RaisePropertyChanged("MOLot");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Order=8)]
+        public string Destination {
+            get {
+                return this.destinationField;
+            }
+            set {
+                this.destinationField = value;
+                this.RaisePropertyChanged("Destination");
             }
         }
         
@@ -6190,4576 +10355,6 @@ namespace Tiering.ServiceReference {
             if ((propertyChanged != null)) {
                 propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
             }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class clsKeyValue : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private string resultField;
-        
-        private string keyField;
-        
-        private string valueField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public string Result {
-            get {
-                return this.resultField;
-            }
-            set {
-                this.resultField = value;
-                this.RaisePropertyChanged("Result");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string Key {
-            get {
-                return this.keyField;
-            }
-            set {
-                this.keyField = value;
-                this.RaisePropertyChanged("Key");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public string Value {
-            get {
-                return this.valueField;
-            }
-            set {
-                this.valueField = value;
-                this.RaisePropertyChanged("Value");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class clsTVKeyItem : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private string keyTypeField;
-        
-        private string keyValueField;
-        
-        private string keyValue2Field;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public string KeyType {
-            get {
-                return this.keyTypeField;
-            }
-            set {
-                this.keyTypeField = value;
-                this.RaisePropertyChanged("KeyType");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string KeyValue {
-            get {
-                return this.keyValueField;
-            }
-            set {
-                this.keyValueField = value;
-                this.RaisePropertyChanged("KeyValue");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public string KeyValue2 {
-            get {
-                return this.keyValue2Field;
-            }
-            set {
-                this.keyValue2Field = value;
-                this.RaisePropertyChanged("KeyValue2");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class clsTVKeyData : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private clsTVKeyItem[] tVKeyItemsField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlArrayAttribute(Order=0)]
-        public clsTVKeyItem[] TVKeyItems {
-            get {
-                return this.tVKeyItemsField;
-            }
-            set {
-                this.tVKeyItemsField = value;
-                this.RaisePropertyChanged("TVKeyItems");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(TypeName="clsMOItem", Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class clsMOItem1 : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private string resultField;
-        
-        private string cPNField;
-        
-        private string categoryField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public string Result {
-            get {
-                return this.resultField;
-            }
-            set {
-                this.resultField = value;
-                this.RaisePropertyChanged("Result");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string CPN {
-            get {
-                return this.cPNField;
-            }
-            set {
-                this.cPNField = value;
-                this.RaisePropertyChanged("CPN");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public string Category {
-            get {
-                return this.categoryField;
-            }
-            set {
-                this.categoryField = value;
-                this.RaisePropertyChanged("Category");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class clsEngravingInfo : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private string resultField;
-        
-        private string uSNField;
-        
-        private string nextStageField;
-        
-        private string uPNField;
-        
-        private string snField;
-        
-        private string moField;
-        
-        private string createDateField;
-        
-        private string cPNField;
-        
-        private string wLANCPNField;
-        
-        private string rATINGCPNField;
-        
-        private string eNGRAVINGFLAGField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public string Result {
-            get {
-                return this.resultField;
-            }
-            set {
-                this.resultField = value;
-                this.RaisePropertyChanged("Result");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string USN {
-            get {
-                return this.uSNField;
-            }
-            set {
-                this.uSNField = value;
-                this.RaisePropertyChanged("USN");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public string NextStage {
-            get {
-                return this.nextStageField;
-            }
-            set {
-                this.nextStageField = value;
-                this.RaisePropertyChanged("NextStage");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
-        public string UPN {
-            get {
-                return this.uPNField;
-            }
-            set {
-                this.uPNField = value;
-                this.RaisePropertyChanged("UPN");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
-        public string SN {
-            get {
-                return this.snField;
-            }
-            set {
-                this.snField = value;
-                this.RaisePropertyChanged("SN");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=5)]
-        public string MO {
-            get {
-                return this.moField;
-            }
-            set {
-                this.moField = value;
-                this.RaisePropertyChanged("MO");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=6)]
-        public string CreateDate {
-            get {
-                return this.createDateField;
-            }
-            set {
-                this.createDateField = value;
-                this.RaisePropertyChanged("CreateDate");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=7)]
-        public string CPN {
-            get {
-                return this.cPNField;
-            }
-            set {
-                this.cPNField = value;
-                this.RaisePropertyChanged("CPN");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=8)]
-        public string WLANCPN {
-            get {
-                return this.wLANCPNField;
-            }
-            set {
-                this.wLANCPNField = value;
-                this.RaisePropertyChanged("WLANCPN");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=9)]
-        public string RATINGCPN {
-            get {
-                return this.rATINGCPNField;
-            }
-            set {
-                this.rATINGCPNField = value;
-                this.RaisePropertyChanged("RATINGCPN");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=10)]
-        public string ENGRAVINGFLAG {
-            get {
-                return this.eNGRAVINGFLAGField;
-            }
-            set {
-                this.eNGRAVINGFLAGField = value;
-                this.RaisePropertyChanged("ENGRAVINGFLAG");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class clsUSNIDValue : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private string uSNField;
-        
-        private string iDValueField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public string USN {
-            get {
-                return this.uSNField;
-            }
-            set {
-                this.uSNField = value;
-                this.RaisePropertyChanged("USN");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string IDValue {
-            get {
-                return this.iDValueField;
-            }
-            set {
-                this.iDValueField = value;
-                this.RaisePropertyChanged("IDValue");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class clsMOIDValue : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private string moField;
-        
-        private clsUSNIDValue[] uSNIDValueField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public string MO {
-            get {
-                return this.moField;
-            }
-            set {
-                this.moField = value;
-                this.RaisePropertyChanged("MO");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlArrayAttribute(Order=1)]
-        public clsUSNIDValue[] USNIDValue {
-            get {
-                return this.uSNIDValueField;
-            }
-            set {
-                this.uSNIDValueField = value;
-                this.RaisePropertyChanged("USNIDValue");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class clsJDMD3FileJobInfo : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private string resultField;
-        
-        private string requestIDField;
-        
-        private string plantField;
-        
-        private string requestDateField;
-        
-        private string statusField;
-        
-        private string requestTypeField;
-        
-        private string fileNameField;
-        
-        private string localFilePathField;
-        
-        private string errorMessageField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public string Result {
-            get {
-                return this.resultField;
-            }
-            set {
-                this.resultField = value;
-                this.RaisePropertyChanged("Result");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string RequestID {
-            get {
-                return this.requestIDField;
-            }
-            set {
-                this.requestIDField = value;
-                this.RaisePropertyChanged("RequestID");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public string Plant {
-            get {
-                return this.plantField;
-            }
-            set {
-                this.plantField = value;
-                this.RaisePropertyChanged("Plant");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
-        public string RequestDate {
-            get {
-                return this.requestDateField;
-            }
-            set {
-                this.requestDateField = value;
-                this.RaisePropertyChanged("RequestDate");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
-        public string Status {
-            get {
-                return this.statusField;
-            }
-            set {
-                this.statusField = value;
-                this.RaisePropertyChanged("Status");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=5)]
-        public string RequestType {
-            get {
-                return this.requestTypeField;
-            }
-            set {
-                this.requestTypeField = value;
-                this.RaisePropertyChanged("RequestType");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=6)]
-        public string FileName {
-            get {
-                return this.fileNameField;
-            }
-            set {
-                this.fileNameField = value;
-                this.RaisePropertyChanged("FileName");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=7)]
-        public string LocalFilePath {
-            get {
-                return this.localFilePathField;
-            }
-            set {
-                this.localFilePathField = value;
-                this.RaisePropertyChanged("LocalFilePath");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=8)]
-        public string ErrorMessage {
-            get {
-                return this.errorMessageField;
-            }
-            set {
-                this.errorMessageField = value;
-                this.RaisePropertyChanged("ErrorMessage");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class clsUnitCfiHwInfo : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private string unitSerialNumberField;
-        
-        private string soundCardField;
-        
-        private string vIDMemoryField;
-        
-        private string cDTypeField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public string UnitSerialNumber {
-            get {
-                return this.unitSerialNumberField;
-            }
-            set {
-                this.unitSerialNumberField = value;
-                this.RaisePropertyChanged("UnitSerialNumber");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string SoundCard {
-            get {
-                return this.soundCardField;
-            }
-            set {
-                this.soundCardField = value;
-                this.RaisePropertyChanged("SoundCard");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public string VIDMemory {
-            get {
-                return this.vIDMemoryField;
-            }
-            set {
-                this.vIDMemoryField = value;
-                this.RaisePropertyChanged("VIDMemory");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
-        public string CDType {
-            get {
-                return this.cDTypeField;
-            }
-            set {
-                this.cDTypeField = value;
-                this.RaisePropertyChanged("CDType");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class clsUnitCfiData : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private string resultField;
-        
-        private string unitSerialNumberField;
-        
-        private string sINumberField;
-        
-        private string isCFIField;
-        
-        private string isK661HField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public string Result {
-            get {
-                return this.resultField;
-            }
-            set {
-                this.resultField = value;
-                this.RaisePropertyChanged("Result");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string UnitSerialNumber {
-            get {
-                return this.unitSerialNumberField;
-            }
-            set {
-                this.unitSerialNumberField = value;
-                this.RaisePropertyChanged("UnitSerialNumber");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public string SINumber {
-            get {
-                return this.sINumberField;
-            }
-            set {
-                this.sINumberField = value;
-                this.RaisePropertyChanged("SINumber");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
-        public string IsCFI {
-            get {
-                return this.isCFIField;
-            }
-            set {
-                this.isCFIField = value;
-                this.RaisePropertyChanged("IsCFI");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
-        public string IsK661H {
-            get {
-                return this.isK661HField;
-            }
-            set {
-                this.isK661HField = value;
-                this.RaisePropertyChanged("IsK661H");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class clsSINumberInfo : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private string resultField;
-        
-        private string sINumberField;
-        
-        private string revisionField;
-        
-        private string sISyncStatusField;
-        
-        private string lastUseTimeField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public string Result {
-            get {
-                return this.resultField;
-            }
-            set {
-                this.resultField = value;
-                this.RaisePropertyChanged("Result");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string SINumber {
-            get {
-                return this.sINumberField;
-            }
-            set {
-                this.sINumberField = value;
-                this.RaisePropertyChanged("SINumber");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public string Revision {
-            get {
-                return this.revisionField;
-            }
-            set {
-                this.revisionField = value;
-                this.RaisePropertyChanged("Revision");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
-        public string SISyncStatus {
-            get {
-                return this.sISyncStatusField;
-            }
-            set {
-                this.sISyncStatusField = value;
-                this.RaisePropertyChanged("SISyncStatus");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
-        public string LastUseTime {
-            get {
-                return this.lastUseTimeField;
-            }
-            set {
-                this.lastUseTimeField = value;
-                this.RaisePropertyChanged("LastUseTime");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class clsComponent : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private string componentPNField;
-        
-        private string componentSNField;
-        
-        private string componentCategoryField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public string ComponentPN {
-            get {
-                return this.componentPNField;
-            }
-            set {
-                this.componentPNField = value;
-                this.RaisePropertyChanged("ComponentPN");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string ComponentSN {
-            get {
-                return this.componentSNField;
-            }
-            set {
-                this.componentSNField = value;
-                this.RaisePropertyChanged("ComponentSN");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public string ComponentCategory {
-            get {
-                return this.componentCategoryField;
-            }
-            set {
-                this.componentCategoryField = value;
-                this.RaisePropertyChanged("ComponentCategory");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class clsNodeData : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private int nodeSeqField;
-        
-        private string nodeSerialNumberField;
-        
-        private string nodeServiceTagField;
-        
-        private clsComponent[] componentsField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public int NodeSeq {
-            get {
-                return this.nodeSeqField;
-            }
-            set {
-                this.nodeSeqField = value;
-                this.RaisePropertyChanged("NodeSeq");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string NodeSerialNumber {
-            get {
-                return this.nodeSerialNumberField;
-            }
-            set {
-                this.nodeSerialNumberField = value;
-                this.RaisePropertyChanged("NodeSerialNumber");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public string NodeServiceTag {
-            get {
-                return this.nodeServiceTagField;
-            }
-            set {
-                this.nodeServiceTagField = value;
-                this.RaisePropertyChanged("NodeServiceTag");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlArrayAttribute(Order=3)]
-        public clsComponent[] Components {
-            get {
-                return this.componentsField;
-            }
-            set {
-                this.componentsField = value;
-                this.RaisePropertyChanged("Components");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class clsDcsChassisInfo : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private string cRDNumberField;
-        
-        private clsNodeData[] nodesField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public string CRDNumber {
-            get {
-                return this.cRDNumberField;
-            }
-            set {
-                this.cRDNumberField = value;
-                this.RaisePropertyChanged("CRDNumber");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlArrayAttribute(Order=1)]
-        public clsNodeData[] Nodes {
-            get {
-                return this.nodesField;
-            }
-            set {
-                this.nodesField = value;
-                this.RaisePropertyChanged("Nodes");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class clsSonyIDData : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private string iDCodeField;
-        
-        private string iDDataField;
-        
-        private string iDTagField;
-        
-        private short scrapFlagField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public string IDCode {
-            get {
-                return this.iDCodeField;
-            }
-            set {
-                this.iDCodeField = value;
-                this.RaisePropertyChanged("IDCode");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string IDData {
-            get {
-                return this.iDDataField;
-            }
-            set {
-                this.iDDataField = value;
-                this.RaisePropertyChanged("IDData");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public string IDTag {
-            get {
-                return this.iDTagField;
-            }
-            set {
-                this.iDTagField = value;
-                this.RaisePropertyChanged("IDTag");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
-        public short ScrapFlag {
-            get {
-                return this.scrapFlagField;
-            }
-            set {
-                this.scrapFlagField = value;
-                this.RaisePropertyChanged("ScrapFlag");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class clsPreparedMO : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private string moField;
-        
-        private short minSeqField;
-        
-        private short maxSeqField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public string MO {
-            get {
-                return this.moField;
-            }
-            set {
-                this.moField = value;
-                this.RaisePropertyChanged("MO");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public short MinSeq {
-            get {
-                return this.minSeqField;
-            }
-            set {
-                this.minSeqField = value;
-                this.RaisePropertyChanged("MinSeq");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public short MaxSeq {
-            get {
-                return this.maxSeqField;
-            }
-            set {
-                this.maxSeqField = value;
-                this.RaisePropertyChanged("MaxSeq");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class stcGetLocInfo : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private int retcodeField;
-        
-        private string messageField;
-        
-        private System.Data.DataSet dataField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public int retcode {
-            get {
-                return this.retcodeField;
-            }
-            set {
-                this.retcodeField = value;
-                this.RaisePropertyChanged("retcode");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string message {
-            get {
-                return this.messageField;
-            }
-            set {
-                this.messageField = value;
-                this.RaisePropertyChanged("message");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public System.Data.DataSet data {
-            get {
-                return this.dataField;
-            }
-            set {
-                this.dataField = value;
-                this.RaisePropertyChanged("data");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class stcDeductCPN : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private int retcodeField;
-        
-        private string messageField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public int retcode {
-            get {
-                return this.retcodeField;
-            }
-            set {
-                this.retcodeField = value;
-                this.RaisePropertyChanged("retcode");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string message {
-            get {
-                return this.messageField;
-            }
-            set {
-                this.messageField = value;
-                this.RaisePropertyChanged("message");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class stcD2PickUpReturn : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private int retcodeField;
-        
-        private string messageField;
-        
-        private System.Data.DataSet dataField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public int retcode {
-            get {
-                return this.retcodeField;
-            }
-            set {
-                this.retcodeField = value;
-                this.RaisePropertyChanged("retcode");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string message {
-            get {
-                return this.messageField;
-            }
-            set {
-                this.messageField = value;
-                this.RaisePropertyChanged("message");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public System.Data.DataSet data {
-            get {
-                return this.dataField;
-            }
-            set {
-                this.dataField = value;
-                this.RaisePropertyChanged("data");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Basic.WebService/WebService")]
-    public partial class clsUSNItem : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private int positionField;
-        
-        private string moField;
-        
-        private string cSNField;
-        
-        private string cPNField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public int Position {
-            get {
-                return this.positionField;
-            }
-            set {
-                this.positionField = value;
-                this.RaisePropertyChanged("Position");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string MO {
-            get {
-                return this.moField;
-            }
-            set {
-                this.moField = value;
-                this.RaisePropertyChanged("MO");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public string CSN {
-            get {
-                return this.cSNField;
-            }
-            set {
-                this.cSNField = value;
-                this.RaisePropertyChanged("CSN");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
-        public string CPN {
-            get {
-                return this.cPNField;
-            }
-            set {
-                this.cPNField = value;
-                this.RaisePropertyChanged("CPN");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Basic.WebService/WebService")]
-    public partial class clsUSN : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private string uSNField;
-        
-        private string uPNField;
-        
-        private string moField;
-        
-        private string lineField;
-        
-        private string stageField;
-        
-        private string nextStageField;
-        
-        private string tourField;
-        
-        private string statusField;
-        
-        private string oldUSNField;
-        
-        private System.DateTime createDateField;
-        
-        private System.DateTime updateDateField;
-        
-        private int eSOPCPNSeqField;
-        
-        private string routeNameField;
-        
-        private string startFromStageField;
-        
-        private string routeTourField;
-        
-        private string erpPalletIDField;
-        
-        private string lotNoField;
-        
-        private int groupSeqField;
-        
-        private bool needInsertSFCUSNINPROCESSField;
-        
-        private clsUSNItem[] uSNItemsField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public string USN {
-            get {
-                return this.uSNField;
-            }
-            set {
-                this.uSNField = value;
-                this.RaisePropertyChanged("USN");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string UPN {
-            get {
-                return this.uPNField;
-            }
-            set {
-                this.uPNField = value;
-                this.RaisePropertyChanged("UPN");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public string MO {
-            get {
-                return this.moField;
-            }
-            set {
-                this.moField = value;
-                this.RaisePropertyChanged("MO");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
-        public string Line {
-            get {
-                return this.lineField;
-            }
-            set {
-                this.lineField = value;
-                this.RaisePropertyChanged("Line");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
-        public string Stage {
-            get {
-                return this.stageField;
-            }
-            set {
-                this.stageField = value;
-                this.RaisePropertyChanged("Stage");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=5)]
-        public string NextStage {
-            get {
-                return this.nextStageField;
-            }
-            set {
-                this.nextStageField = value;
-                this.RaisePropertyChanged("NextStage");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=6)]
-        public string Tour {
-            get {
-                return this.tourField;
-            }
-            set {
-                this.tourField = value;
-                this.RaisePropertyChanged("Tour");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=7)]
-        public string Status {
-            get {
-                return this.statusField;
-            }
-            set {
-                this.statusField = value;
-                this.RaisePropertyChanged("Status");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=8)]
-        public string OldUSN {
-            get {
-                return this.oldUSNField;
-            }
-            set {
-                this.oldUSNField = value;
-                this.RaisePropertyChanged("OldUSN");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=9)]
-        public System.DateTime CreateDate {
-            get {
-                return this.createDateField;
-            }
-            set {
-                this.createDateField = value;
-                this.RaisePropertyChanged("CreateDate");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=10)]
-        public System.DateTime UpdateDate {
-            get {
-                return this.updateDateField;
-            }
-            set {
-                this.updateDateField = value;
-                this.RaisePropertyChanged("UpdateDate");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=11)]
-        public int ESOPCPNSeq {
-            get {
-                return this.eSOPCPNSeqField;
-            }
-            set {
-                this.eSOPCPNSeqField = value;
-                this.RaisePropertyChanged("ESOPCPNSeq");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=12)]
-        public string RouteName {
-            get {
-                return this.routeNameField;
-            }
-            set {
-                this.routeNameField = value;
-                this.RaisePropertyChanged("RouteName");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=13)]
-        public string StartFromStage {
-            get {
-                return this.startFromStageField;
-            }
-            set {
-                this.startFromStageField = value;
-                this.RaisePropertyChanged("StartFromStage");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=14)]
-        public string RouteTour {
-            get {
-                return this.routeTourField;
-            }
-            set {
-                this.routeTourField = value;
-                this.RaisePropertyChanged("RouteTour");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=15)]
-        public string ErpPalletID {
-            get {
-                return this.erpPalletIDField;
-            }
-            set {
-                this.erpPalletIDField = value;
-                this.RaisePropertyChanged("ErpPalletID");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=16)]
-        public string LotNo {
-            get {
-                return this.lotNoField;
-            }
-            set {
-                this.lotNoField = value;
-                this.RaisePropertyChanged("LotNo");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=17)]
-        public int GroupSeq {
-            get {
-                return this.groupSeqField;
-            }
-            set {
-                this.groupSeqField = value;
-                this.RaisePropertyChanged("GroupSeq");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=18)]
-        public bool NeedInsertSFCUSNINPROCESS {
-            get {
-                return this.needInsertSFCUSNINPROCESSField;
-            }
-            set {
-                this.needInsertSFCUSNINPROCESSField = value;
-                this.RaisePropertyChanged("NeedInsertSFCUSNINPROCESS");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlArrayAttribute(Order=19)]
-        public clsUSNItem[] USNItems {
-            get {
-                return this.uSNItemsField;
-            }
-            set {
-                this.uSNItemsField = value;
-                this.RaisePropertyChanged("USNItems");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Basic.WebService/WebService")]
-    public partial class clsMOItem : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private int positionField;
-        
-        private string cPNField;
-        
-        private string cSNRuleField;
-        
-        private string categoryField;
-        
-        private int categorySeqField;
-        
-        private int sequenceField;
-        
-        private int eSOPStepField;
-        
-        private string stageCodeField;
-        
-        private int dayNField;
-        
-        private string aLTCPNField;
-        
-        private string aLTCSNRuleField;
-        
-        private int groupSeqField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public int Position {
-            get {
-                return this.positionField;
-            }
-            set {
-                this.positionField = value;
-                this.RaisePropertyChanged("Position");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string CPN {
-            get {
-                return this.cPNField;
-            }
-            set {
-                this.cPNField = value;
-                this.RaisePropertyChanged("CPN");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public string CSNRule {
-            get {
-                return this.cSNRuleField;
-            }
-            set {
-                this.cSNRuleField = value;
-                this.RaisePropertyChanged("CSNRule");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
-        public string Category {
-            get {
-                return this.categoryField;
-            }
-            set {
-                this.categoryField = value;
-                this.RaisePropertyChanged("Category");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
-        public int CategorySeq {
-            get {
-                return this.categorySeqField;
-            }
-            set {
-                this.categorySeqField = value;
-                this.RaisePropertyChanged("CategorySeq");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=5)]
-        public int Sequence {
-            get {
-                return this.sequenceField;
-            }
-            set {
-                this.sequenceField = value;
-                this.RaisePropertyChanged("Sequence");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=6)]
-        public int ESOPStep {
-            get {
-                return this.eSOPStepField;
-            }
-            set {
-                this.eSOPStepField = value;
-                this.RaisePropertyChanged("ESOPStep");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=7)]
-        public string StageCode {
-            get {
-                return this.stageCodeField;
-            }
-            set {
-                this.stageCodeField = value;
-                this.RaisePropertyChanged("StageCode");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=8)]
-        public int DayN {
-            get {
-                return this.dayNField;
-            }
-            set {
-                this.dayNField = value;
-                this.RaisePropertyChanged("DayN");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=9)]
-        public string ALTCPN {
-            get {
-                return this.aLTCPNField;
-            }
-            set {
-                this.aLTCPNField = value;
-                this.RaisePropertyChanged("ALTCPN");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=10)]
-        public string ALTCSNRule {
-            get {
-                return this.aLTCSNRuleField;
-            }
-            set {
-                this.aLTCSNRuleField = value;
-                this.RaisePropertyChanged("ALTCSNRule");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=11)]
-        public int GroupSeq {
-            get {
-                return this.groupSeqField;
-            }
-            set {
-                this.groupSeqField = value;
-                this.RaisePropertyChanged("GroupSeq");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Basic.WebService/WebService")]
-    public partial class clsMoInfo : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private int x3CField;
-        
-        private string productGroupField;
-        
-        private int k3TypeField;
-        
-        private string countryCodeField;
-        
-        private string pCIDField;
-        
-        private int bSaMField;
-        
-        private string specSheetVerField;
-        
-        private string specLabelVerField;
-        
-        private string crdModelField;
-        
-        private string softloadPNField;
-        
-        private string crdNumberField;
-        
-        private int is220VField;
-        
-        private int potomacField;
-        
-        private int cFIField;
-        
-        private int picassoField;
-        
-        private string hardwareField;
-        
-        private string versionField;
-        
-        private int urgentMoField;
-        
-        private string fwField;
-        
-        private string vintageField;
-        
-        private string biosField;
-        
-        private string headCodeField;
-        
-        private string mBSNFRUField;
-        
-        private string mBSNECNumberField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public int X3C {
-            get {
-                return this.x3CField;
-            }
-            set {
-                this.x3CField = value;
-                this.RaisePropertyChanged("X3C");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string ProductGroup {
-            get {
-                return this.productGroupField;
-            }
-            set {
-                this.productGroupField = value;
-                this.RaisePropertyChanged("ProductGroup");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public int K3Type {
-            get {
-                return this.k3TypeField;
-            }
-            set {
-                this.k3TypeField = value;
-                this.RaisePropertyChanged("K3Type");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
-        public string CountryCode {
-            get {
-                return this.countryCodeField;
-            }
-            set {
-                this.countryCodeField = value;
-                this.RaisePropertyChanged("CountryCode");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
-        public string PCID {
-            get {
-                return this.pCIDField;
-            }
-            set {
-                this.pCIDField = value;
-                this.RaisePropertyChanged("PCID");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=5)]
-        public int BSaM {
-            get {
-                return this.bSaMField;
-            }
-            set {
-                this.bSaMField = value;
-                this.RaisePropertyChanged("BSaM");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=6)]
-        public string SpecSheetVer {
-            get {
-                return this.specSheetVerField;
-            }
-            set {
-                this.specSheetVerField = value;
-                this.RaisePropertyChanged("SpecSheetVer");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=7)]
-        public string SpecLabelVer {
-            get {
-                return this.specLabelVerField;
-            }
-            set {
-                this.specLabelVerField = value;
-                this.RaisePropertyChanged("SpecLabelVer");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=8)]
-        public string CrdModel {
-            get {
-                return this.crdModelField;
-            }
-            set {
-                this.crdModelField = value;
-                this.RaisePropertyChanged("CrdModel");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=9)]
-        public string SoftloadPN {
-            get {
-                return this.softloadPNField;
-            }
-            set {
-                this.softloadPNField = value;
-                this.RaisePropertyChanged("SoftloadPN");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=10)]
-        public string CrdNumber {
-            get {
-                return this.crdNumberField;
-            }
-            set {
-                this.crdNumberField = value;
-                this.RaisePropertyChanged("CrdNumber");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=11)]
-        public int Is220V {
-            get {
-                return this.is220VField;
-            }
-            set {
-                this.is220VField = value;
-                this.RaisePropertyChanged("Is220V");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=12)]
-        public int Potomac {
-            get {
-                return this.potomacField;
-            }
-            set {
-                this.potomacField = value;
-                this.RaisePropertyChanged("Potomac");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=13)]
-        public int CFI {
-            get {
-                return this.cFIField;
-            }
-            set {
-                this.cFIField = value;
-                this.RaisePropertyChanged("CFI");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=14)]
-        public int Picasso {
-            get {
-                return this.picassoField;
-            }
-            set {
-                this.picassoField = value;
-                this.RaisePropertyChanged("Picasso");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=15)]
-        public string Hardware {
-            get {
-                return this.hardwareField;
-            }
-            set {
-                this.hardwareField = value;
-                this.RaisePropertyChanged("Hardware");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=16)]
-        public string Version {
-            get {
-                return this.versionField;
-            }
-            set {
-                this.versionField = value;
-                this.RaisePropertyChanged("Version");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=17)]
-        public int UrgentMo {
-            get {
-                return this.urgentMoField;
-            }
-            set {
-                this.urgentMoField = value;
-                this.RaisePropertyChanged("UrgentMo");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=18)]
-        public string FW {
-            get {
-                return this.fwField;
-            }
-            set {
-                this.fwField = value;
-                this.RaisePropertyChanged("FW");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=19)]
-        public string Vintage {
-            get {
-                return this.vintageField;
-            }
-            set {
-                this.vintageField = value;
-                this.RaisePropertyChanged("Vintage");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=20)]
-        public string Bios {
-            get {
-                return this.biosField;
-            }
-            set {
-                this.biosField = value;
-                this.RaisePropertyChanged("Bios");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=21)]
-        public string HeadCode {
-            get {
-                return this.headCodeField;
-            }
-            set {
-                this.headCodeField = value;
-                this.RaisePropertyChanged("HeadCode");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=22)]
-        public string MBSNFRU {
-            get {
-                return this.mBSNFRUField;
-            }
-            set {
-                this.mBSNFRUField = value;
-                this.RaisePropertyChanged("MBSNFRU");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=23)]
-        public string MBSNECNumber {
-            get {
-                return this.mBSNECNumberField;
-            }
-            set {
-                this.mBSNECNumberField = value;
-                this.RaisePropertyChanged("MBSNECNumber");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Basic.WebService/WebService")]
-    public partial class clsMOReady : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private bool tPSFlagField;
-        
-        private bool labelFlagField;
-        
-        private bool uSNFlagField;
-        
-        private bool eSOPFlagField;
-        
-        private bool readyFlagField;
-        
-        private bool pTLFlagField;
-        
-        private bool lCFlagField;
-        
-        private bool cISFlagField;
-        
-        private bool rFIDFlagField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public bool TPSFlag {
-            get {
-                return this.tPSFlagField;
-            }
-            set {
-                this.tPSFlagField = value;
-                this.RaisePropertyChanged("TPSFlag");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public bool LabelFlag {
-            get {
-                return this.labelFlagField;
-            }
-            set {
-                this.labelFlagField = value;
-                this.RaisePropertyChanged("LabelFlag");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public bool USNFlag {
-            get {
-                return this.uSNFlagField;
-            }
-            set {
-                this.uSNFlagField = value;
-                this.RaisePropertyChanged("USNFlag");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
-        public bool ESOPFlag {
-            get {
-                return this.eSOPFlagField;
-            }
-            set {
-                this.eSOPFlagField = value;
-                this.RaisePropertyChanged("ESOPFlag");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
-        public bool ReadyFlag {
-            get {
-                return this.readyFlagField;
-            }
-            set {
-                this.readyFlagField = value;
-                this.RaisePropertyChanged("ReadyFlag");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=5)]
-        public bool PTLFlag {
-            get {
-                return this.pTLFlagField;
-            }
-            set {
-                this.pTLFlagField = value;
-                this.RaisePropertyChanged("PTLFlag");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=6)]
-        public bool LCFlag {
-            get {
-                return this.lCFlagField;
-            }
-            set {
-                this.lCFlagField = value;
-                this.RaisePropertyChanged("LCFlag");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=7)]
-        public bool CISFlag {
-            get {
-                return this.cISFlagField;
-            }
-            set {
-                this.cISFlagField = value;
-                this.RaisePropertyChanged("CISFlag");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=8)]
-        public bool RFIDFlag {
-            get {
-                return this.rFIDFlagField;
-            }
-            set {
-                this.rFIDFlagField = value;
-                this.RaisePropertyChanged("RFIDFlag");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Basic.WebService/WebService")]
-    public partial class clsMO : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private string moField;
-        
-        private int lotField;
-        
-        private string uPNField;
-        
-        private string customerPNField;
-        
-        private string lineField;
-        
-        private System.DateTime planDateField;
-        
-        private System.DateTime createDateField;
-        
-        private System.DateTime updateDateField;
-        
-        private int inputField;
-        
-        private int outputField;
-        
-        private string statusField;
-        
-        private string soField;
-        
-        private string sOLineField;
-        
-        private string bIOSVerField;
-        
-        private string prodTypeField;
-        
-        private int shippingTypeField;
-        
-        private string routeField;
-        
-        private string uSNRuleField;
-        
-        private string prodBrandField;
-        
-        private string mFGTypeField;
-        
-        private string customNumField;
-        
-        private string customPOField;
-        
-        private string endCustomPOField;
-        
-        private string mBVersionField;
-        
-        private int mOTypeField;
-        
-        private string modelField;
-        
-        private string modelFamilyField;
-        
-        private string eCNumberField;
-        
-        private int unitPerPCBField;
-        
-        private string fRUField;
-        
-        private string cPNOField;
-        
-        private string mBSNCPNField;
-        
-        private string mBSNVERField;
-        
-        private string storageLocField;
-        
-        private clsMOReady moReadyField;
-        
-        private clsMoInfo moInfoField;
-        
-        private clsMOItem[] moItemsField;
-        
-        private int moConfigIDField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public string MO {
-            get {
-                return this.moField;
-            }
-            set {
-                this.moField = value;
-                this.RaisePropertyChanged("MO");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public int Lot {
-            get {
-                return this.lotField;
-            }
-            set {
-                this.lotField = value;
-                this.RaisePropertyChanged("Lot");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public string UPN {
-            get {
-                return this.uPNField;
-            }
-            set {
-                this.uPNField = value;
-                this.RaisePropertyChanged("UPN");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
-        public string CustomerPN {
-            get {
-                return this.customerPNField;
-            }
-            set {
-                this.customerPNField = value;
-                this.RaisePropertyChanged("CustomerPN");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
-        public string Line {
-            get {
-                return this.lineField;
-            }
-            set {
-                this.lineField = value;
-                this.RaisePropertyChanged("Line");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=5)]
-        public System.DateTime PlanDate {
-            get {
-                return this.planDateField;
-            }
-            set {
-                this.planDateField = value;
-                this.RaisePropertyChanged("PlanDate");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=6)]
-        public System.DateTime CreateDate {
-            get {
-                return this.createDateField;
-            }
-            set {
-                this.createDateField = value;
-                this.RaisePropertyChanged("CreateDate");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=7)]
-        public System.DateTime UpdateDate {
-            get {
-                return this.updateDateField;
-            }
-            set {
-                this.updateDateField = value;
-                this.RaisePropertyChanged("UpdateDate");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=8)]
-        public int Input {
-            get {
-                return this.inputField;
-            }
-            set {
-                this.inputField = value;
-                this.RaisePropertyChanged("Input");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=9)]
-        public int Output {
-            get {
-                return this.outputField;
-            }
-            set {
-                this.outputField = value;
-                this.RaisePropertyChanged("Output");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=10)]
-        public string Status {
-            get {
-                return this.statusField;
-            }
-            set {
-                this.statusField = value;
-                this.RaisePropertyChanged("Status");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=11)]
-        public string SO {
-            get {
-                return this.soField;
-            }
-            set {
-                this.soField = value;
-                this.RaisePropertyChanged("SO");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=12)]
-        public string SOLine {
-            get {
-                return this.sOLineField;
-            }
-            set {
-                this.sOLineField = value;
-                this.RaisePropertyChanged("SOLine");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=13)]
-        public string BIOSVer {
-            get {
-                return this.bIOSVerField;
-            }
-            set {
-                this.bIOSVerField = value;
-                this.RaisePropertyChanged("BIOSVer");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=14)]
-        public string ProdType {
-            get {
-                return this.prodTypeField;
-            }
-            set {
-                this.prodTypeField = value;
-                this.RaisePropertyChanged("ProdType");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=15)]
-        public int ShippingType {
-            get {
-                return this.shippingTypeField;
-            }
-            set {
-                this.shippingTypeField = value;
-                this.RaisePropertyChanged("ShippingType");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=16)]
-        public string Route {
-            get {
-                return this.routeField;
-            }
-            set {
-                this.routeField = value;
-                this.RaisePropertyChanged("Route");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=17)]
-        public string USNRule {
-            get {
-                return this.uSNRuleField;
-            }
-            set {
-                this.uSNRuleField = value;
-                this.RaisePropertyChanged("USNRule");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=18)]
-        public string ProdBrand {
-            get {
-                return this.prodBrandField;
-            }
-            set {
-                this.prodBrandField = value;
-                this.RaisePropertyChanged("ProdBrand");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=19)]
-        public string MFGType {
-            get {
-                return this.mFGTypeField;
-            }
-            set {
-                this.mFGTypeField = value;
-                this.RaisePropertyChanged("MFGType");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=20)]
-        public string CustomNum {
-            get {
-                return this.customNumField;
-            }
-            set {
-                this.customNumField = value;
-                this.RaisePropertyChanged("CustomNum");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=21)]
-        public string CustomPO {
-            get {
-                return this.customPOField;
-            }
-            set {
-                this.customPOField = value;
-                this.RaisePropertyChanged("CustomPO");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=22)]
-        public string EndCustomPO {
-            get {
-                return this.endCustomPOField;
-            }
-            set {
-                this.endCustomPOField = value;
-                this.RaisePropertyChanged("EndCustomPO");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=23)]
-        public string MBVersion {
-            get {
-                return this.mBVersionField;
-            }
-            set {
-                this.mBVersionField = value;
-                this.RaisePropertyChanged("MBVersion");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=24)]
-        public int MOType {
-            get {
-                return this.mOTypeField;
-            }
-            set {
-                this.mOTypeField = value;
-                this.RaisePropertyChanged("MOType");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=25)]
-        public string Model {
-            get {
-                return this.modelField;
-            }
-            set {
-                this.modelField = value;
-                this.RaisePropertyChanged("Model");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=26)]
-        public string ModelFamily {
-            get {
-                return this.modelFamilyField;
-            }
-            set {
-                this.modelFamilyField = value;
-                this.RaisePropertyChanged("ModelFamily");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=27)]
-        public string ECNumber {
-            get {
-                return this.eCNumberField;
-            }
-            set {
-                this.eCNumberField = value;
-                this.RaisePropertyChanged("ECNumber");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=28)]
-        public int UnitPerPCB {
-            get {
-                return this.unitPerPCBField;
-            }
-            set {
-                this.unitPerPCBField = value;
-                this.RaisePropertyChanged("UnitPerPCB");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=29)]
-        public string FRU {
-            get {
-                return this.fRUField;
-            }
-            set {
-                this.fRUField = value;
-                this.RaisePropertyChanged("FRU");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=30)]
-        public string CPNO {
-            get {
-                return this.cPNOField;
-            }
-            set {
-                this.cPNOField = value;
-                this.RaisePropertyChanged("CPNO");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=31)]
-        public string MBSNCPN {
-            get {
-                return this.mBSNCPNField;
-            }
-            set {
-                this.mBSNCPNField = value;
-                this.RaisePropertyChanged("MBSNCPN");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=32)]
-        public string MBSNVER {
-            get {
-                return this.mBSNVERField;
-            }
-            set {
-                this.mBSNVERField = value;
-                this.RaisePropertyChanged("MBSNVER");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=33)]
-        public string StorageLoc {
-            get {
-                return this.storageLocField;
-            }
-            set {
-                this.storageLocField = value;
-                this.RaisePropertyChanged("StorageLoc");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=34)]
-        public clsMOReady MoReady {
-            get {
-                return this.moReadyField;
-            }
-            set {
-                this.moReadyField = value;
-                this.RaisePropertyChanged("MoReady");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=35)]
-        public clsMoInfo MoInfo {
-            get {
-                return this.moInfoField;
-            }
-            set {
-                this.moInfoField = value;
-                this.RaisePropertyChanged("MoInfo");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlArrayAttribute(Order=36)]
-        public clsMOItem[] MoItems {
-            get {
-                return this.moItemsField;
-            }
-            set {
-                this.moItemsField = value;
-                this.RaisePropertyChanged("MoItems");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=37)]
-        public int MoConfigID {
-            get {
-                return this.moConfigIDField;
-            }
-            set {
-                this.moConfigIDField = value;
-                this.RaisePropertyChanged("MoConfigID");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Basic.WebService/WebService")]
-    public partial class clsMOCheckFlag : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private bool sequenceField;
-        
-        private bool eSOPField;
-        
-        private bool includeAltCPNField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public bool Sequence {
-            get {
-                return this.sequenceField;
-            }
-            set {
-                this.sequenceField = value;
-                this.RaisePropertyChanged("Sequence");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public bool ESOP {
-            get {
-                return this.eSOPField;
-            }
-            set {
-                this.eSOPField = value;
-                this.RaisePropertyChanged("ESOP");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public bool IncludeAltCPN {
-            get {
-                return this.includeAltCPNField;
-            }
-            set {
-                this.includeAltCPNField = value;
-                this.RaisePropertyChanged("IncludeAltCPN");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class clsWSConfig : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private int seqField;
-        
-        private string keyField;
-        
-        private string valueField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public int Seq {
-            get {
-                return this.seqField;
-            }
-            set {
-                this.seqField = value;
-                this.RaisePropertyChanged("Seq");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string Key {
-            get {
-                return this.keyField;
-            }
-            set {
-                this.keyField = value;
-                this.RaisePropertyChanged("Key");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public string Value {
-            get {
-                return this.valueField;
-            }
-            set {
-                this.valueField = value;
-                this.RaisePropertyChanged("Value");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class clsWSInfo : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private string assemblyTitleField;
-        
-        private string assemblyDescriptionField;
-        
-        private string assemblyCompanyField;
-        
-        private string assemblyProductField;
-        
-        private string assemblyCopyrightField;
-        
-        private string assemblyTrademarkField;
-        
-        private string assemblyVersionField;
-        
-        private string cLSCompliantField;
-        
-        private string debuggableField;
-        
-        private string guidField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public string AssemblyTitle {
-            get {
-                return this.assemblyTitleField;
-            }
-            set {
-                this.assemblyTitleField = value;
-                this.RaisePropertyChanged("AssemblyTitle");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string AssemblyDescription {
-            get {
-                return this.assemblyDescriptionField;
-            }
-            set {
-                this.assemblyDescriptionField = value;
-                this.RaisePropertyChanged("AssemblyDescription");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public string AssemblyCompany {
-            get {
-                return this.assemblyCompanyField;
-            }
-            set {
-                this.assemblyCompanyField = value;
-                this.RaisePropertyChanged("AssemblyCompany");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
-        public string AssemblyProduct {
-            get {
-                return this.assemblyProductField;
-            }
-            set {
-                this.assemblyProductField = value;
-                this.RaisePropertyChanged("AssemblyProduct");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
-        public string AssemblyCopyright {
-            get {
-                return this.assemblyCopyrightField;
-            }
-            set {
-                this.assemblyCopyrightField = value;
-                this.RaisePropertyChanged("AssemblyCopyright");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=5)]
-        public string AssemblyTrademark {
-            get {
-                return this.assemblyTrademarkField;
-            }
-            set {
-                this.assemblyTrademarkField = value;
-                this.RaisePropertyChanged("AssemblyTrademark");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=6)]
-        public string AssemblyVersion {
-            get {
-                return this.assemblyVersionField;
-            }
-            set {
-                this.assemblyVersionField = value;
-                this.RaisePropertyChanged("AssemblyVersion");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=7)]
-        public string CLSCompliant {
-            get {
-                return this.cLSCompliantField;
-            }
-            set {
-                this.cLSCompliantField = value;
-                this.RaisePropertyChanged("CLSCompliant");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=8)]
-        public string Debuggable {
-            get {
-                return this.debuggableField;
-            }
-            set {
-                this.debuggableField = value;
-                this.RaisePropertyChanged("Debuggable");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=9)]
-        public string Guid {
-            get {
-                return this.guidField;
-            }
-            set {
-                this.guidField = value;
-                this.RaisePropertyChanged("Guid");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class clsDynamicParameter : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private string strParamField;
-        
-        private string strValueField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public string strParam {
-            get {
-                return this.strParamField;
-            }
-            set {
-                this.strParamField = value;
-                this.RaisePropertyChanged("strParam");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string strValue {
-            get {
-                return this.strValueField;
-            }
-            set {
-                this.strValueField = value;
-                this.RaisePropertyChanged("strValue");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class clsTestItemResult : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private string strTestItemField;
-        
-        private string strFaiLagField;
-        
-        private string strTestResultField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public string strTestItem {
-            get {
-                return this.strTestItemField;
-            }
-            set {
-                this.strTestItemField = value;
-                this.RaisePropertyChanged("strTestItem");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string strFaiLag {
-            get {
-                return this.strFaiLagField;
-            }
-            set {
-                this.strFaiLagField = value;
-                this.RaisePropertyChanged("strFaiLag");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public string strTestResult {
-            get {
-                return this.strTestResultField;
-            }
-            set {
-                this.strTestResultField = value;
-                this.RaisePropertyChanged("strTestResult");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.8.4084.0")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://localhost/Tester.WebService/WebService")]
-    public partial class clsRaiseMTDLRequest : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private string strModelFamilyField;
-        
-        private string strTestLevelField;
-        
-        private string strSampleRateField;
-        
-        private string strTestItemField;
-        
-        private string strTestItemYRField;
-        
-        private string strAccumuLateQtyField;
-        
-        private string strQtyField;
-        
-        private string strFaiFinishField;
-        
-        private string strFailQtyField;
-        
-        private string strFailCheckBaseField;
-        
-        private string strNormalizationField;
-        
-        private string strDailyFaiBaseField;
-        
-        private string strUSNField;
-        
-        private string strStageField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=0)]
-        public string strModelFamily {
-            get {
-                return this.strModelFamilyField;
-            }
-            set {
-                this.strModelFamilyField = value;
-                this.RaisePropertyChanged("strModelFamily");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=1)]
-        public string strTestLevel {
-            get {
-                return this.strTestLevelField;
-            }
-            set {
-                this.strTestLevelField = value;
-                this.RaisePropertyChanged("strTestLevel");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=2)]
-        public string strSampleRate {
-            get {
-                return this.strSampleRateField;
-            }
-            set {
-                this.strSampleRateField = value;
-                this.RaisePropertyChanged("strSampleRate");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=3)]
-        public string strTestItem {
-            get {
-                return this.strTestItemField;
-            }
-            set {
-                this.strTestItemField = value;
-                this.RaisePropertyChanged("strTestItem");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=4)]
-        public string strTestItemYR {
-            get {
-                return this.strTestItemYRField;
-            }
-            set {
-                this.strTestItemYRField = value;
-                this.RaisePropertyChanged("strTestItemYR");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=5)]
-        public string strAccumuLateQty {
-            get {
-                return this.strAccumuLateQtyField;
-            }
-            set {
-                this.strAccumuLateQtyField = value;
-                this.RaisePropertyChanged("strAccumuLateQty");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=6)]
-        public string strQty {
-            get {
-                return this.strQtyField;
-            }
-            set {
-                this.strQtyField = value;
-                this.RaisePropertyChanged("strQty");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=7)]
-        public string strFaiFinish {
-            get {
-                return this.strFaiFinishField;
-            }
-            set {
-                this.strFaiFinishField = value;
-                this.RaisePropertyChanged("strFaiFinish");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=8)]
-        public string strFailQty {
-            get {
-                return this.strFailQtyField;
-            }
-            set {
-                this.strFailQtyField = value;
-                this.RaisePropertyChanged("strFailQty");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=9)]
-        public string strFailCheckBase {
-            get {
-                return this.strFailCheckBaseField;
-            }
-            set {
-                this.strFailCheckBaseField = value;
-                this.RaisePropertyChanged("strFailCheckBase");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=10)]
-        public string strNormalization {
-            get {
-                return this.strNormalizationField;
-            }
-            set {
-                this.strNormalizationField = value;
-                this.RaisePropertyChanged("strNormalization");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=11)]
-        public string strDailyFaiBase {
-            get {
-                return this.strDailyFaiBaseField;
-            }
-            set {
-                this.strDailyFaiBaseField = value;
-                this.RaisePropertyChanged("strDailyFaiBase");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=12)]
-        public string strUSN {
-            get {
-                return this.strUSNField;
-            }
-            set {
-                this.strUSNField = value;
-                this.RaisePropertyChanged("strUSN");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Order=13)]
-        public string strStage {
-            get {
-                return this.strStageField;
-            }
-            set {
-                this.strStageField = value;
-                this.RaisePropertyChanged("strStage");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetAndProcessKtlOutEvent", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetAndProcessKtlOutEventRequest {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string IP;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        [System.Xml.Serialization.XmlElementAttribute("ReturnKtlOutEvent")]
-        public Tiering.ServiceReference.clsKtlOutEvent[] ReturnKtlOutEvent;
-        
-        public GetAndProcessKtlOutEventRequest() {
-        }
-        
-        public GetAndProcessKtlOutEventRequest(string IP, Tiering.ServiceReference.clsKtlOutEvent[] ReturnKtlOutEvent) {
-            this.IP = IP;
-            this.ReturnKtlOutEvent = ReturnKtlOutEvent;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetAndProcessKtlOutEventResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetAndProcessKtlOutEventResponse {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string GetAndProcessKtlOutEventResult;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        [System.Xml.Serialization.XmlElementAttribute("ReturnKtlOutEvent")]
-        public Tiering.ServiceReference.clsKtlOutEvent[] ReturnKtlOutEvent;
-        
-        public GetAndProcessKtlOutEventResponse() {
-        }
-        
-        public GetAndProcessKtlOutEventResponse(string GetAndProcessKtlOutEventResult, Tiering.ServiceReference.clsKtlOutEvent[] ReturnKtlOutEvent) {
-            this.GetAndProcessKtlOutEventResult = GetAndProcessKtlOutEventResult;
-            this.ReturnKtlOutEvent = ReturnKtlOutEvent;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="UploadMTDLResult", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class UploadMTDLResultRequest {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string USN;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string Stage;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
-        [System.Xml.Serialization.XmlElementAttribute("TestItem")]
-        public Tiering.ServiceReference.clsTestItemResult[] TestItem;
-        
-        public UploadMTDLResultRequest() {
-        }
-        
-        public UploadMTDLResultRequest(string USN, string Stage, Tiering.ServiceReference.clsTestItemResult[] TestItem) {
-            this.USN = USN;
-            this.Stage = Stage;
-            this.TestItem = TestItem;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="UploadMTDLResultResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class UploadMTDLResultResponse {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string UploadMTDLResultResult;
-        
-        public UploadMTDLResultResponse() {
-        }
-        
-        public UploadMTDLResultResponse(string UploadMTDLResultResult) {
-            this.UploadMTDLResultResult = UploadMTDLResultResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="DynamicDBFunction", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class DynamicDBFunctionRequest {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string FunctionName;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string Stage;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
-        [System.Xml.Serialization.XmlArrayItemAttribute("DynamicParameter")]
-        public Tiering.ServiceReference.clsDynamicParameter[] DynamicParameters;
-        
-        public DynamicDBFunctionRequest() {
-        }
-        
-        public DynamicDBFunctionRequest(string FunctionName, string Stage, Tiering.ServiceReference.clsDynamicParameter[] DynamicParameters) {
-            this.FunctionName = FunctionName;
-            this.Stage = Stage;
-            this.DynamicParameters = DynamicParameters;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="DynamicDBFunctionResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class DynamicDBFunctionResponse {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string DynamicDBFunctionResult;
-        
-        public DynamicDBFunctionResponse() {
-        }
-        
-        public DynamicDBFunctionResponse(string DynamicDBFunctionResult) {
-            this.DynamicDBFunctionResult = DynamicDBFunctionResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="CheckInByUser", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class CheckInByUser {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string UnitSerialNumber;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string StageCode;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
-        public string UserID;
-        
-        public CheckInByUser() {
-        }
-        
-        public CheckInByUser(string UnitSerialNumber, string StageCode, string UserID) {
-            this.UnitSerialNumber = UnitSerialNumber;
-            this.StageCode = StageCode;
-            this.UserID = UserID;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="CheckInByUserResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class CheckInByUser1 {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public bool CheckInByUserResult;
-        
-        public CheckInByUser1() {
-        }
-        
-        public CheckInByUser1(bool CheckInByUserResult) {
-            this.CheckInByUserResult = CheckInByUserResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="CheckOutByUser", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class CheckOutByUser {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string UnitSerialNumber;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string StageCode;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
-        public string UserID;
-        
-        public CheckOutByUser() {
-        }
-        
-        public CheckOutByUser(string UnitSerialNumber, string StageCode, string UserID) {
-            this.UnitSerialNumber = UnitSerialNumber;
-            this.StageCode = StageCode;
-            this.UserID = UserID;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="CheckOutByUserResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class CheckOutByUser1 {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public bool CheckOutByUserResult;
-        
-        public CheckOutByUser1() {
-        }
-        
-        public CheckOutByUser1(bool CheckOutByUserResult) {
-            this.CheckOutByUserResult = CheckOutByUserResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="UploadTrnStartDatewithTrnStartDate", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class UploadTrnStartDatewithTrnStartDate {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string UnitSerialNumber;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string StageCode;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
-        public string UserID;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
-        public string WorkStation;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=4)]
-        public string TrnStartDate;
-        
-        public UploadTrnStartDatewithTrnStartDate() {
-        }
-        
-        public UploadTrnStartDatewithTrnStartDate(string UnitSerialNumber, string StageCode, string UserID, string WorkStation, string TrnStartDate) {
-            this.UnitSerialNumber = UnitSerialNumber;
-            this.StageCode = StageCode;
-            this.UserID = UserID;
-            this.WorkStation = WorkStation;
-            this.TrnStartDate = TrnStartDate;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="UploadTrnStartDatewithTrnStartDateResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class UploadTrnStartDatewithTrnStartDate1 {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string UploadTrnStartDatewithTrnStartDateResult;
-        
-        public UploadTrnStartDatewithTrnStartDate1() {
-        }
-        
-        public UploadTrnStartDatewithTrnStartDate1(string UploadTrnStartDatewithTrnStartDateResult) {
-            this.UploadTrnStartDatewithTrnStartDateResult = UploadTrnStartDatewithTrnStartDateResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetPreparedMOList", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetPreparedMOListRequest {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string StageCode;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string GetResult;
-        
-        public GetPreparedMOListRequest() {
-        }
-        
-        public GetPreparedMOListRequest(string StageCode, string GetResult) {
-            this.StageCode = StageCode;
-            this.GetResult = GetResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetPreparedMOListResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetPreparedMOListResponse {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public Tiering.ServiceReference.clsPreparedMO[] GetPreparedMOListResult;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string GetResult;
-        
-        public GetPreparedMOListResponse() {
-        }
-        
-        public GetPreparedMOListResponse(Tiering.ServiceReference.clsPreparedMO[] GetPreparedMOListResult, string GetResult) {
-            this.GetPreparedMOListResult = GetPreparedMOListResult;
-            this.GetResult = GetResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetUSNlistByRange", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetUSNlistByRangeRequest {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string MO;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public short MinSeq;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
-        public short MaxSeq;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
-        public string StageCode;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=4)]
-        public string GetResult;
-        
-        public GetUSNlistByRangeRequest() {
-        }
-        
-        public GetUSNlistByRangeRequest(string MO, short MinSeq, short MaxSeq, string StageCode, string GetResult) {
-            this.MO = MO;
-            this.MinSeq = MinSeq;
-            this.MaxSeq = MaxSeq;
-            this.StageCode = StageCode;
-            this.GetResult = GetResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetUSNlistByRangeResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetUSNlistByRangeResponse {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string[] GetUSNlistByRangeResult;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string GetResult;
-        
-        public GetUSNlistByRangeResponse() {
-        }
-        
-        public GetUSNlistByRangeResponse(string[] GetUSNlistByRangeResult, string GetResult) {
-            this.GetUSNlistByRangeResult = GetUSNlistByRangeResult;
-            this.GetResult = GetResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="AllocateSonyKey", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class AllocateSonyKeyRequest {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string UnitSerialNumber;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string StageCode;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
-        public string IDCode;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
-        public string IDData;
-        
-        public AllocateSonyKeyRequest() {
-        }
-        
-        public AllocateSonyKeyRequest(string UnitSerialNumber, string StageCode, string IDCode, string IDData) {
-            this.UnitSerialNumber = UnitSerialNumber;
-            this.StageCode = StageCode;
-            this.IDCode = IDCode;
-            this.IDData = IDData;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="AllocateSonyKeyResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class AllocateSonyKeyResponse {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string AllocateSonyKeyResult;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string IDData;
-        
-        public AllocateSonyKeyResponse() {
-        }
-        
-        public AllocateSonyKeyResponse(string AllocateSonyKeyResult, string IDData) {
-            this.AllocateSonyKeyResult = AllocateSonyKeyResult;
-            this.IDData = IDData;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="AllocateSonyKeys", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class AllocateSonyKeysRequest {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string UnitSerialNumber;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string StageCode;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
-        public string IDCode;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
-        public string KeyQuantity;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=4)]
-        [System.Xml.Serialization.XmlElementAttribute("IDDatas")]
-        public string[] IDDatas;
-        
-        public AllocateSonyKeysRequest() {
-        }
-        
-        public AllocateSonyKeysRequest(string UnitSerialNumber, string StageCode, string IDCode, string KeyQuantity, string[] IDDatas) {
-            this.UnitSerialNumber = UnitSerialNumber;
-            this.StageCode = StageCode;
-            this.IDCode = IDCode;
-            this.KeyQuantity = KeyQuantity;
-            this.IDDatas = IDDatas;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="AllocateSonyKeysResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class AllocateSonyKeysResponse {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string AllocateSonyKeysResult;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string KeyQuantity;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
-        [System.Xml.Serialization.XmlElementAttribute("IDDatas")]
-        public string[] IDDatas;
-        
-        public AllocateSonyKeysResponse() {
-        }
-        
-        public AllocateSonyKeysResponse(string AllocateSonyKeysResult, string KeyQuantity, string[] IDDatas) {
-            this.AllocateSonyKeysResult = AllocateSonyKeysResult;
-            this.KeyQuantity = KeyQuantity;
-            this.IDDatas = IDDatas;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="BindingUSNRIPalletID", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class BindingUSNRIPalletIDRequest {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public short Type;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string StageCode;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
-        public string RIPalletID;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
-        public string UnitSerialNumber;
-        
-        public BindingUSNRIPalletIDRequest() {
-        }
-        
-        public BindingUSNRIPalletIDRequest(short Type, string StageCode, string RIPalletID, string UnitSerialNumber) {
-            this.Type = Type;
-            this.StageCode = StageCode;
-            this.RIPalletID = RIPalletID;
-            this.UnitSerialNumber = UnitSerialNumber;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="BindingUSNRIPalletIDResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class BindingUSNRIPalletIDResponse {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string BindingUSNRIPalletIDResult;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string RIPalletID;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
-        public string UnitSerialNumber;
-        
-        public BindingUSNRIPalletIDResponse() {
-        }
-        
-        public BindingUSNRIPalletIDResponse(string BindingUSNRIPalletIDResult, string RIPalletID, string UnitSerialNumber) {
-            this.BindingUSNRIPalletIDResult = BindingUSNRIPalletIDResult;
-            this.RIPalletID = RIPalletID;
-            this.UnitSerialNumber = UnitSerialNumber;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetDcsChassisInfo", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetDcsChassisInfoRequest {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string UnitSerialNumber;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string StageCode;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
-        public string ComponentCategory;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
-        public string GetResult;
-        
-        public GetDcsChassisInfoRequest() {
-        }
-        
-        public GetDcsChassisInfoRequest(string UnitSerialNumber, string StageCode, string ComponentCategory, string GetResult) {
-            this.UnitSerialNumber = UnitSerialNumber;
-            this.StageCode = StageCode;
-            this.ComponentCategory = ComponentCategory;
-            this.GetResult = GetResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetDcsChassisInfoResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetDcsChassisInfoResponse {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public Tiering.ServiceReference.clsDcsChassisInfo GetDcsChassisInfoResult;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string GetResult;
-        
-        public GetDcsChassisInfoResponse() {
-        }
-        
-        public GetDcsChassisInfoResponse(Tiering.ServiceReference.clsDcsChassisInfo GetDcsChassisInfoResult, string GetResult) {
-            this.GetDcsChassisInfoResult = GetDcsChassisInfoResult;
-            this.GetResult = GetResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="LinkMultiBoardUSN", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class LinkMultiBoardUSNRequest {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string StageCode;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        [System.Xml.Serialization.XmlArrayItemAttribute("UnitSerialNumber")]
-        public string[] UnitSerialNumbers;
-        
-        public LinkMultiBoardUSNRequest() {
-        }
-        
-        public LinkMultiBoardUSNRequest(string StageCode, string[] UnitSerialNumbers) {
-            this.StageCode = StageCode;
-            this.UnitSerialNumbers = UnitSerialNumbers;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="LinkMultiBoardUSNResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class LinkMultiBoardUSNResponse {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string LinkMultiBoardUSNResult;
-        
-        public LinkMultiBoardUSNResponse() {
-        }
-        
-        public LinkMultiBoardUSNResponse(string LinkMultiBoardUSNResult) {
-            this.LinkMultiBoardUSNResult = LinkMultiBoardUSNResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequstJDMD3FileJob", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class RequstJDMD3FileJobRequest {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string RequestPlantCode;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string RequestType;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
-        public string RequestDate;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
-        [System.Xml.Serialization.XmlArrayItemAttribute("UnitSerialNumber")]
-        public string[] UnitSerialNumbers;
-        
-        public RequstJDMD3FileJobRequest() {
-        }
-        
-        public RequstJDMD3FileJobRequest(string RequestPlantCode, string RequestType, string RequestDate, string[] UnitSerialNumbers) {
-            this.RequestPlantCode = RequestPlantCode;
-            this.RequestType = RequestType;
-            this.RequestDate = RequestDate;
-            this.UnitSerialNumbers = UnitSerialNumbers;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequstJDMD3FileJobResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class RequstJDMD3FileJobResponse {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string RequstJDMD3FileJobResult;
-        
-        public RequstJDMD3FileJobResponse() {
-        }
-        
-        public RequstJDMD3FileJobResponse(string RequstJDMD3FileJobResult) {
-            this.RequstJDMD3FileJobResult = RequstJDMD3FileJobResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetTeNotReadyMoList", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetTeNotReadyMoListRequest {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string StageCode;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        [System.Xml.Serialization.XmlArrayItemAttribute("MO")]
-        public string[] MOs;
-        
-        public GetTeNotReadyMoListRequest() {
-        }
-        
-        public GetTeNotReadyMoListRequest(string StageCode, string[] MOs) {
-            this.StageCode = StageCode;
-            this.MOs = MOs;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetTeNotReadyMoListResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetTeNotReadyMoListResponse {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string GetTeNotReadyMoListResult;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        [System.Xml.Serialization.XmlArrayItemAttribute("MO")]
-        public string[] MOs;
-        
-        public GetTeNotReadyMoListResponse() {
-        }
-        
-        public GetTeNotReadyMoListResponse(string GetTeNotReadyMoListResult, string[] MOs) {
-            this.GetTeNotReadyMoListResult = GetTeNotReadyMoListResult;
-            this.MOs = MOs;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetMOItemByMo", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetMOItemByMoRequest {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string MO;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string StageCode;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
-        public string Category;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
-        [System.Xml.Serialization.XmlArrayItemAttribute("MOItem")]
-        public Tiering.ServiceReference.clsMOItem1[] MOItems;
-        
-        public GetMOItemByMoRequest() {
-        }
-        
-        public GetMOItemByMoRequest(string MO, string StageCode, string Category, Tiering.ServiceReference.clsMOItem1[] MOItems) {
-            this.MO = MO;
-            this.StageCode = StageCode;
-            this.Category = Category;
-            this.MOItems = MOItems;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetMOItemByMoResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetMOItemByMoResponse {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string GetMOItemByMoResult;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        [System.Xml.Serialization.XmlArrayItemAttribute("MOItem")]
-        public Tiering.ServiceReference.clsMOItem1[] MOItems;
-        
-        public GetMOItemByMoResponse() {
-        }
-        
-        public GetMOItemByMoResponse(string GetMOItemByMoResult, Tiering.ServiceReference.clsMOItem1[] MOItems) {
-            this.GetMOItemByMoResult = GetMOItemByMoResult;
-            this.MOItems = MOItems;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetTVKey", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetTVKeyRequest {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string UnitSerialNumber;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string StageCode;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
-        public Tiering.ServiceReference.clsTVKeyData clsTVKeyData;
-        
-        public GetTVKeyRequest() {
-        }
-        
-        public GetTVKeyRequest(string UnitSerialNumber, string StageCode, Tiering.ServiceReference.clsTVKeyData clsTVKeyData) {
-            this.UnitSerialNumber = UnitSerialNumber;
-            this.StageCode = StageCode;
-            this.clsTVKeyData = clsTVKeyData;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetTVKeyResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetTVKeyResponse {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string GetTVKeyResult;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public Tiering.ServiceReference.clsTVKeyData clsTVKeyData;
-        
-        public GetTVKeyResponse() {
-        }
-        
-        public GetTVKeyResponse(string GetTVKeyResult, Tiering.ServiceReference.clsTVKeyData clsTVKeyData) {
-            this.GetTVKeyResult = GetTVKeyResult;
-            this.clsTVKeyData = clsTVKeyData;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetDefectUsnList", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetDefectUsnListRequest {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string StageCode;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public System.DateTime DefectDateFrom;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
-        public System.DateTime DefectDateTo;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
-        [System.Xml.Serialization.XmlArrayItemAttribute("UnitSerialNumber")]
-        public string[] UnitSerialNumbers;
-        
-        public GetDefectUsnListRequest() {
-        }
-        
-        public GetDefectUsnListRequest(string StageCode, System.DateTime DefectDateFrom, System.DateTime DefectDateTo, string[] UnitSerialNumbers) {
-            this.StageCode = StageCode;
-            this.DefectDateFrom = DefectDateFrom;
-            this.DefectDateTo = DefectDateTo;
-            this.UnitSerialNumbers = UnitSerialNumbers;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetDefectUsnListResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetDefectUsnListResponse {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string GetDefectUsnListResult;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        [System.Xml.Serialization.XmlArrayItemAttribute("UnitSerialNumber")]
-        public string[] UnitSerialNumbers;
-        
-        public GetDefectUsnListResponse() {
-        }
-        
-        public GetDefectUsnListResponse(string GetDefectUsnListResult, string[] UnitSerialNumbers) {
-            this.GetDefectUsnListResult = GetDefectUsnListResult;
-            this.UnitSerialNumbers = UnitSerialNumbers;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetUsnDefect", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetUsnDefectRequest {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string UnitSerialNumber;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string StageCode;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
-        public System.Data.DataSet DataTable;
-        
-        public GetUsnDefectRequest() {
-        }
-        
-        public GetUsnDefectRequest(string UnitSerialNumber, string StageCode, System.Data.DataSet DataTable) {
-            this.UnitSerialNumber = UnitSerialNumber;
-            this.StageCode = StageCode;
-            this.DataTable = DataTable;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetUsnDefectResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetUsnDefectResponse {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string GetUsnDefectResult;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public System.Data.DataSet DataTable;
-        
-        public GetUsnDefectResponse() {
-        }
-        
-        public GetUsnDefectResponse(string GetUsnDefectResult, System.Data.DataSet DataTable) {
-            this.GetUsnDefectResult = GetUsnDefectResult;
-            this.DataTable = DataTable;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetLastTransactionData", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetLastTransactionDataRequest {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string UnitSerialNumber;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string StageCode;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
-        public string Workstation;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
-        public string TransactionDate;
-        
-        public GetLastTransactionDataRequest() {
-        }
-        
-        public GetLastTransactionDataRequest(string UnitSerialNumber, string StageCode, string Workstation, string TransactionDate) {
-            this.UnitSerialNumber = UnitSerialNumber;
-            this.StageCode = StageCode;
-            this.Workstation = Workstation;
-            this.TransactionDate = TransactionDate;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetLastTransactionDataResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetLastTransactionDataResponse {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string GetLastTransactionDataResult;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string Workstation;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
-        public string TransactionDate;
-        
-        public GetLastTransactionDataResponse() {
-        }
-        
-        public GetLastTransactionDataResponse(string GetLastTransactionDataResult, string Workstation, string TransactionDate) {
-            this.GetLastTransactionDataResult = GetLastTransactionDataResult;
-            this.Workstation = Workstation;
-            this.TransactionDate = TransactionDate;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetLastFixtureId", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetLastFixtureIdRequest {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string UnitSerialNumber;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string StageCode;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
-        public string FixtureId;
-        
-        public GetLastFixtureIdRequest() {
-        }
-        
-        public GetLastFixtureIdRequest(string UnitSerialNumber, string StageCode, string FixtureId) {
-            this.UnitSerialNumber = UnitSerialNumber;
-            this.StageCode = StageCode;
-            this.FixtureId = FixtureId;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetLastFixtureIdResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetLastFixtureIdResponse {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string GetLastFixtureIdResult;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string FixtureId;
-        
-        public GetLastFixtureIdResponse() {
-        }
-        
-        public GetLastFixtureIdResponse(string GetLastFixtureIdResult, string FixtureId) {
-            this.GetLastFixtureIdResult = GetLastFixtureIdResult;
-            this.FixtureId = FixtureId;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetUsnRepair", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetUsnRepairRequest {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string UnitSerialNumber;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public string StageCode;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
-        public System.Data.DataSet DataTable;
-        
-        public GetUsnRepairRequest() {
-        }
-        
-        public GetUsnRepairRequest(string UnitSerialNumber, string StageCode, System.Data.DataSet DataTable) {
-            this.UnitSerialNumber = UnitSerialNumber;
-            this.StageCode = StageCode;
-            this.DataTable = DataTable;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="GetUsnRepairResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
-    public partial class GetUsnRepairResponse {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
-        public string GetUsnRepairResult;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
-        public System.Data.DataSet DataTable;
-        
-        public GetUsnRepairResponse() {
-        }
-        
-        public GetUsnRepairResponse(string GetUsnRepairResult, System.Data.DataSet DataTable) {
-            this.GetUsnRepairResult = GetUsnRepairResult;
-            this.DataTable = DataTable;
         }
     }
     
@@ -11063,6 +10658,117 @@ namespace Tiering.ServiceReference {
         
         public UploadPcbLotResponse(string UploadPcbLotResult, string UnitSerialNumber) {
             this.UploadPcbLotResult = UploadPcbLotResult;
+            this.UnitSerialNumber = UnitSerialNumber;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="UploadPcbLot With PCB 2D Barcode", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class UploadPcbLotWithPCB2DBarcode {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string UnitSerialNumber;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string StageCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        public string Barcode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
+        public string LotNo;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=4)]
+        public string UserID;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=5)]
+        public string PCB2DBarcode;
+        
+        public UploadPcbLotWithPCB2DBarcode() {
+        }
+        
+        public UploadPcbLotWithPCB2DBarcode(string UnitSerialNumber, string StageCode, string Barcode, string LotNo, string UserID, string PCB2DBarcode) {
+            this.UnitSerialNumber = UnitSerialNumber;
+            this.StageCode = StageCode;
+            this.Barcode = Barcode;
+            this.LotNo = LotNo;
+            this.UserID = UserID;
+            this.PCB2DBarcode = PCB2DBarcode;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="UploadPcbLot With PCB 2D BarcodeResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class UploadPcbLotWithPCB2DBarcode1 {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        [System.Xml.Serialization.XmlElementAttribute("UploadPcbLot With PCB 2D BarcodeResult")]
+        public string UploadPcbLotWithPCB2DBarcodeResult;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string UnitSerialNumber;
+        
+        public UploadPcbLotWithPCB2DBarcode1() {
+        }
+        
+        public UploadPcbLotWithPCB2DBarcode1(string UploadPcbLotWithPCB2DBarcodeResult, string UnitSerialNumber) {
+            this.UploadPcbLotWithPCB2DBarcodeResult = UploadPcbLotWithPCB2DBarcodeResult;
+            this.UnitSerialNumber = UnitSerialNumber;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="UploadPcbLot With 2D Barcode(include UnsealDate)", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class UploadPcbLotWith2DBarcodeincludeUnsealDate {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string UnitSerialNumber;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string StageCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        [System.Xml.Serialization.XmlElementAttribute("2DBarcode")]
+        public string Item2DBarcode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
+        public string UnsealDate;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=4)]
+        public string UserID;
+        
+        public UploadPcbLotWith2DBarcodeincludeUnsealDate() {
+        }
+        
+        public UploadPcbLotWith2DBarcodeincludeUnsealDate(string UnitSerialNumber, string StageCode, string Item2DBarcode, string UnsealDate, string UserID) {
+            this.UnitSerialNumber = UnitSerialNumber;
+            this.StageCode = StageCode;
+            this.Item2DBarcode = Item2DBarcode;
+            this.UnsealDate = UnsealDate;
+            this.UserID = UserID;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="UploadPcbLot With 2D Barcode(include UnsealDate)Response", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class UploadPcbLotWith2DBarcodeincludeUnsealDate1 {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        [System.Xml.Serialization.XmlElementAttribute("UploadPcbLot With 2D Barcode(include UnsealDate)Result")]
+        public string UploadPcbLotWith2DBarcodeincludeUnsealDateResult;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string UnitSerialNumber;
+        
+        public UploadPcbLotWith2DBarcodeincludeUnsealDate1() {
+        }
+        
+        public UploadPcbLotWith2DBarcodeincludeUnsealDate1(string UploadPcbLotWith2DBarcodeincludeUnsealDateResult, string UnitSerialNumber) {
+            this.UploadPcbLotWith2DBarcodeincludeUnsealDateResult = UploadPcbLotWith2DBarcodeincludeUnsealDateResult;
             this.UnitSerialNumber = UnitSerialNumber;
         }
     }
@@ -11640,6 +11346,65 @@ namespace Tiering.ServiceReference {
     [System.Diagnostics.DebuggerStepThroughAttribute()]
     [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
     [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="UploadOCRInfo With PCB 2D Barcode", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class UploadOCRInfoWithPCB2DBarcode {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string UnitSerialNumber;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string StageCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        public string CustomerPN;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
+        public string LotNo;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=4)]
+        public string VendorCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=5)]
+        public string UserID;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=6)]
+        public string PCB2DBarcode;
+        
+        public UploadOCRInfoWithPCB2DBarcode() {
+        }
+        
+        public UploadOCRInfoWithPCB2DBarcode(string UnitSerialNumber, string StageCode, string CustomerPN, string LotNo, string VendorCode, string UserID, string PCB2DBarcode) {
+            this.UnitSerialNumber = UnitSerialNumber;
+            this.StageCode = StageCode;
+            this.CustomerPN = CustomerPN;
+            this.LotNo = LotNo;
+            this.VendorCode = VendorCode;
+            this.UserID = UserID;
+            this.PCB2DBarcode = PCB2DBarcode;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="UploadOCRInfo With PCB 2D BarcodeResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class UploadOCRInfoWithPCB2DBarcode1 {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        [System.Xml.Serialization.XmlElementAttribute("UploadOCRInfo With PCB 2D BarcodeResult")]
+        public string UploadOCRInfoWithPCB2DBarcodeResult;
+        
+        public UploadOCRInfoWithPCB2DBarcode1() {
+        }
+        
+        public UploadOCRInfoWithPCB2DBarcode1(string UploadOCRInfoWithPCB2DBarcodeResult) {
+            this.UploadOCRInfoWithPCB2DBarcodeResult = UploadOCRInfoWithPCB2DBarcodeResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
     [System.ServiceModel.MessageContractAttribute(WrapperName="RecordESOPInfo", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
     public partial class RecordESOPInfoRequest {
         
@@ -11729,6 +11494,440 @@ namespace Tiering.ServiceReference {
         public GetLinkUSNResponse(string[] GetLinkUSNResult, string ResultMessage) {
             this.GetLinkUSNResult = GetLinkUSNResult;
             this.ResultMessage = ResultMessage;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetAndProcessKtlOutEvent", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetAndProcessKtlOutEventRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string IP;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        [System.Xml.Serialization.XmlElementAttribute("ReturnKtlOutEvent")]
+        public Tiering.ServiceReference.clsKtlOutEvent[] ReturnKtlOutEvent;
+        
+        public GetAndProcessKtlOutEventRequest() {
+        }
+        
+        public GetAndProcessKtlOutEventRequest(string IP, Tiering.ServiceReference.clsKtlOutEvent[] ReturnKtlOutEvent) {
+            this.IP = IP;
+            this.ReturnKtlOutEvent = ReturnKtlOutEvent;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetAndProcessKtlOutEventResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetAndProcessKtlOutEventResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string GetAndProcessKtlOutEventResult;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        [System.Xml.Serialization.XmlElementAttribute("ReturnKtlOutEvent")]
+        public Tiering.ServiceReference.clsKtlOutEvent[] ReturnKtlOutEvent;
+        
+        public GetAndProcessKtlOutEventResponse() {
+        }
+        
+        public GetAndProcessKtlOutEventResponse(string GetAndProcessKtlOutEventResult, Tiering.ServiceReference.clsKtlOutEvent[] ReturnKtlOutEvent) {
+            this.GetAndProcessKtlOutEventResult = GetAndProcessKtlOutEventResult;
+            this.ReturnKtlOutEvent = ReturnKtlOutEvent;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="UploadMTDLResult", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class UploadMTDLResultRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string USN;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string Stage;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        [System.Xml.Serialization.XmlElementAttribute("TestItem")]
+        public Tiering.ServiceReference.clsTestItemResult[] TestItem;
+        
+        public UploadMTDLResultRequest() {
+        }
+        
+        public UploadMTDLResultRequest(string USN, string Stage, Tiering.ServiceReference.clsTestItemResult[] TestItem) {
+            this.USN = USN;
+            this.Stage = Stage;
+            this.TestItem = TestItem;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="UploadMTDLResultResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class UploadMTDLResultResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string UploadMTDLResultResult;
+        
+        public UploadMTDLResultResponse() {
+        }
+        
+        public UploadMTDLResultResponse(string UploadMTDLResultResult) {
+            this.UploadMTDLResultResult = UploadMTDLResultResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="DynamicDBFunction", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class DynamicDBFunctionRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string FunctionName;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string Stage;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        [System.Xml.Serialization.XmlArrayItemAttribute("DynamicParameter")]
+        public Tiering.ServiceReference.clsDynamicParameter[] DynamicParameters;
+        
+        public DynamicDBFunctionRequest() {
+        }
+        
+        public DynamicDBFunctionRequest(string FunctionName, string Stage, Tiering.ServiceReference.clsDynamicParameter[] DynamicParameters) {
+            this.FunctionName = FunctionName;
+            this.Stage = Stage;
+            this.DynamicParameters = DynamicParameters;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="DynamicDBFunctionResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class DynamicDBFunctionResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string DynamicDBFunctionResult;
+        
+        public DynamicDBFunctionResponse() {
+        }
+        
+        public DynamicDBFunctionResponse(string DynamicDBFunctionResult) {
+            this.DynamicDBFunctionResult = DynamicDBFunctionResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="CheckInByUser", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class CheckInByUser {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string UnitSerialNumber;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string StageCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        public string UserID;
+        
+        public CheckInByUser() {
+        }
+        
+        public CheckInByUser(string UnitSerialNumber, string StageCode, string UserID) {
+            this.UnitSerialNumber = UnitSerialNumber;
+            this.StageCode = StageCode;
+            this.UserID = UserID;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="CheckInByUserResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class CheckInByUser1 {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public bool CheckInByUserResult;
+        
+        public CheckInByUser1() {
+        }
+        
+        public CheckInByUser1(bool CheckInByUserResult) {
+            this.CheckInByUserResult = CheckInByUserResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="CheckOutByUser", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class CheckOutByUser {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string UnitSerialNumber;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string StageCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        public string UserID;
+        
+        public CheckOutByUser() {
+        }
+        
+        public CheckOutByUser(string UnitSerialNumber, string StageCode, string UserID) {
+            this.UnitSerialNumber = UnitSerialNumber;
+            this.StageCode = StageCode;
+            this.UserID = UserID;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="CheckOutByUserResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class CheckOutByUser1 {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public bool CheckOutByUserResult;
+        
+        public CheckOutByUser1() {
+        }
+        
+        public CheckOutByUser1(bool CheckOutByUserResult) {
+            this.CheckOutByUserResult = CheckOutByUserResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="UploadTrnStartDatewithTrnStartDate", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class UploadTrnStartDatewithTrnStartDate {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string UnitSerialNumber;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string StageCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        public string UserID;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
+        public string WorkStation;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=4)]
+        public string TrnStartDate;
+        
+        public UploadTrnStartDatewithTrnStartDate() {
+        }
+        
+        public UploadTrnStartDatewithTrnStartDate(string UnitSerialNumber, string StageCode, string UserID, string WorkStation, string TrnStartDate) {
+            this.UnitSerialNumber = UnitSerialNumber;
+            this.StageCode = StageCode;
+            this.UserID = UserID;
+            this.WorkStation = WorkStation;
+            this.TrnStartDate = TrnStartDate;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="UploadTrnStartDatewithTrnStartDateResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class UploadTrnStartDatewithTrnStartDate1 {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string UploadTrnStartDatewithTrnStartDateResult;
+        
+        public UploadTrnStartDatewithTrnStartDate1() {
+        }
+        
+        public UploadTrnStartDatewithTrnStartDate1(string UploadTrnStartDatewithTrnStartDateResult) {
+            this.UploadTrnStartDatewithTrnStartDateResult = UploadTrnStartDatewithTrnStartDateResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="BatchUploadUSNInfo", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class BatchUploadUSNInfoRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string UnitSerialNumber;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string StageCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        [System.Xml.Serialization.XmlArrayItemAttribute("InfoNameValue")]
+        public Tiering.ServiceReference.clsInfoNameValue[] InfoNameValue;
+        
+        public BatchUploadUSNInfoRequest() {
+        }
+        
+        public BatchUploadUSNInfoRequest(string UnitSerialNumber, string StageCode, Tiering.ServiceReference.clsInfoNameValue[] InfoNameValue) {
+            this.UnitSerialNumber = UnitSerialNumber;
+            this.StageCode = StageCode;
+            this.InfoNameValue = InfoNameValue;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="BatchUploadUSNInfoResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class BatchUploadUSNInfoResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string BatchUploadUSNInfoResult;
+        
+        public BatchUploadUSNInfoResponse() {
+        }
+        
+        public BatchUploadUSNInfoResponse(string BatchUploadUSNInfoResult) {
+            this.BatchUploadUSNInfoResult = BatchUploadUSNInfoResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="Compare", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class CompareRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string UnitSerialNumber;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string StageCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        [System.Xml.Serialization.XmlArrayItemAttribute("CompareItem")]
+        public Tiering.ServiceReference.clsCompareItem[] CompareItems;
+        
+        public CompareRequest() {
+        }
+        
+        public CompareRequest(string UnitSerialNumber, string StageCode, Tiering.ServiceReference.clsCompareItem[] CompareItems) {
+            this.UnitSerialNumber = UnitSerialNumber;
+            this.StageCode = StageCode;
+            this.CompareItems = CompareItems;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="CompareResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class CompareResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string CompareResult;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        [System.Xml.Serialization.XmlArrayItemAttribute("CompareItem")]
+        public Tiering.ServiceReference.clsCompareItem[] CompareItems;
+        
+        public CompareResponse() {
+        }
+        
+        public CompareResponse(string CompareResult, Tiering.ServiceReference.clsCompareItem[] CompareItems) {
+            this.CompareResult = CompareResult;
+            this.CompareItems = CompareItems;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="Register2SLabel", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class Register2SLabelRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        [System.Xml.Serialization.XmlElementAttribute("WO")]
+        public string[] WO;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string Plant;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        public string PN;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
+        public string supplierCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=4)]
+        public string brandCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=5)]
+        public string vendorPN;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=6)]
+        public string traceID;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=7)]
+        public int QTY;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=8)]
+        public int LabelQty;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=9)]
+        public string workStation;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=10)]
+        public string printerName;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=11)]
+        public string userId;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=12)]
+        public int labelType;
+        
+        public Register2SLabelRequest() {
+        }
+        
+        public Register2SLabelRequest(string[] WO, string Plant, string PN, string supplierCode, string brandCode, string vendorPN, string traceID, int QTY, int LabelQty, string workStation, string printerName, string userId, int labelType) {
+            this.WO = WO;
+            this.Plant = Plant;
+            this.PN = PN;
+            this.supplierCode = supplierCode;
+            this.brandCode = brandCode;
+            this.vendorPN = vendorPN;
+            this.traceID = traceID;
+            this.QTY = QTY;
+            this.LabelQty = LabelQty;
+            this.workStation = workStation;
+            this.printerName = printerName;
+            this.userId = userId;
+            this.labelType = labelType;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="Register2SLabelResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class Register2SLabelResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string Register2SLabelResult;
+        
+        public Register2SLabelResponse() {
+        }
+        
+        public Register2SLabelResponse(string Register2SLabelResult) {
+            this.Register2SLabelResult = Register2SLabelResult;
         }
     }
     
@@ -12922,6 +13121,526 @@ namespace Tiering.ServiceReference {
         }
     }
     
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetPreparedMOList", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetPreparedMOListRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string StageCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string GetResult;
+        
+        public GetPreparedMOListRequest() {
+        }
+        
+        public GetPreparedMOListRequest(string StageCode, string GetResult) {
+            this.StageCode = StageCode;
+            this.GetResult = GetResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetPreparedMOListResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetPreparedMOListResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public Tiering.ServiceReference.clsPreparedMO[] GetPreparedMOListResult;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string GetResult;
+        
+        public GetPreparedMOListResponse() {
+        }
+        
+        public GetPreparedMOListResponse(Tiering.ServiceReference.clsPreparedMO[] GetPreparedMOListResult, string GetResult) {
+            this.GetPreparedMOListResult = GetPreparedMOListResult;
+            this.GetResult = GetResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetUSNlistByRange", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetUSNlistByRangeRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string MO;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public short MinSeq;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        public short MaxSeq;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
+        public string StageCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=4)]
+        public string GetResult;
+        
+        public GetUSNlistByRangeRequest() {
+        }
+        
+        public GetUSNlistByRangeRequest(string MO, short MinSeq, short MaxSeq, string StageCode, string GetResult) {
+            this.MO = MO;
+            this.MinSeq = MinSeq;
+            this.MaxSeq = MaxSeq;
+            this.StageCode = StageCode;
+            this.GetResult = GetResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetUSNlistByRangeResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetUSNlistByRangeResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string[] GetUSNlistByRangeResult;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string GetResult;
+        
+        public GetUSNlistByRangeResponse() {
+        }
+        
+        public GetUSNlistByRangeResponse(string[] GetUSNlistByRangeResult, string GetResult) {
+            this.GetUSNlistByRangeResult = GetUSNlistByRangeResult;
+            this.GetResult = GetResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="AllocateSonyKey", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class AllocateSonyKeyRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string UnitSerialNumber;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string StageCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        public string IDCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
+        public string IDData;
+        
+        public AllocateSonyKeyRequest() {
+        }
+        
+        public AllocateSonyKeyRequest(string UnitSerialNumber, string StageCode, string IDCode, string IDData) {
+            this.UnitSerialNumber = UnitSerialNumber;
+            this.StageCode = StageCode;
+            this.IDCode = IDCode;
+            this.IDData = IDData;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="AllocateSonyKeyResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class AllocateSonyKeyResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string AllocateSonyKeyResult;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string IDData;
+        
+        public AllocateSonyKeyResponse() {
+        }
+        
+        public AllocateSonyKeyResponse(string AllocateSonyKeyResult, string IDData) {
+            this.AllocateSonyKeyResult = AllocateSonyKeyResult;
+            this.IDData = IDData;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="AllocateSonyKeys", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class AllocateSonyKeysRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string UnitSerialNumber;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string StageCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        public string IDCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
+        public string KeyQuantity;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=4)]
+        [System.Xml.Serialization.XmlElementAttribute("IDDatas")]
+        public string[] IDDatas;
+        
+        public AllocateSonyKeysRequest() {
+        }
+        
+        public AllocateSonyKeysRequest(string UnitSerialNumber, string StageCode, string IDCode, string KeyQuantity, string[] IDDatas) {
+            this.UnitSerialNumber = UnitSerialNumber;
+            this.StageCode = StageCode;
+            this.IDCode = IDCode;
+            this.KeyQuantity = KeyQuantity;
+            this.IDDatas = IDDatas;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="AllocateSonyKeysResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class AllocateSonyKeysResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string AllocateSonyKeysResult;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string KeyQuantity;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        [System.Xml.Serialization.XmlElementAttribute("IDDatas")]
+        public string[] IDDatas;
+        
+        public AllocateSonyKeysResponse() {
+        }
+        
+        public AllocateSonyKeysResponse(string AllocateSonyKeysResult, string KeyQuantity, string[] IDDatas) {
+            this.AllocateSonyKeysResult = AllocateSonyKeysResult;
+            this.KeyQuantity = KeyQuantity;
+            this.IDDatas = IDDatas;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="BindingUSNRIPalletID", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class BindingUSNRIPalletIDRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public short Type;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string StageCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        public string RIPalletID;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
+        public string UnitSerialNumber;
+        
+        public BindingUSNRIPalletIDRequest() {
+        }
+        
+        public BindingUSNRIPalletIDRequest(short Type, string StageCode, string RIPalletID, string UnitSerialNumber) {
+            this.Type = Type;
+            this.StageCode = StageCode;
+            this.RIPalletID = RIPalletID;
+            this.UnitSerialNumber = UnitSerialNumber;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="BindingUSNRIPalletIDResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class BindingUSNRIPalletIDResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string BindingUSNRIPalletIDResult;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string RIPalletID;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        public string UnitSerialNumber;
+        
+        public BindingUSNRIPalletIDResponse() {
+        }
+        
+        public BindingUSNRIPalletIDResponse(string BindingUSNRIPalletIDResult, string RIPalletID, string UnitSerialNumber) {
+            this.BindingUSNRIPalletIDResult = BindingUSNRIPalletIDResult;
+            this.RIPalletID = RIPalletID;
+            this.UnitSerialNumber = UnitSerialNumber;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetDcsChassisInfo", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetDcsChassisInfoRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string UnitSerialNumber;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string StageCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        public string ComponentCategory;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
+        public string GetResult;
+        
+        public GetDcsChassisInfoRequest() {
+        }
+        
+        public GetDcsChassisInfoRequest(string UnitSerialNumber, string StageCode, string ComponentCategory, string GetResult) {
+            this.UnitSerialNumber = UnitSerialNumber;
+            this.StageCode = StageCode;
+            this.ComponentCategory = ComponentCategory;
+            this.GetResult = GetResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetDcsChassisInfoResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetDcsChassisInfoResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public Tiering.ServiceReference.clsDcsChassisInfo GetDcsChassisInfoResult;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string GetResult;
+        
+        public GetDcsChassisInfoResponse() {
+        }
+        
+        public GetDcsChassisInfoResponse(Tiering.ServiceReference.clsDcsChassisInfo GetDcsChassisInfoResult, string GetResult) {
+            this.GetDcsChassisInfoResult = GetDcsChassisInfoResult;
+            this.GetResult = GetResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="LinkMultiBoardUSN", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class LinkMultiBoardUSNRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string StageCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        [System.Xml.Serialization.XmlArrayItemAttribute("UnitSerialNumber")]
+        public string[] UnitSerialNumbers;
+        
+        public LinkMultiBoardUSNRequest() {
+        }
+        
+        public LinkMultiBoardUSNRequest(string StageCode, string[] UnitSerialNumbers) {
+            this.StageCode = StageCode;
+            this.UnitSerialNumbers = UnitSerialNumbers;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="LinkMultiBoardUSNResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class LinkMultiBoardUSNResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string LinkMultiBoardUSNResult;
+        
+        public LinkMultiBoardUSNResponse() {
+        }
+        
+        public LinkMultiBoardUSNResponse(string LinkMultiBoardUSNResult) {
+            this.LinkMultiBoardUSNResult = LinkMultiBoardUSNResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequstJDMD3FileJob", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class RequstJDMD3FileJobRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string RequestPlantCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string RequestType;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        public string RequestDate;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
+        [System.Xml.Serialization.XmlArrayItemAttribute("UnitSerialNumber")]
+        public string[] UnitSerialNumbers;
+        
+        public RequstJDMD3FileJobRequest() {
+        }
+        
+        public RequstJDMD3FileJobRequest(string RequestPlantCode, string RequestType, string RequestDate, string[] UnitSerialNumbers) {
+            this.RequestPlantCode = RequestPlantCode;
+            this.RequestType = RequestType;
+            this.RequestDate = RequestDate;
+            this.UnitSerialNumbers = UnitSerialNumbers;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequstJDMD3FileJobResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class RequstJDMD3FileJobResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string RequstJDMD3FileJobResult;
+        
+        public RequstJDMD3FileJobResponse() {
+        }
+        
+        public RequstJDMD3FileJobResponse(string RequstJDMD3FileJobResult) {
+            this.RequstJDMD3FileJobResult = RequstJDMD3FileJobResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetTeNotReadyMoList", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetTeNotReadyMoListRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string StageCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        [System.Xml.Serialization.XmlArrayItemAttribute("MO")]
+        public string[] MOs;
+        
+        public GetTeNotReadyMoListRequest() {
+        }
+        
+        public GetTeNotReadyMoListRequest(string StageCode, string[] MOs) {
+            this.StageCode = StageCode;
+            this.MOs = MOs;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetTeNotReadyMoListResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetTeNotReadyMoListResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string GetTeNotReadyMoListResult;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        [System.Xml.Serialization.XmlArrayItemAttribute("MO")]
+        public string[] MOs;
+        
+        public GetTeNotReadyMoListResponse() {
+        }
+        
+        public GetTeNotReadyMoListResponse(string GetTeNotReadyMoListResult, string[] MOs) {
+            this.GetTeNotReadyMoListResult = GetTeNotReadyMoListResult;
+            this.MOs = MOs;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetMOItemByMo", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetMOItemByMoRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string MO;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string StageCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        public string Category;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=3)]
+        [System.Xml.Serialization.XmlArrayItemAttribute("MOItem")]
+        public Tiering.ServiceReference.clsMOItem1[] MOItems;
+        
+        public GetMOItemByMoRequest() {
+        }
+        
+        public GetMOItemByMoRequest(string MO, string StageCode, string Category, Tiering.ServiceReference.clsMOItem1[] MOItems) {
+            this.MO = MO;
+            this.StageCode = StageCode;
+            this.Category = Category;
+            this.MOItems = MOItems;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetMOItemByMoResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetMOItemByMoResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string GetMOItemByMoResult;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        [System.Xml.Serialization.XmlArrayItemAttribute("MOItem")]
+        public Tiering.ServiceReference.clsMOItem1[] MOItems;
+        
+        public GetMOItemByMoResponse() {
+        }
+        
+        public GetMOItemByMoResponse(string GetMOItemByMoResult, Tiering.ServiceReference.clsMOItem1[] MOItems) {
+            this.GetMOItemByMoResult = GetMOItemByMoResult;
+            this.MOItems = MOItems;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetTVKey", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetTVKeyRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string UnitSerialNumber;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public string StageCode;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=2)]
+        public Tiering.ServiceReference.clsTVKeyData clsTVKeyData;
+        
+        public GetTVKeyRequest() {
+        }
+        
+        public GetTVKeyRequest(string UnitSerialNumber, string StageCode, Tiering.ServiceReference.clsTVKeyData clsTVKeyData) {
+            this.UnitSerialNumber = UnitSerialNumber;
+            this.StageCode = StageCode;
+            this.clsTVKeyData = clsTVKeyData;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="GetTVKeyResponse", WrapperNamespace="http://localhost/Tester.WebService/WebService", IsWrapped=true)]
+    public partial class GetTVKeyResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=0)]
+        public string GetTVKeyResult;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://localhost/Tester.WebService/WebService", Order=1)]
+        public Tiering.ServiceReference.clsTVKeyData clsTVKeyData;
+        
+        public GetTVKeyResponse() {
+        }
+        
+        public GetTVKeyResponse(string GetTVKeyResult, Tiering.ServiceReference.clsTVKeyData clsTVKeyData) {
+            this.GetTVKeyResult = GetTVKeyResult;
+            this.clsTVKeyData = clsTVKeyData;
+        }
+    }
+    
     [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
     public interface WebServiceSoapChannel : Tiering.ServiceReference.WebServiceSoap, System.ServiceModel.IClientChannel {
     }
@@ -12947,6 +13666,754 @@ namespace Tiering.ServiceReference {
         
         public WebServiceSoapClient(System.ServiceModel.Channels.Binding binding, System.ServiceModel.EndpointAddress remoteAddress) : 
                 base(binding, remoteAddress) {
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.GetDefectUsnListResponse Tiering.ServiceReference.WebServiceSoap.GetDefectUsnList(Tiering.ServiceReference.GetDefectUsnListRequest request) {
+            return base.Channel.GetDefectUsnList(request);
+        }
+        
+        public string GetDefectUsnList(string StageCode, System.DateTime DefectDateFrom, System.DateTime DefectDateTo, ref string[] UnitSerialNumbers) {
+            Tiering.ServiceReference.GetDefectUsnListRequest inValue = new Tiering.ServiceReference.GetDefectUsnListRequest();
+            inValue.StageCode = StageCode;
+            inValue.DefectDateFrom = DefectDateFrom;
+            inValue.DefectDateTo = DefectDateTo;
+            inValue.UnitSerialNumbers = UnitSerialNumbers;
+            Tiering.ServiceReference.GetDefectUsnListResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetDefectUsnList(inValue);
+            UnitSerialNumbers = retVal.UnitSerialNumbers;
+            return retVal.GetDefectUsnListResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetDefectUsnListResponse> GetDefectUsnListAsync(Tiering.ServiceReference.GetDefectUsnListRequest request) {
+            return base.Channel.GetDefectUsnListAsync(request);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.GetUsnDefectResponse Tiering.ServiceReference.WebServiceSoap.GetUsnDefect(Tiering.ServiceReference.GetUsnDefectRequest request) {
+            return base.Channel.GetUsnDefect(request);
+        }
+        
+        public string GetUsnDefect(string UnitSerialNumber, string StageCode, ref System.Data.DataSet DataTable) {
+            Tiering.ServiceReference.GetUsnDefectRequest inValue = new Tiering.ServiceReference.GetUsnDefectRequest();
+            inValue.UnitSerialNumber = UnitSerialNumber;
+            inValue.StageCode = StageCode;
+            inValue.DataTable = DataTable;
+            Tiering.ServiceReference.GetUsnDefectResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetUsnDefect(inValue);
+            DataTable = retVal.DataTable;
+            return retVal.GetUsnDefectResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetUsnDefectResponse> GetUsnDefectAsync(Tiering.ServiceReference.GetUsnDefectRequest request) {
+            return base.Channel.GetUsnDefectAsync(request);
+        }
+        
+        public string RosaHddMoLinkCRUD(string MO, string HDDPPID, string CRUDType) {
+            return base.Channel.RosaHddMoLinkCRUD(MO, HDDPPID, CRUDType);
+        }
+        
+        public System.Threading.Tasks.Task<string> RosaHddMoLinkCRUDAsync(string MO, string HDDPPID, string CRUDType) {
+            return base.Channel.RosaHddMoLinkCRUDAsync(MO, HDDPPID, CRUDType);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.GetLastTransactionDataResponse Tiering.ServiceReference.WebServiceSoap.GetLastTransactionData(Tiering.ServiceReference.GetLastTransactionDataRequest request) {
+            return base.Channel.GetLastTransactionData(request);
+        }
+        
+        public string GetLastTransactionData(string UnitSerialNumber, string StageCode, ref string Workstation, ref string TransactionDate) {
+            Tiering.ServiceReference.GetLastTransactionDataRequest inValue = new Tiering.ServiceReference.GetLastTransactionDataRequest();
+            inValue.UnitSerialNumber = UnitSerialNumber;
+            inValue.StageCode = StageCode;
+            inValue.Workstation = Workstation;
+            inValue.TransactionDate = TransactionDate;
+            Tiering.ServiceReference.GetLastTransactionDataResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetLastTransactionData(inValue);
+            Workstation = retVal.Workstation;
+            TransactionDate = retVal.TransactionDate;
+            return retVal.GetLastTransactionDataResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetLastTransactionDataResponse> GetLastTransactionDataAsync(Tiering.ServiceReference.GetLastTransactionDataRequest request) {
+            return base.Channel.GetLastTransactionDataAsync(request);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.GetLastFixtureIdResponse Tiering.ServiceReference.WebServiceSoap.GetLastFixtureId(Tiering.ServiceReference.GetLastFixtureIdRequest request) {
+            return base.Channel.GetLastFixtureId(request);
+        }
+        
+        public string GetLastFixtureId(string UnitSerialNumber, string StageCode, ref string FixtureId) {
+            Tiering.ServiceReference.GetLastFixtureIdRequest inValue = new Tiering.ServiceReference.GetLastFixtureIdRequest();
+            inValue.UnitSerialNumber = UnitSerialNumber;
+            inValue.StageCode = StageCode;
+            inValue.FixtureId = FixtureId;
+            Tiering.ServiceReference.GetLastFixtureIdResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetLastFixtureId(inValue);
+            FixtureId = retVal.FixtureId;
+            return retVal.GetLastFixtureIdResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetLastFixtureIdResponse> GetLastFixtureIdAsync(Tiering.ServiceReference.GetLastFixtureIdRequest request) {
+            return base.Channel.GetLastFixtureIdAsync(request);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.GetUsnRepairResponse Tiering.ServiceReference.WebServiceSoap.GetUsnRepair(Tiering.ServiceReference.GetUsnRepairRequest request) {
+            return base.Channel.GetUsnRepair(request);
+        }
+        
+        public string GetUsnRepair(string UnitSerialNumber, string StageCode, ref System.Data.DataSet DataTable) {
+            Tiering.ServiceReference.GetUsnRepairRequest inValue = new Tiering.ServiceReference.GetUsnRepairRequest();
+            inValue.UnitSerialNumber = UnitSerialNumber;
+            inValue.StageCode = StageCode;
+            inValue.DataTable = DataTable;
+            Tiering.ServiceReference.GetUsnRepairResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetUsnRepair(inValue);
+            DataTable = retVal.DataTable;
+            return retVal.GetUsnRepairResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetUsnRepairResponse> GetUsnRepairAsync(Tiering.ServiceReference.GetUsnRepairRequest request) {
+            return base.Channel.GetUsnRepairAsync(request);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.GetUsnInfoAtStageResponse Tiering.ServiceReference.WebServiceSoap.GetUsnInfoAtStage(Tiering.ServiceReference.GetUsnInfoAtStageRequest request) {
+            return base.Channel.GetUsnInfoAtStage(request);
+        }
+        
+        public string GetUsnInfoAtStage(string UnitSerialNumber, string StageCode, ref Tiering.ServiceReference.clsKeyValue[] KeyValues) {
+            Tiering.ServiceReference.GetUsnInfoAtStageRequest inValue = new Tiering.ServiceReference.GetUsnInfoAtStageRequest();
+            inValue.UnitSerialNumber = UnitSerialNumber;
+            inValue.StageCode = StageCode;
+            inValue.KeyValues = KeyValues;
+            Tiering.ServiceReference.GetUsnInfoAtStageResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetUsnInfoAtStage(inValue);
+            KeyValues = retVal.KeyValues;
+            return retVal.GetUsnInfoAtStageResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetUsnInfoAtStageResponse> GetUsnInfoAtStageAsync(Tiering.ServiceReference.GetUsnInfoAtStageRequest request) {
+            return base.Channel.GetUsnInfoAtStageAsync(request);
+        }
+        
+        public string UploadRfEquTestTime(string PlantCode, string UnitSerialNumber, string StageCode, string EquipmentId, string TestStage, string TestStartTime, string TestEndTime, bool TestResult) {
+            return base.Channel.UploadRfEquTestTime(PlantCode, UnitSerialNumber, StageCode, EquipmentId, TestStage, TestStartTime, TestEndTime, TestResult);
+        }
+        
+        public System.Threading.Tasks.Task<string> UploadRfEquTestTimeAsync(string PlantCode, string UnitSerialNumber, string StageCode, string EquipmentId, string TestStage, string TestStartTime, string TestEndTime, bool TestResult) {
+            return base.Channel.UploadRfEquTestTimeAsync(PlantCode, UnitSerialNumber, StageCode, EquipmentId, TestStage, TestStartTime, TestEndTime, TestResult);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.GetAutoStickLabelPNResponse Tiering.ServiceReference.WebServiceSoap.GetAutoStickLabelPN(Tiering.ServiceReference.GetAutoStickLabelPNRequest request) {
+            return base.Channel.GetAutoStickLabelPN(request);
+        }
+        
+        public string GetAutoStickLabelPN(string UnitSerialNumber, string StageCode, ref Tiering.ServiceReference.clsAutoStickLabelPN[] AutoStickLabelPNs) {
+            Tiering.ServiceReference.GetAutoStickLabelPNRequest inValue = new Tiering.ServiceReference.GetAutoStickLabelPNRequest();
+            inValue.UnitSerialNumber = UnitSerialNumber;
+            inValue.StageCode = StageCode;
+            inValue.AutoStickLabelPNs = AutoStickLabelPNs;
+            Tiering.ServiceReference.GetAutoStickLabelPNResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetAutoStickLabelPN(inValue);
+            AutoStickLabelPNs = retVal.AutoStickLabelPNs;
+            return retVal.GetAutoStickLabelPNResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetAutoStickLabelPNResponse> GetAutoStickLabelPNAsync(Tiering.ServiceReference.GetAutoStickLabelPNRequest request) {
+            return base.Channel.GetAutoStickLabelPNAsync(request);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.RosaSwPoNackRuleCheckResponse Tiering.ServiceReference.WebServiceSoap.RosaSwPoNackRuleCheck(Tiering.ServiceReference.RosaSwPoNackRuleCheckRequest request) {
+            return base.Channel.RosaSwPoNackRuleCheck(request);
+        }
+        
+        public int RosaSwPoNackRuleCheck(string CustomerPO, string CustomerPOLine, string UsingInType, ref string Message) {
+            Tiering.ServiceReference.RosaSwPoNackRuleCheckRequest inValue = new Tiering.ServiceReference.RosaSwPoNackRuleCheckRequest();
+            inValue.CustomerPO = CustomerPO;
+            inValue.CustomerPOLine = CustomerPOLine;
+            inValue.UsingInType = UsingInType;
+            inValue.Message = Message;
+            Tiering.ServiceReference.RosaSwPoNackRuleCheckResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).RosaSwPoNackRuleCheck(inValue);
+            Message = retVal.Message;
+            return retVal.RosaSwPoNackRuleCheckResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.RosaSwPoNackRuleCheckResponse> RosaSwPoNackRuleCheckAsync(Tiering.ServiceReference.RosaSwPoNackRuleCheckRequest request) {
+            return base.Channel.RosaSwPoNackRuleCheckAsync(request);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.UpdateEDI860SignalResponse Tiering.ServiceReference.WebServiceSoap.UpdateEDI860Signal(Tiering.ServiceReference.UpdateEDI860SignalRequest request) {
+            return base.Channel.UpdateEDI860Signal(request);
+        }
+        
+        public string UpdateEDI860Signal(string WOMSCHANGENO, string WOMSNO, string PLANT, string CUSTOMERPO, string TIEGROUP, string SIGNAL, ref string MESSAGE, string CUSTOMERSO) {
+            Tiering.ServiceReference.UpdateEDI860SignalRequest inValue = new Tiering.ServiceReference.UpdateEDI860SignalRequest();
+            inValue.WOMSCHANGENO = WOMSCHANGENO;
+            inValue.WOMSNO = WOMSNO;
+            inValue.PLANT = PLANT;
+            inValue.CUSTOMERPO = CUSTOMERPO;
+            inValue.TIEGROUP = TIEGROUP;
+            inValue.SIGNAL = SIGNAL;
+            inValue.MESSAGE = MESSAGE;
+            inValue.CUSTOMERSO = CUSTOMERSO;
+            Tiering.ServiceReference.UpdateEDI860SignalResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).UpdateEDI860Signal(inValue);
+            MESSAGE = retVal.MESSAGE;
+            return retVal.UpdateEDI860SignalResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.UpdateEDI860SignalResponse> UpdateEDI860SignalAsync(Tiering.ServiceReference.UpdateEDI860SignalRequest request) {
+            return base.Channel.UpdateEDI860SignalAsync(request);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.GetUsnByIdResponse Tiering.ServiceReference.WebServiceSoap.GetUsnById(Tiering.ServiceReference.GetUsnByIdRequest request) {
+            return base.Channel.GetUsnById(request);
+        }
+        
+        public string GetUsnById(string ID, string StageCode, int IDType, ref string UnitSerialNumber) {
+            Tiering.ServiceReference.GetUsnByIdRequest inValue = new Tiering.ServiceReference.GetUsnByIdRequest();
+            inValue.ID = ID;
+            inValue.StageCode = StageCode;
+            inValue.IDType = IDType;
+            inValue.UnitSerialNumber = UnitSerialNumber;
+            Tiering.ServiceReference.GetUsnByIdResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetUsnById(inValue);
+            UnitSerialNumber = retVal.UnitSerialNumber;
+            return retVal.GetUsnByIdResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetUsnByIdResponse> GetUsnByIdAsync(Tiering.ServiceReference.GetUsnByIdRequest request) {
+            return base.Channel.GetUsnByIdAsync(request);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.UploadPcbLotResponse Tiering.ServiceReference.WebServiceSoap.UploadPcbLot(Tiering.ServiceReference.UploadPcbLotRequest request) {
+            return base.Channel.UploadPcbLot(request);
+        }
+        
+        public string UploadPcbLot(ref string UnitSerialNumber, string StageCode, string Barcode, string LotNo, string UserID) {
+            Tiering.ServiceReference.UploadPcbLotRequest inValue = new Tiering.ServiceReference.UploadPcbLotRequest();
+            inValue.UnitSerialNumber = UnitSerialNumber;
+            inValue.StageCode = StageCode;
+            inValue.Barcode = Barcode;
+            inValue.LotNo = LotNo;
+            inValue.UserID = UserID;
+            Tiering.ServiceReference.UploadPcbLotResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).UploadPcbLot(inValue);
+            UnitSerialNumber = retVal.UnitSerialNumber;
+            return retVal.UploadPcbLotResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.UploadPcbLotResponse> UploadPcbLotAsync(Tiering.ServiceReference.UploadPcbLotRequest request) {
+            return base.Channel.UploadPcbLotAsync(request);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.UploadPcbLotWithPCB2DBarcode1 Tiering.ServiceReference.WebServiceSoap.UploadPcbLot1(Tiering.ServiceReference.UploadPcbLotWithPCB2DBarcode request) {
+            return base.Channel.UploadPcbLot1(request);
+        }
+        
+        public string UploadPcbLot1(ref string UnitSerialNumber, string StageCode, string Barcode, string LotNo, string UserID, string PCB2DBarcode) {
+            Tiering.ServiceReference.UploadPcbLotWithPCB2DBarcode inValue = new Tiering.ServiceReference.UploadPcbLotWithPCB2DBarcode();
+            inValue.UnitSerialNumber = UnitSerialNumber;
+            inValue.StageCode = StageCode;
+            inValue.Barcode = Barcode;
+            inValue.LotNo = LotNo;
+            inValue.UserID = UserID;
+            inValue.PCB2DBarcode = PCB2DBarcode;
+            Tiering.ServiceReference.UploadPcbLotWithPCB2DBarcode1 retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).UploadPcbLot1(inValue);
+            UnitSerialNumber = retVal.UnitSerialNumber;
+            return retVal.UploadPcbLotWithPCB2DBarcodeResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.UploadPcbLotWithPCB2DBarcode1> UploadPcbLot1Async(Tiering.ServiceReference.UploadPcbLotWithPCB2DBarcode request) {
+            return base.Channel.UploadPcbLot1Async(request);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.UploadPcbLotWith2DBarcodeincludeUnsealDate1 Tiering.ServiceReference.WebServiceSoap.UploadPcbLotBy2DBarcode(Tiering.ServiceReference.UploadPcbLotWith2DBarcodeincludeUnsealDate request) {
+            return base.Channel.UploadPcbLotBy2DBarcode(request);
+        }
+        
+        public string UploadPcbLotBy2DBarcode(ref string UnitSerialNumber, string StageCode, string Item2DBarcode, string UnsealDate, string UserID) {
+            Tiering.ServiceReference.UploadPcbLotWith2DBarcodeincludeUnsealDate inValue = new Tiering.ServiceReference.UploadPcbLotWith2DBarcodeincludeUnsealDate();
+            inValue.UnitSerialNumber = UnitSerialNumber;
+            inValue.StageCode = StageCode;
+            inValue.Item2DBarcode = Item2DBarcode;
+            inValue.UnsealDate = UnsealDate;
+            inValue.UserID = UserID;
+            Tiering.ServiceReference.UploadPcbLotWith2DBarcodeincludeUnsealDate1 retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).UploadPcbLotBy2DBarcode(inValue);
+            UnitSerialNumber = retVal.UnitSerialNumber;
+            return retVal.UploadPcbLotWith2DBarcodeincludeUnsealDateResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.UploadPcbLotWith2DBarcodeincludeUnsealDate1> UploadPcbLotBy2DBarcodeAsync(Tiering.ServiceReference.UploadPcbLotWith2DBarcodeincludeUnsealDate request) {
+            return base.Channel.UploadPcbLotBy2DBarcodeAsync(request);
+        }
+        
+        public string UploadEngravingResult(string UnitSerialNumber, string StageCode, string UserID, string EngravingResult) {
+            return base.Channel.UploadEngravingResult(UnitSerialNumber, StageCode, UserID, EngravingResult);
+        }
+        
+        public System.Threading.Tasks.Task<string> UploadEngravingResultAsync(string UnitSerialNumber, string StageCode, string UserID, string EngravingResult) {
+            return base.Channel.UploadEngravingResultAsync(UnitSerialNumber, StageCode, UserID, EngravingResult);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.UploadAstroMoInfoResponse Tiering.ServiceReference.WebServiceSoap.UploadAstroMoInfo(Tiering.ServiceReference.UploadAstroMoInfoRequest request) {
+            return base.Channel.UploadAstroMoInfo(request);
+        }
+        
+        public string UploadAstroMoInfo(string MO, string StageCode, Tiering.ServiceReference.clsInfoNameValue[] InfoNameValues) {
+            Tiering.ServiceReference.UploadAstroMoInfoRequest inValue = new Tiering.ServiceReference.UploadAstroMoInfoRequest();
+            inValue.MO = MO;
+            inValue.StageCode = StageCode;
+            inValue.InfoNameValues = InfoNameValues;
+            Tiering.ServiceReference.UploadAstroMoInfoResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).UploadAstroMoInfo(inValue);
+            return retVal.UploadAstroMoInfoResult;
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.UploadAstroMoInfoResponse> Tiering.ServiceReference.WebServiceSoap.UploadAstroMoInfoAsync(Tiering.ServiceReference.UploadAstroMoInfoRequest request) {
+            return base.Channel.UploadAstroMoInfoAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.UploadAstroMoInfoResponse> UploadAstroMoInfoAsync(string MO, string StageCode, Tiering.ServiceReference.clsInfoNameValue[] InfoNameValues) {
+            Tiering.ServiceReference.UploadAstroMoInfoRequest inValue = new Tiering.ServiceReference.UploadAstroMoInfoRequest();
+            inValue.MO = MO;
+            inValue.StageCode = StageCode;
+            inValue.InfoNameValues = InfoNameValues;
+            return ((Tiering.ServiceReference.WebServiceSoap)(this)).UploadAstroMoInfoAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.GetUpnInfoFromViewResponse Tiering.ServiceReference.WebServiceSoap.GetUpnInfoFromView(Tiering.ServiceReference.GetUpnInfoFromViewRequest request) {
+            return base.Channel.GetUpnInfoFromView(request);
+        }
+        
+        public string GetUpnInfoFromView(string UnitPartNumber, string StageCode, string UpnInfoType, ref Tiering.ServiceReference.clsInfoNameValue[] InfoNameValues) {
+            Tiering.ServiceReference.GetUpnInfoFromViewRequest inValue = new Tiering.ServiceReference.GetUpnInfoFromViewRequest();
+            inValue.UnitPartNumber = UnitPartNumber;
+            inValue.StageCode = StageCode;
+            inValue.UpnInfoType = UpnInfoType;
+            inValue.InfoNameValues = InfoNameValues;
+            Tiering.ServiceReference.GetUpnInfoFromViewResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetUpnInfoFromView(inValue);
+            InfoNameValues = retVal.InfoNameValues;
+            return retVal.GetUpnInfoFromViewResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetUpnInfoFromViewResponse> GetUpnInfoFromViewAsync(Tiering.ServiceReference.GetUpnInfoFromViewRequest request) {
+            return base.Channel.GetUpnInfoFromViewAsync(request);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.GetKeyInfoFromViewResponse Tiering.ServiceReference.WebServiceSoap.GetKeyInfoFromView(Tiering.ServiceReference.GetKeyInfoFromViewRequest request) {
+            return base.Channel.GetKeyInfoFromView(request);
+        }
+        
+        public string GetKeyInfoFromView(string Key, string StageCode, string KeyInfoType, ref Tiering.ServiceReference.clsInfoNameValue[] InfoNameValues) {
+            Tiering.ServiceReference.GetKeyInfoFromViewRequest inValue = new Tiering.ServiceReference.GetKeyInfoFromViewRequest();
+            inValue.Key = Key;
+            inValue.StageCode = StageCode;
+            inValue.KeyInfoType = KeyInfoType;
+            inValue.InfoNameValues = InfoNameValues;
+            Tiering.ServiceReference.GetKeyInfoFromViewResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetKeyInfoFromView(inValue);
+            InfoNameValues = retVal.InfoNameValues;
+            return retVal.GetKeyInfoFromViewResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetKeyInfoFromViewResponse> GetKeyInfoFromViewAsync(Tiering.ServiceReference.GetKeyInfoFromViewRequest request) {
+            return base.Channel.GetKeyInfoFromViewAsync(request);
+        }
+        
+        public string UploadRuninRackStatus(string MAC, string StageCode, string RuninRackID) {
+            return base.Channel.UploadRuninRackStatus(MAC, StageCode, RuninRackID);
+        }
+        
+        public System.Threading.Tasks.Task<string> UploadRuninRackStatusAsync(string MAC, string StageCode, string RuninRackID) {
+            return base.Channel.UploadRuninRackStatusAsync(MAC, StageCode, RuninRackID);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.AllocateAndroidKeyResponse Tiering.ServiceReference.WebServiceSoap.AllocateAndroidKey(Tiering.ServiceReference.AllocateAndroidKeyRequest request) {
+            return base.Channel.AllocateAndroidKey(request);
+        }
+        
+        public string AllocateAndroidKey(string UnitSerialNumber, string StageCode, string Workstation, string ActionType, string ReturnField, ref string ResultValue) {
+            Tiering.ServiceReference.AllocateAndroidKeyRequest inValue = new Tiering.ServiceReference.AllocateAndroidKeyRequest();
+            inValue.UnitSerialNumber = UnitSerialNumber;
+            inValue.StageCode = StageCode;
+            inValue.Workstation = Workstation;
+            inValue.ActionType = ActionType;
+            inValue.ReturnField = ReturnField;
+            inValue.ResultValue = ResultValue;
+            Tiering.ServiceReference.AllocateAndroidKeyResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).AllocateAndroidKey(inValue);
+            ResultValue = retVal.ResultValue;
+            return retVal.AllocateAndroidKeyResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.AllocateAndroidKeyResponse> AllocateAndroidKeyAsync(Tiering.ServiceReference.AllocateAndroidKeyRequest request) {
+            return base.Channel.AllocateAndroidKeyAsync(request);
+        }
+        
+        public string CheckEngravingBoradBarcLotNo(string StageCode, string Barcode, string LotNo) {
+            return base.Channel.CheckEngravingBoradBarcLotNo(StageCode, Barcode, LotNo);
+        }
+        
+        public System.Threading.Tasks.Task<string> CheckEngravingBoradBarcLotNoAsync(string StageCode, string Barcode, string LotNo) {
+            return base.Channel.CheckEngravingBoradBarcLotNoAsync(StageCode, Barcode, LotNo);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.AllocateAwaitingUnitSnListResponse Tiering.ServiceReference.WebServiceSoap.AllocateAwaitingUnitSnList(Tiering.ServiceReference.AllocateAwaitingUnitSnListRequest request) {
+            return base.Channel.AllocateAwaitingUnitSnList(request);
+        }
+        
+        public string AllocateAwaitingUnitSnList(string MO, string StageCode, string MachineID, ref string UnitSerialNumberList) {
+            Tiering.ServiceReference.AllocateAwaitingUnitSnListRequest inValue = new Tiering.ServiceReference.AllocateAwaitingUnitSnListRequest();
+            inValue.MO = MO;
+            inValue.StageCode = StageCode;
+            inValue.MachineID = MachineID;
+            inValue.UnitSerialNumberList = UnitSerialNumberList;
+            Tiering.ServiceReference.AllocateAwaitingUnitSnListResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).AllocateAwaitingUnitSnList(inValue);
+            UnitSerialNumberList = retVal.UnitSerialNumberList;
+            return retVal.AllocateAwaitingUnitSnListResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.AllocateAwaitingUnitSnListResponse> AllocateAwaitingUnitSnListAsync(Tiering.ServiceReference.AllocateAwaitingUnitSnListRequest request) {
+            return base.Channel.AllocateAwaitingUnitSnListAsync(request);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.AllocateAwaitingUnitSnListForExtendCodeZack1 Tiering.ServiceReference.WebServiceSoap.AllocateAwaitingUnitSnListForExtendCode(Tiering.ServiceReference.AllocateAwaitingUnitSnListForExtendCodeZack request) {
+            return base.Channel.AllocateAwaitingUnitSnListForExtendCode(request);
+        }
+        
+        public string AllocateAwaitingUnitSnListForExtendCode(string MO, string StageCode, string MachineID, ref string UnitSerialNumberList, string ExtendCode) {
+            Tiering.ServiceReference.AllocateAwaitingUnitSnListForExtendCodeZack inValue = new Tiering.ServiceReference.AllocateAwaitingUnitSnListForExtendCodeZack();
+            inValue.MO = MO;
+            inValue.StageCode = StageCode;
+            inValue.MachineID = MachineID;
+            inValue.UnitSerialNumberList = UnitSerialNumberList;
+            inValue.ExtendCode = ExtendCode;
+            Tiering.ServiceReference.AllocateAwaitingUnitSnListForExtendCodeZack1 retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).AllocateAwaitingUnitSnListForExtendCode(inValue);
+            UnitSerialNumberList = retVal.UnitSerialNumberList;
+            return retVal.AllocateAwaitingUnitSnListForExtendCodeZackResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.AllocateAwaitingUnitSnListForExtendCodeZack1> AllocateAwaitingUnitSnListForExtendCodeAsync(Tiering.ServiceReference.AllocateAwaitingUnitSnListForExtendCodeZack request) {
+            return base.Channel.AllocateAwaitingUnitSnListForExtendCodeAsync(request);
+        }
+        
+        public string UploadCompleteEngravingUnitSn(string UnitSerialNumberList, string StageCode, string MachineID) {
+            return base.Channel.UploadCompleteEngravingUnitSn(UnitSerialNumberList, StageCode, MachineID);
+        }
+        
+        public System.Threading.Tasks.Task<string> UploadCompleteEngravingUnitSnAsync(string UnitSerialNumberList, string StageCode, string MachineID) {
+            return base.Channel.UploadCompleteEngravingUnitSnAsync(UnitSerialNumberList, StageCode, MachineID);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.GetMoAndBoardInfoResponse Tiering.ServiceReference.WebServiceSoap.GetMoAndBoardInfo(Tiering.ServiceReference.GetMoAndBoardInfoRequest request) {
+            return base.Channel.GetMoAndBoardInfo(request);
+        }
+        
+        public string GetMoAndBoardInfo(string SheetNo, ref Tiering.ServiceReference.clsMOAndBoardInfo ClassMOAndBoardInfo) {
+            Tiering.ServiceReference.GetMoAndBoardInfoRequest inValue = new Tiering.ServiceReference.GetMoAndBoardInfoRequest();
+            inValue.SheetNo = SheetNo;
+            inValue.ClassMOAndBoardInfo = ClassMOAndBoardInfo;
+            Tiering.ServiceReference.GetMoAndBoardInfoResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetMoAndBoardInfo(inValue);
+            ClassMOAndBoardInfo = retVal.ClassMOAndBoardInfo;
+            return retVal.GetMoAndBoardInfoResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetMoAndBoardInfoResponse> GetMoAndBoardInfoAsync(Tiering.ServiceReference.GetMoAndBoardInfoRequest request) {
+            return base.Channel.GetMoAndBoardInfoAsync(request);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.Get2SLabelInfoResponse Tiering.ServiceReference.WebServiceSoap.Get2SLabelInfo(Tiering.ServiceReference.Get2SLabelInfoRequest request) {
+            return base.Channel.Get2SLabelInfo(request);
+        }
+        
+        public string Get2SLabelInfo(string SheetNo, string Item2DBarcode, ref Tiering.ServiceReference.cls2SLabelInfo Class2SLabelInfo) {
+            Tiering.ServiceReference.Get2SLabelInfoRequest inValue = new Tiering.ServiceReference.Get2SLabelInfoRequest();
+            inValue.SheetNo = SheetNo;
+            inValue.Item2DBarcode = Item2DBarcode;
+            inValue.Class2SLabelInfo = Class2SLabelInfo;
+            Tiering.ServiceReference.Get2SLabelInfoResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).Get2SLabelInfo(inValue);
+            Class2SLabelInfo = retVal.Class2SLabelInfo;
+            return retVal.Get2SLabelInfoResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.Get2SLabelInfoResponse> Get2SLabelInfoAsync(Tiering.ServiceReference.Get2SLabelInfoRequest request) {
+            return base.Channel.Get2SLabelInfoAsync(request);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.Upload2SLabelInfoResponse Tiering.ServiceReference.WebServiceSoap.Upload2SLabelInfo(Tiering.ServiceReference.Upload2SLabelInfoRequest request) {
+            return base.Channel.Upload2SLabelInfo(request);
+        }
+        
+        public string Upload2SLabelInfo(string SheetNo, string Item2DBarcode, string Brand, string UserID) {
+            Tiering.ServiceReference.Upload2SLabelInfoRequest inValue = new Tiering.ServiceReference.Upload2SLabelInfoRequest();
+            inValue.SheetNo = SheetNo;
+            inValue.Item2DBarcode = Item2DBarcode;
+            inValue.Brand = Brand;
+            inValue.UserID = UserID;
+            Tiering.ServiceReference.Upload2SLabelInfoResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).Upload2SLabelInfo(inValue);
+            return retVal.Upload2SLabelInfoResult;
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.Upload2SLabelInfoResponse> Tiering.ServiceReference.WebServiceSoap.Upload2SLabelInfoAsync(Tiering.ServiceReference.Upload2SLabelInfoRequest request) {
+            return base.Channel.Upload2SLabelInfoAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.Upload2SLabelInfoResponse> Upload2SLabelInfoAsync(string SheetNo, string Item2DBarcode, string Brand, string UserID) {
+            Tiering.ServiceReference.Upload2SLabelInfoRequest inValue = new Tiering.ServiceReference.Upload2SLabelInfoRequest();
+            inValue.SheetNo = SheetNo;
+            inValue.Item2DBarcode = Item2DBarcode;
+            inValue.Brand = Brand;
+            inValue.UserID = UserID;
+            return ((Tiering.ServiceReference.WebServiceSoap)(this)).Upload2SLabelInfoAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.GetUsnInformationListResponse Tiering.ServiceReference.WebServiceSoap.GetUsnInformationList(Tiering.ServiceReference.GetUsnInformationListRequest request) {
+            return base.Channel.GetUsnInformationList(request);
+        }
+        
+        public string GetUsnInformationList(string UnitSerialNumber, string StageCode, ref Tiering.ServiceReference.clsInfoNameValue[] InfoNameValues) {
+            Tiering.ServiceReference.GetUsnInformationListRequest inValue = new Tiering.ServiceReference.GetUsnInformationListRequest();
+            inValue.UnitSerialNumber = UnitSerialNumber;
+            inValue.StageCode = StageCode;
+            inValue.InfoNameValues = InfoNameValues;
+            Tiering.ServiceReference.GetUsnInformationListResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetUsnInformationList(inValue);
+            InfoNameValues = retVal.InfoNameValues;
+            return retVal.GetUsnInformationListResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetUsnInformationListResponse> GetUsnInformationListAsync(Tiering.ServiceReference.GetUsnInformationListRequest request) {
+            return base.Channel.GetUsnInformationListAsync(request);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.GetTvDacDataListResponse Tiering.ServiceReference.WebServiceSoap.GetTvDacDataList(Tiering.ServiceReference.GetTvDacDataListRequest request) {
+            return base.Channel.GetTvDacDataList(request);
+        }
+        
+        public string GetTvDacDataList(string UnitSerialNumber, string StageCode, ref Tiering.ServiceReference.clsTvDacData[] TvDacDataArray) {
+            Tiering.ServiceReference.GetTvDacDataListRequest inValue = new Tiering.ServiceReference.GetTvDacDataListRequest();
+            inValue.UnitSerialNumber = UnitSerialNumber;
+            inValue.StageCode = StageCode;
+            inValue.TvDacDataArray = TvDacDataArray;
+            Tiering.ServiceReference.GetTvDacDataListResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetTvDacDataList(inValue);
+            TvDacDataArray = retVal.TvDacDataArray;
+            return retVal.GetTvDacDataListResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetTvDacDataListResponse> GetTvDacDataListAsync(Tiering.ServiceReference.GetTvDacDataListRequest request) {
+            return base.Channel.GetTvDacDataListAsync(request);
+        }
+        
+        public string SwapUSN(string UnitSerialNumber, string StageCode, string ViceUnitSN) {
+            return base.Channel.SwapUSN(UnitSerialNumber, StageCode, ViceUnitSN);
+        }
+        
+        public System.Threading.Tasks.Task<string> SwapUSNAsync(string UnitSerialNumber, string StageCode, string ViceUnitSN) {
+            return base.Channel.SwapUSNAsync(UnitSerialNumber, StageCode, ViceUnitSN);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.GetEllaRackLoctionResponse Tiering.ServiceReference.WebServiceSoap.GetEllaRackLoction(Tiering.ServiceReference.GetEllaRackLoctionRequest request) {
+            return base.Channel.GetEllaRackLoction(request);
+        }
+        
+        public string GetEllaRackLoction(string UnitSerialNumber, string Line, string StageCode, ref Tiering.ServiceReference.clsInfoNameValue[] InfoNameValues) {
+            Tiering.ServiceReference.GetEllaRackLoctionRequest inValue = new Tiering.ServiceReference.GetEllaRackLoctionRequest();
+            inValue.UnitSerialNumber = UnitSerialNumber;
+            inValue.Line = Line;
+            inValue.StageCode = StageCode;
+            inValue.InfoNameValues = InfoNameValues;
+            Tiering.ServiceReference.GetEllaRackLoctionResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetEllaRackLoction(inValue);
+            InfoNameValues = retVal.InfoNameValues;
+            return retVal.GetEllaRackLoctionResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetEllaRackLoctionResponse> GetEllaRackLoctionAsync(Tiering.ServiceReference.GetEllaRackLoctionRequest request) {
+            return base.Channel.GetEllaRackLoctionAsync(request);
+        }
+        
+        public string UploadOCRInfo(string UnitSerialNumber, string StageCode, string CustomerPN, string LotNo, string VendorCode, string UserID) {
+            return base.Channel.UploadOCRInfo(UnitSerialNumber, StageCode, CustomerPN, LotNo, VendorCode, UserID);
+        }
+        
+        public System.Threading.Tasks.Task<string> UploadOCRInfoAsync(string UnitSerialNumber, string StageCode, string CustomerPN, string LotNo, string VendorCode, string UserID) {
+            return base.Channel.UploadOCRInfoAsync(UnitSerialNumber, StageCode, CustomerPN, LotNo, VendorCode, UserID);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.UploadOCRInfoWithPCB2DBarcode1 Tiering.ServiceReference.WebServiceSoap.UploadOCRInfo1(Tiering.ServiceReference.UploadOCRInfoWithPCB2DBarcode request) {
+            return base.Channel.UploadOCRInfo1(request);
+        }
+        
+        public string UploadOCRInfo1(string UnitSerialNumber, string StageCode, string CustomerPN, string LotNo, string VendorCode, string UserID, string PCB2DBarcode) {
+            Tiering.ServiceReference.UploadOCRInfoWithPCB2DBarcode inValue = new Tiering.ServiceReference.UploadOCRInfoWithPCB2DBarcode();
+            inValue.UnitSerialNumber = UnitSerialNumber;
+            inValue.StageCode = StageCode;
+            inValue.CustomerPN = CustomerPN;
+            inValue.LotNo = LotNo;
+            inValue.VendorCode = VendorCode;
+            inValue.UserID = UserID;
+            inValue.PCB2DBarcode = PCB2DBarcode;
+            Tiering.ServiceReference.UploadOCRInfoWithPCB2DBarcode1 retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).UploadOCRInfo1(inValue);
+            return retVal.UploadOCRInfoWithPCB2DBarcodeResult;
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.UploadOCRInfoWithPCB2DBarcode1> Tiering.ServiceReference.WebServiceSoap.UploadOCRInfo1Async(Tiering.ServiceReference.UploadOCRInfoWithPCB2DBarcode request) {
+            return base.Channel.UploadOCRInfo1Async(request);
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.UploadOCRInfoWithPCB2DBarcode1> UploadOCRInfo1Async(string UnitSerialNumber, string StageCode, string CustomerPN, string LotNo, string VendorCode, string UserID, string PCB2DBarcode) {
+            Tiering.ServiceReference.UploadOCRInfoWithPCB2DBarcode inValue = new Tiering.ServiceReference.UploadOCRInfoWithPCB2DBarcode();
+            inValue.UnitSerialNumber = UnitSerialNumber;
+            inValue.StageCode = StageCode;
+            inValue.CustomerPN = CustomerPN;
+            inValue.LotNo = LotNo;
+            inValue.VendorCode = VendorCode;
+            inValue.UserID = UserID;
+            inValue.PCB2DBarcode = PCB2DBarcode;
+            return ((Tiering.ServiceReference.WebServiceSoap)(this)).UploadOCRInfo1Async(inValue);
+        }
+        
+        public Tiering.ServiceReference.clsBomPnDescription[] GetBomPnDescription(string TopPN, string Level) {
+            return base.Channel.GetBomPnDescription(TopPN, Level);
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.clsBomPnDescription[]> GetBomPnDescriptionAsync(string TopPN, string Level) {
+            return base.Channel.GetBomPnDescriptionAsync(TopPN, Level);
+        }
+        
+        public string UploadBomTransferUPN(string UnitPartNumber) {
+            return base.Channel.UploadBomTransferUPN(UnitPartNumber);
+        }
+        
+        public System.Threading.Tasks.Task<string> UploadBomTransferUPNAsync(string UnitPartNumber) {
+            return base.Channel.UploadBomTransferUPNAsync(UnitPartNumber);
+        }
+        
+        public string RecordLogMessage(string ProcessID, string FileName, string DocumentNumber, string Status) {
+            return base.Channel.RecordLogMessage(ProcessID, FileName, DocumentNumber, Status);
+        }
+        
+        public System.Threading.Tasks.Task<string> RecordLogMessageAsync(string ProcessID, string FileName, string DocumentNumber, string Status) {
+            return base.Channel.RecordLogMessageAsync(ProcessID, FileName, DocumentNumber, Status);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.RecordESOPInfoResponse Tiering.ServiceReference.WebServiceSoap.RecordESOPInfo(Tiering.ServiceReference.RecordESOPInfoRequest request) {
+            return base.Channel.RecordESOPInfo(request);
+        }
+        
+        public string RecordESOPInfo(string ProcessID, string FileName, string DocumentNumber, string Model, string Stage, string[] MappingRelation) {
+            Tiering.ServiceReference.RecordESOPInfoRequest inValue = new Tiering.ServiceReference.RecordESOPInfoRequest();
+            inValue.ProcessID = ProcessID;
+            inValue.FileName = FileName;
+            inValue.DocumentNumber = DocumentNumber;
+            inValue.Model = Model;
+            inValue.Stage = Stage;
+            inValue.MappingRelation = MappingRelation;
+            Tiering.ServiceReference.RecordESOPInfoResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).RecordESOPInfo(inValue);
+            return retVal.RecordESOPInfoResult;
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.RecordESOPInfoResponse> Tiering.ServiceReference.WebServiceSoap.RecordESOPInfoAsync(Tiering.ServiceReference.RecordESOPInfoRequest request) {
+            return base.Channel.RecordESOPInfoAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.RecordESOPInfoResponse> RecordESOPInfoAsync(string ProcessID, string FileName, string DocumentNumber, string Model, string Stage, string[] MappingRelation) {
+            Tiering.ServiceReference.RecordESOPInfoRequest inValue = new Tiering.ServiceReference.RecordESOPInfoRequest();
+            inValue.ProcessID = ProcessID;
+            inValue.FileName = FileName;
+            inValue.DocumentNumber = DocumentNumber;
+            inValue.Model = Model;
+            inValue.Stage = Stage;
+            inValue.MappingRelation = MappingRelation;
+            return ((Tiering.ServiceReference.WebServiceSoap)(this)).RecordESOPInfoAsync(inValue);
+        }
+        
+        public string LinkUsnWorkingPalletId(string UnitSerialNumber, string WorkingPalletID, string StageCode) {
+            return base.Channel.LinkUsnWorkingPalletId(UnitSerialNumber, WorkingPalletID, StageCode);
+        }
+        
+        public System.Threading.Tasks.Task<string> LinkUsnWorkingPalletIdAsync(string UnitSerialNumber, string WorkingPalletID, string StageCode) {
+            return base.Channel.LinkUsnWorkingPalletIdAsync(UnitSerialNumber, WorkingPalletID, StageCode);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.GetLinkUSNResponse Tiering.ServiceReference.WebServiceSoap.GetLinkUSN(Tiering.ServiceReference.GetLinkUSNRequest request) {
+            return base.Channel.GetLinkUSN(request);
+        }
+        
+        public string[] GetLinkUSN(string UnitSerialNumber, ref string ResultMessage) {
+            Tiering.ServiceReference.GetLinkUSNRequest inValue = new Tiering.ServiceReference.GetLinkUSNRequest();
+            inValue.UnitSerialNumber = UnitSerialNumber;
+            inValue.ResultMessage = ResultMessage;
+            Tiering.ServiceReference.GetLinkUSNResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetLinkUSN(inValue);
+            ResultMessage = retVal.ResultMessage;
+            return retVal.GetLinkUSNResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetLinkUSNResponse> GetLinkUSNAsync(Tiering.ServiceReference.GetLinkUSNRequest request) {
+            return base.Channel.GetLinkUSNAsync(request);
+        }
+        
+        public string BarcodeValidationWithGivenCategory(string UnitSerialNumber, string StageCode, string ComponentSerialNumber, string CheckUsedCategory, string Line, string Workstation, string UserID, string ValidateCategory) {
+            return base.Channel.BarcodeValidationWithGivenCategory(UnitSerialNumber, StageCode, ComponentSerialNumber, CheckUsedCategory, Line, Workstation, UserID, ValidateCategory);
+        }
+        
+        public System.Threading.Tasks.Task<string> BarcodeValidationWithGivenCategoryAsync(string UnitSerialNumber, string StageCode, string ComponentSerialNumber, string CheckUsedCategory, string Line, string Workstation, string UserID, string ValidateCategory) {
+            return base.Channel.BarcodeValidationWithGivenCategoryAsync(UnitSerialNumber, StageCode, ComponentSerialNumber, CheckUsedCategory, Line, Workstation, UserID, ValidateCategory);
+        }
+        
+        public string SetMoOnLine(string MO, string Line, string UserID, bool CheckDipCpnFlag, string StageCode) {
+            return base.Channel.SetMoOnLine(MO, Line, UserID, CheckDipCpnFlag, StageCode);
+        }
+        
+        public System.Threading.Tasks.Task<string> SetMoOnLineAsync(string MO, string Line, string UserID, bool CheckDipCpnFlag, string StageCode) {
+            return base.Channel.SetMoOnLineAsync(MO, Line, UserID, CheckDipCpnFlag, StageCode);
+        }
+        
+        public string LinkWorkingPalletCSN(string MO, string WorkingPalletID, string ComponentSerialNumber, string StageCode) {
+            return base.Channel.LinkWorkingPalletCSN(MO, WorkingPalletID, ComponentSerialNumber, StageCode);
+        }
+        
+        public System.Threading.Tasks.Task<string> LinkWorkingPalletCSNAsync(string MO, string WorkingPalletID, string ComponentSerialNumber, string StageCode) {
+            return base.Channel.LinkWorkingPalletCSNAsync(MO, WorkingPalletID, ComponentSerialNumber, StageCode);
+        }
+        
+        public string SwapPalletIDUSN(string WorkingPalletID, string UnitSerialNumber, string UserID, string WorkStation, string StageCode) {
+            return base.Channel.SwapPalletIDUSN(WorkingPalletID, UnitSerialNumber, UserID, WorkStation, StageCode);
+        }
+        
+        public System.Threading.Tasks.Task<string> SwapPalletIDUSNAsync(string WorkingPalletID, string UnitSerialNumber, string UserID, string WorkStation, string StageCode) {
+            return base.Channel.SwapPalletIDUSNAsync(WorkingPalletID, UnitSerialNumber, UserID, WorkStation, StageCode);
+        }
+        
+        public string SwapWorkingPallet(string WorkingPalletID1, string WorkingPalletID2, string StageCode, string UserID, string WorkStation, bool CheckMOFlag) {
+            return base.Channel.SwapWorkingPallet(WorkingPalletID1, WorkingPalletID2, StageCode, UserID, WorkStation, CheckMOFlag);
+        }
+        
+        public System.Threading.Tasks.Task<string> SwapWorkingPalletAsync(string WorkingPalletID1, string WorkingPalletID2, string StageCode, string UserID, string WorkStation, bool CheckMOFlag) {
+            return base.Channel.SwapWorkingPalletAsync(WorkingPalletID1, WorkingPalletID2, StageCode, UserID, WorkStation, CheckMOFlag);
+        }
+        
+        public string UnlinkWorkingPallet(string WorkingPalletID, string StageCode) {
+            return base.Channel.UnlinkWorkingPallet(WorkingPalletID, StageCode);
+        }
+        
+        public System.Threading.Tasks.Task<string> UnlinkWorkingPalletAsync(string WorkingPalletID, string StageCode) {
+            return base.Channel.UnlinkWorkingPalletAsync(WorkingPalletID, StageCode);
         }
         
         public string RequestLabelPrint(string UnitSerialNumber, int LabelType, int LabelCount, int CartonLevel, string StageCode, string PrintWorkStation) {
@@ -13266,1155 +14733,105 @@ namespace Tiering.ServiceReference {
             return ((Tiering.ServiceReference.WebServiceSoap)(this)).UploadTrnStartDate1Async(inValue);
         }
         
-        public string UploadTestDataWithString(string StageCode, string UnitSerialNumber, string TestDataType, string TestData) {
-            return base.Channel.UploadTestDataWithString(StageCode, UnitSerialNumber, TestDataType, TestData);
-        }
-        
-        public System.Threading.Tasks.Task<string> UploadTestDataWithStringAsync(string StageCode, string UnitSerialNumber, string TestDataType, string TestData) {
-            return base.Channel.UploadTestDataWithStringAsync(StageCode, UnitSerialNumber, TestDataType, TestData);
-        }
-        
-        public string UploadFGCode(string ProductCode, string Status) {
-            return base.Channel.UploadFGCode(ProductCode, Status);
-        }
-        
-        public System.Threading.Tasks.Task<string> UploadFGCodeAsync(string ProductCode, string Status) {
-            return base.Channel.UploadFGCodeAsync(ProductCode, Status);
-        }
-        
         [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.GetPreparedMOListResponse Tiering.ServiceReference.WebServiceSoap.GetPreparedMOList(Tiering.ServiceReference.GetPreparedMOListRequest request) {
-            return base.Channel.GetPreparedMOList(request);
+        Tiering.ServiceReference.BatchUploadUSNInfoResponse Tiering.ServiceReference.WebServiceSoap.BatchUploadUSNInfo(Tiering.ServiceReference.BatchUploadUSNInfoRequest request) {
+            return base.Channel.BatchUploadUSNInfo(request);
         }
         
-        public Tiering.ServiceReference.clsPreparedMO[] GetPreparedMOList(string StageCode, ref string GetResult) {
-            Tiering.ServiceReference.GetPreparedMOListRequest inValue = new Tiering.ServiceReference.GetPreparedMOListRequest();
-            inValue.StageCode = StageCode;
-            inValue.GetResult = GetResult;
-            Tiering.ServiceReference.GetPreparedMOListResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetPreparedMOList(inValue);
-            GetResult = retVal.GetResult;
-            return retVal.GetPreparedMOListResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetPreparedMOListResponse> GetPreparedMOListAsync(Tiering.ServiceReference.GetPreparedMOListRequest request) {
-            return base.Channel.GetPreparedMOListAsync(request);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.GetUSNlistByRangeResponse Tiering.ServiceReference.WebServiceSoap.GetUSNlistByRange(Tiering.ServiceReference.GetUSNlistByRangeRequest request) {
-            return base.Channel.GetUSNlistByRange(request);
-        }
-        
-        public string[] GetUSNlistByRange(string MO, short MinSeq, short MaxSeq, string StageCode, ref string GetResult) {
-            Tiering.ServiceReference.GetUSNlistByRangeRequest inValue = new Tiering.ServiceReference.GetUSNlistByRangeRequest();
-            inValue.MO = MO;
-            inValue.MinSeq = MinSeq;
-            inValue.MaxSeq = MaxSeq;
-            inValue.StageCode = StageCode;
-            inValue.GetResult = GetResult;
-            Tiering.ServiceReference.GetUSNlistByRangeResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetUSNlistByRange(inValue);
-            GetResult = retVal.GetResult;
-            return retVal.GetUSNlistByRangeResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetUSNlistByRangeResponse> GetUSNlistByRangeAsync(Tiering.ServiceReference.GetUSNlistByRangeRequest request) {
-            return base.Channel.GetUSNlistByRangeAsync(request);
-        }
-        
-        public string UploadRuninRackUnitState(string UnitSerialNumber, string StageCode, int State, int TimeOutMinutes) {
-            return base.Channel.UploadRuninRackUnitState(UnitSerialNumber, StageCode, State, TimeOutMinutes);
-        }
-        
-        public System.Threading.Tasks.Task<string> UploadRuninRackUnitStateAsync(string UnitSerialNumber, string StageCode, int State, int TimeOutMinutes) {
-            return base.Channel.UploadRuninRackUnitStateAsync(UnitSerialNumber, StageCode, State, TimeOutMinutes);
-        }
-        
-        public string UploadFixtureUsedTimes(string UnitSerialNumber, string StageCode, string ECID, int UsedTimes) {
-            return base.Channel.UploadFixtureUsedTimes(UnitSerialNumber, StageCode, ECID, UsedTimes);
-        }
-        
-        public System.Threading.Tasks.Task<string> UploadFixtureUsedTimesAsync(string UnitSerialNumber, string StageCode, string ECID, int UsedTimes) {
-            return base.Channel.UploadFixtureUsedTimesAsync(UnitSerialNumber, StageCode, ECID, UsedTimes);
-        }
-        
-        public string CheckSFCDLSkill(string EmployeeID, string StageCode) {
-            return base.Channel.CheckSFCDLSkill(EmployeeID, StageCode);
-        }
-        
-        public System.Threading.Tasks.Task<string> CheckSFCDLSkillAsync(string EmployeeID, string StageCode) {
-            return base.Channel.CheckSFCDLSkillAsync(EmployeeID, StageCode);
-        }
-        
-        public string UploadSonyIDData(string UnitSerialNumber, string StageCode, string Workstation, string IDCode, string IDData, string IDTag) {
-            return base.Channel.UploadSonyIDData(UnitSerialNumber, StageCode, Workstation, IDCode, IDData, IDTag);
-        }
-        
-        public System.Threading.Tasks.Task<string> UploadSonyIDDataAsync(string UnitSerialNumber, string StageCode, string Workstation, string IDCode, string IDData, string IDTag) {
-            return base.Channel.UploadSonyIDDataAsync(UnitSerialNumber, StageCode, Workstation, IDCode, IDData, IDTag);
-        }
-        
-        public string UploadSonyIDDatas(string UnitSerialNumber, string StageCode, string Workstation, Tiering.ServiceReference.clsSonyIDData[] SonyIDDatas) {
-            return base.Channel.UploadSonyIDDatas(UnitSerialNumber, StageCode, Workstation, SonyIDDatas);
-        }
-        
-        public System.Threading.Tasks.Task<string> UploadSonyIDDatasAsync(string UnitSerialNumber, string StageCode, string Workstation, Tiering.ServiceReference.clsSonyIDData[] SonyIDDatas) {
-            return base.Channel.UploadSonyIDDatasAsync(UnitSerialNumber, StageCode, Workstation, SonyIDDatas);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.AllocateSonyKeyResponse Tiering.ServiceReference.WebServiceSoap.AllocateSonyKey(Tiering.ServiceReference.AllocateSonyKeyRequest request) {
-            return base.Channel.AllocateSonyKey(request);
-        }
-        
-        public string AllocateSonyKey(string UnitSerialNumber, string StageCode, string IDCode, ref string IDData) {
-            Tiering.ServiceReference.AllocateSonyKeyRequest inValue = new Tiering.ServiceReference.AllocateSonyKeyRequest();
+        public string BatchUploadUSNInfo(string UnitSerialNumber, string StageCode, Tiering.ServiceReference.clsInfoNameValue[] InfoNameValue) {
+            Tiering.ServiceReference.BatchUploadUSNInfoRequest inValue = new Tiering.ServiceReference.BatchUploadUSNInfoRequest();
             inValue.UnitSerialNumber = UnitSerialNumber;
             inValue.StageCode = StageCode;
-            inValue.IDCode = IDCode;
-            inValue.IDData = IDData;
-            Tiering.ServiceReference.AllocateSonyKeyResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).AllocateSonyKey(inValue);
-            IDData = retVal.IDData;
-            return retVal.AllocateSonyKeyResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.AllocateSonyKeyResponse> AllocateSonyKeyAsync(Tiering.ServiceReference.AllocateSonyKeyRequest request) {
-            return base.Channel.AllocateSonyKeyAsync(request);
+            inValue.InfoNameValue = InfoNameValue;
+            Tiering.ServiceReference.BatchUploadUSNInfoResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).BatchUploadUSNInfo(inValue);
+            return retVal.BatchUploadUSNInfoResult;
         }
         
         [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.AllocateSonyKeysResponse Tiering.ServiceReference.WebServiceSoap.AllocateSonyKeys(Tiering.ServiceReference.AllocateSonyKeysRequest request) {
-            return base.Channel.AllocateSonyKeys(request);
+        System.Threading.Tasks.Task<Tiering.ServiceReference.BatchUploadUSNInfoResponse> Tiering.ServiceReference.WebServiceSoap.BatchUploadUSNInfoAsync(Tiering.ServiceReference.BatchUploadUSNInfoRequest request) {
+            return base.Channel.BatchUploadUSNInfoAsync(request);
         }
         
-        public string AllocateSonyKeys(string UnitSerialNumber, string StageCode, string IDCode, ref string KeyQuantity, ref string[] IDDatas) {
-            Tiering.ServiceReference.AllocateSonyKeysRequest inValue = new Tiering.ServiceReference.AllocateSonyKeysRequest();
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.BatchUploadUSNInfoResponse> BatchUploadUSNInfoAsync(string UnitSerialNumber, string StageCode, Tiering.ServiceReference.clsInfoNameValue[] InfoNameValue) {
+            Tiering.ServiceReference.BatchUploadUSNInfoRequest inValue = new Tiering.ServiceReference.BatchUploadUSNInfoRequest();
             inValue.UnitSerialNumber = UnitSerialNumber;
             inValue.StageCode = StageCode;
-            inValue.IDCode = IDCode;
-            inValue.KeyQuantity = KeyQuantity;
-            inValue.IDDatas = IDDatas;
-            Tiering.ServiceReference.AllocateSonyKeysResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).AllocateSonyKeys(inValue);
-            KeyQuantity = retVal.KeyQuantity;
-            IDDatas = retVal.IDDatas;
-            return retVal.AllocateSonyKeysResult;
+            inValue.InfoNameValue = InfoNameValue;
+            return ((Tiering.ServiceReference.WebServiceSoap)(this)).BatchUploadUSNInfoAsync(inValue);
         }
         
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.AllocateSonyKeysResponse> AllocateSonyKeysAsync(Tiering.ServiceReference.AllocateSonyKeysRequest request) {
-            return base.Channel.AllocateSonyKeysAsync(request);
+        public Tiering.ServiceReference.RtnCallApiData FromWebServicesToAPI(Tiering.ServiceReference.CallApiData CallApiData) {
+            return base.Channel.FromWebServicesToAPI(CallApiData);
         }
         
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.BindingUSNRIPalletIDResponse Tiering.ServiceReference.WebServiceSoap.BindingUSNRIPalletID(Tiering.ServiceReference.BindingUSNRIPalletIDRequest request) {
-            return base.Channel.BindingUSNRIPalletID(request);
-        }
-        
-        public string BindingUSNRIPalletID(short Type, string StageCode, ref string RIPalletID, ref string UnitSerialNumber) {
-            Tiering.ServiceReference.BindingUSNRIPalletIDRequest inValue = new Tiering.ServiceReference.BindingUSNRIPalletIDRequest();
-            inValue.Type = Type;
-            inValue.StageCode = StageCode;
-            inValue.RIPalletID = RIPalletID;
-            inValue.UnitSerialNumber = UnitSerialNumber;
-            Tiering.ServiceReference.BindingUSNRIPalletIDResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).BindingUSNRIPalletID(inValue);
-            RIPalletID = retVal.RIPalletID;
-            UnitSerialNumber = retVal.UnitSerialNumber;
-            return retVal.BindingUSNRIPalletIDResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.BindingUSNRIPalletIDResponse> BindingUSNRIPalletIDAsync(Tiering.ServiceReference.BindingUSNRIPalletIDRequest request) {
-            return base.Channel.BindingUSNRIPalletIDAsync(request);
-        }
-        
-        public string LinkUSNRIPalletID(string StageCode, string RIPalletID, string UnitSerialNumber) {
-            return base.Channel.LinkUSNRIPalletID(StageCode, RIPalletID, UnitSerialNumber);
-        }
-        
-        public System.Threading.Tasks.Task<string> LinkUSNRIPalletIDAsync(string StageCode, string RIPalletID, string UnitSerialNumber) {
-            return base.Channel.LinkUSNRIPalletIDAsync(StageCode, RIPalletID, UnitSerialNumber);
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.RtnCallApiData> FromWebServicesToAPIAsync(Tiering.ServiceReference.CallApiData CallApiData) {
+            return base.Channel.FromWebServicesToAPIAsync(CallApiData);
         }
         
         [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.GetDcsChassisInfoResponse Tiering.ServiceReference.WebServiceSoap.GetDcsChassisInfo(Tiering.ServiceReference.GetDcsChassisInfoRequest request) {
-            return base.Channel.GetDcsChassisInfo(request);
+        Tiering.ServiceReference.CompareResponse Tiering.ServiceReference.WebServiceSoap.Compare(Tiering.ServiceReference.CompareRequest request) {
+            return base.Channel.Compare(request);
         }
         
-        public Tiering.ServiceReference.clsDcsChassisInfo GetDcsChassisInfo(string UnitSerialNumber, string StageCode, string ComponentCategory, ref string GetResult) {
-            Tiering.ServiceReference.GetDcsChassisInfoRequest inValue = new Tiering.ServiceReference.GetDcsChassisInfoRequest();
+        public string Compare(string UnitSerialNumber, string StageCode, ref Tiering.ServiceReference.clsCompareItem[] CompareItems) {
+            Tiering.ServiceReference.CompareRequest inValue = new Tiering.ServiceReference.CompareRequest();
             inValue.UnitSerialNumber = UnitSerialNumber;
             inValue.StageCode = StageCode;
-            inValue.ComponentCategory = ComponentCategory;
-            inValue.GetResult = GetResult;
-            Tiering.ServiceReference.GetDcsChassisInfoResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetDcsChassisInfo(inValue);
-            GetResult = retVal.GetResult;
-            return retVal.GetDcsChassisInfoResult;
+            inValue.CompareItems = CompareItems;
+            Tiering.ServiceReference.CompareResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).Compare(inValue);
+            CompareItems = retVal.CompareItems;
+            return retVal.CompareResult;
         }
         
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetDcsChassisInfoResponse> GetDcsChassisInfoAsync(Tiering.ServiceReference.GetDcsChassisInfoRequest request) {
-            return base.Channel.GetDcsChassisInfoAsync(request);
-        }
-        
-        public string GetCfiNewSiList(string NeedRecordQty) {
-            return base.Channel.GetCfiNewSiList(NeedRecordQty);
-        }
-        
-        public System.Threading.Tasks.Task<string> GetCfiNewSiListAsync(string NeedRecordQty) {
-            return base.Channel.GetCfiNewSiListAsync(NeedRecordQty);
-        }
-        
-        public Tiering.ServiceReference.clsSINumberInfo GetCfiSiInfo(string SINumber) {
-            return base.Channel.GetCfiSiInfo(SINumber);
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.clsSINumberInfo> GetCfiSiInfoAsync(string SINumber) {
-            return base.Channel.GetCfiSiInfoAsync(SINumber);
-        }
-        
-        public string UpdateCfiSiStatus(string SINumber, string SISyncStatus) {
-            return base.Channel.UpdateCfiSiStatus(SINumber, SISyncStatus);
-        }
-        
-        public System.Threading.Tasks.Task<string> UpdateCfiSiStatusAsync(string SINumber, string SISyncStatus) {
-            return base.Channel.UpdateCfiSiStatusAsync(SINumber, SISyncStatus);
-        }
-        
-        public Tiering.ServiceReference.clsUnitCfiData GetCfiData(string UnitSerialNumber) {
-            return base.Channel.GetCfiData(UnitSerialNumber);
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.clsUnitCfiData> GetCfiDataAsync(string UnitSerialNumber) {
-            return base.Channel.GetCfiDataAsync(UnitSerialNumber);
-        }
-        
-        public string UploadCfiHwInfo(Tiering.ServiceReference.clsUnitCfiHwInfo UnitCfiHwInfo) {
-            return base.Channel.UploadCfiHwInfo(UnitCfiHwInfo);
-        }
-        
-        public System.Threading.Tasks.Task<string> UploadCfiHwInfoAsync(Tiering.ServiceReference.clsUnitCfiHwInfo UnitCfiHwInfo) {
-            return base.Channel.UploadCfiHwInfoAsync(UnitCfiHwInfo);
-        }
-        
-        public string UploadBurnInRoomTemperature(string BurnInRoomID, string Temperature) {
-            return base.Channel.UploadBurnInRoomTemperature(BurnInRoomID, Temperature);
-        }
-        
-        public System.Threading.Tasks.Task<string> UploadBurnInRoomTemperatureAsync(string BurnInRoomID, string Temperature) {
-            return base.Channel.UploadBurnInRoomTemperatureAsync(BurnInRoomID, Temperature);
-        }
-        
-        public string IPCUSNPositionLinkage(string USN, string PositionID, string Command, string UserID) {
-            return base.Channel.IPCUSNPositionLinkage(USN, PositionID, Command, UserID);
-        }
-        
-        public System.Threading.Tasks.Task<string> IPCUSNPositionLinkageAsync(string USN, string PositionID, string Command, string UserID) {
-            return base.Channel.IPCUSNPositionLinkageAsync(USN, PositionID, Command, UserID);
-        }
-        
-        public string CheckInOutIPCBurnInRoom(string CartID, string LocationID, string Command, string UserID) {
-            return base.Channel.CheckInOutIPCBurnInRoom(CartID, LocationID, Command, UserID);
-        }
-        
-        public System.Threading.Tasks.Task<string> CheckInOutIPCBurnInRoomAsync(string CartID, string LocationID, string Command, string UserID) {
-            return base.Channel.CheckInOutIPCBurnInRoomAsync(CartID, LocationID, Command, UserID);
-        }
-        
-        public string TransferIPCBurnInLocation(string OriginalLocID, string NewLocID, string UserID) {
-            return base.Channel.TransferIPCBurnInLocation(OriginalLocID, NewLocID, UserID);
-        }
-        
-        public System.Threading.Tasks.Task<string> TransferIPCBurnInLocationAsync(string OriginalLocID, string NewLocID, string UserID) {
-            return base.Channel.TransferIPCBurnInLocationAsync(OriginalLocID, NewLocID, UserID);
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.CompareResponse> CompareAsync(Tiering.ServiceReference.CompareRequest request) {
+            return base.Channel.CompareAsync(request);
         }
         
         [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.LinkMultiBoardUSNResponse Tiering.ServiceReference.WebServiceSoap.LinkMultiBoardUSN(Tiering.ServiceReference.LinkMultiBoardUSNRequest request) {
-            return base.Channel.LinkMultiBoardUSN(request);
+        Tiering.ServiceReference.Register2SLabelResponse Tiering.ServiceReference.WebServiceSoap.Register2SLabel(Tiering.ServiceReference.Register2SLabelRequest request) {
+            return base.Channel.Register2SLabel(request);
         }
         
-        public string LinkMultiBoardUSN(string StageCode, string[] UnitSerialNumbers) {
-            Tiering.ServiceReference.LinkMultiBoardUSNRequest inValue = new Tiering.ServiceReference.LinkMultiBoardUSNRequest();
-            inValue.StageCode = StageCode;
-            inValue.UnitSerialNumbers = UnitSerialNumbers;
-            Tiering.ServiceReference.LinkMultiBoardUSNResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).LinkMultiBoardUSN(inValue);
-            return retVal.LinkMultiBoardUSNResult;
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.LinkMultiBoardUSNResponse> Tiering.ServiceReference.WebServiceSoap.LinkMultiBoardUSNAsync(Tiering.ServiceReference.LinkMultiBoardUSNRequest request) {
-            return base.Channel.LinkMultiBoardUSNAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.LinkMultiBoardUSNResponse> LinkMultiBoardUSNAsync(string StageCode, string[] UnitSerialNumbers) {
-            Tiering.ServiceReference.LinkMultiBoardUSNRequest inValue = new Tiering.ServiceReference.LinkMultiBoardUSNRequest();
-            inValue.StageCode = StageCode;
-            inValue.UnitSerialNumbers = UnitSerialNumbers;
-            return ((Tiering.ServiceReference.WebServiceSoap)(this)).LinkMultiBoardUSNAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.RequstJDMD3FileJobResponse Tiering.ServiceReference.WebServiceSoap.RequstJDMD3FileJob(Tiering.ServiceReference.RequstJDMD3FileJobRequest request) {
-            return base.Channel.RequstJDMD3FileJob(request);
-        }
-        
-        public string RequstJDMD3FileJob(string RequestPlantCode, string RequestType, string RequestDate, string[] UnitSerialNumbers) {
-            Tiering.ServiceReference.RequstJDMD3FileJobRequest inValue = new Tiering.ServiceReference.RequstJDMD3FileJobRequest();
-            inValue.RequestPlantCode = RequestPlantCode;
-            inValue.RequestType = RequestType;
-            inValue.RequestDate = RequestDate;
-            inValue.UnitSerialNumbers = UnitSerialNumbers;
-            Tiering.ServiceReference.RequstJDMD3FileJobResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).RequstJDMD3FileJob(inValue);
-            return retVal.RequstJDMD3FileJobResult;
+        public string Register2SLabel(string[] WO, string Plant, string PN, string supplierCode, string brandCode, string vendorPN, string traceID, int QTY, int LabelQty, string workStation, string printerName, string userId, int labelType) {
+            Tiering.ServiceReference.Register2SLabelRequest inValue = new Tiering.ServiceReference.Register2SLabelRequest();
+            inValue.WO = WO;
+            inValue.Plant = Plant;
+            inValue.PN = PN;
+            inValue.supplierCode = supplierCode;
+            inValue.brandCode = brandCode;
+            inValue.vendorPN = vendorPN;
+            inValue.traceID = traceID;
+            inValue.QTY = QTY;
+            inValue.LabelQty = LabelQty;
+            inValue.workStation = workStation;
+            inValue.printerName = printerName;
+            inValue.userId = userId;
+            inValue.labelType = labelType;
+            Tiering.ServiceReference.Register2SLabelResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).Register2SLabel(inValue);
+            return retVal.Register2SLabelResult;
         }
         
         [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.RequstJDMD3FileJobResponse> Tiering.ServiceReference.WebServiceSoap.RequstJDMD3FileJobAsync(Tiering.ServiceReference.RequstJDMD3FileJobRequest request) {
-            return base.Channel.RequstJDMD3FileJobAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.RequstJDMD3FileJobResponse> RequstJDMD3FileJobAsync(string RequestPlantCode, string RequestType, string RequestDate, string[] UnitSerialNumbers) {
-            Tiering.ServiceReference.RequstJDMD3FileJobRequest inValue = new Tiering.ServiceReference.RequstJDMD3FileJobRequest();
-            inValue.RequestPlantCode = RequestPlantCode;
-            inValue.RequestType = RequestType;
-            inValue.RequestDate = RequestDate;
-            inValue.UnitSerialNumbers = UnitSerialNumbers;
-            return ((Tiering.ServiceReference.WebServiceSoap)(this)).RequstJDMD3FileJobAsync(inValue);
-        }
-        
-        public Tiering.ServiceReference.clsJDMD3FileJobInfo[] GetJDMD3FileJobInfo(string RequestPlantCode, string Status) {
-            return base.Channel.GetJDMD3FileJobInfo(RequestPlantCode, Status);
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.clsJDMD3FileJobInfo[]> GetJDMD3FileJobInfoAsync(string RequestPlantCode, string Status) {
-            return base.Channel.GetJDMD3FileJobInfoAsync(RequestPlantCode, Status);
-        }
-        
-        public string UpdateJDMD3FileJobStatus(string RequstID, string Status) {
-            return base.Channel.UpdateJDMD3FileJobStatus(RequstID, Status);
-        }
-        
-        public System.Threading.Tasks.Task<string> UpdateJDMD3FileJobStatusAsync(string RequstID, string Status) {
-            return base.Channel.UpdateJDMD3FileJobStatusAsync(RequstID, Status);
-        }
-        
-        public string GetAISImageFileName(string UnitSerialNumber, string Category, string StageCode) {
-            return base.Channel.GetAISImageFileName(UnitSerialNumber, Category, StageCode);
-        }
-        
-        public System.Threading.Tasks.Task<string> GetAISImageFileNameAsync(string UnitSerialNumber, string Category, string StageCode) {
-            return base.Channel.GetAISImageFileNameAsync(UnitSerialNumber, Category, StageCode);
-        }
-        
-        public string GetAISImageFileNameSplit(string UnitSerialNumber, string Category, string StageCode, string FileNameSplitter) {
-            return base.Channel.GetAISImageFileNameSplit(UnitSerialNumber, Category, StageCode, FileNameSplitter);
-        }
-        
-        public System.Threading.Tasks.Task<string> GetAISImageFileNameSplitAsync(string UnitSerialNumber, string Category, string StageCode, string FileNameSplitter) {
-            return base.Channel.GetAISImageFileNameSplitAsync(UnitSerialNumber, Category, StageCode, FileNameSplitter);
-        }
-        
-        public Tiering.ServiceReference.clsMOIDValue GetIDValueByMO(string MO, string StageCode, int IDType) {
-            return base.Channel.GetIDValueByMO(MO, StageCode, IDType);
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.clsMOIDValue> GetIDValueByMOAsync(string MO, string StageCode, int IDType) {
-            return base.Channel.GetIDValueByMOAsync(MO, StageCode, IDType);
-        }
-        
-        public string GetICPN(string UnitSerialNumber, string StageCode, string Location) {
-            return base.Channel.GetICPN(UnitSerialNumber, StageCode, Location);
-        }
-        
-        public System.Threading.Tasks.Task<string> GetICPNAsync(string UnitSerialNumber, string StageCode, string Location) {
-            return base.Channel.GetICPNAsync(UnitSerialNumber, StageCode, Location);
-        }
-        
-        public Tiering.ServiceReference.clsEngravingInfo GetEngravingInfo(string UnitSerialNumber, string StageCode) {
-            return base.Channel.GetEngravingInfo(UnitSerialNumber, StageCode);
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.clsEngravingInfo> GetEngravingInfoAsync(string UnitSerialNumber, string StageCode) {
-            return base.Channel.GetEngravingInfoAsync(UnitSerialNumber, StageCode);
-        }
-        
-        public string GetMacSecurityKey(string MAC, string StageCode) {
-            return base.Channel.GetMacSecurityKey(MAC, StageCode);
-        }
-        
-        public System.Threading.Tasks.Task<string> GetMacSecurityKeyAsync(string MAC, string StageCode) {
-            return base.Channel.GetMacSecurityKeyAsync(MAC, StageCode);
-        }
-        
-        public string UploadRendyResult(string UnitSerialNumber, string StageCode, string Workstation, string Name, string SubName, string MinValue, string MaxValue, string MeasuredValue, string Unit, string UserID, bool Pass) {
-            return base.Channel.UploadRendyResult(UnitSerialNumber, StageCode, Workstation, Name, SubName, MinValue, MaxValue, MeasuredValue, Unit, UserID, Pass);
-        }
-        
-        public System.Threading.Tasks.Task<string> UploadRendyResultAsync(string UnitSerialNumber, string StageCode, string Workstation, string Name, string SubName, string MinValue, string MaxValue, string MeasuredValue, string Unit, string UserID, bool Pass) {
-            return base.Channel.UploadRendyResultAsync(UnitSerialNumber, StageCode, Workstation, Name, SubName, MinValue, MaxValue, MeasuredValue, Unit, UserID, Pass);
-        }
-        
-        public string UploadRendyAntiTheftCCID(string UnitSerialNumber, string StageCode, string Workstation, string ProductSerialNumber, string AntiTheftCode, string CCID, string UserID) {
-            return base.Channel.UploadRendyAntiTheftCCID(UnitSerialNumber, StageCode, Workstation, ProductSerialNumber, AntiTheftCode, CCID, UserID);
-        }
-        
-        public System.Threading.Tasks.Task<string> UploadRendyAntiTheftCCIDAsync(string UnitSerialNumber, string StageCode, string Workstation, string ProductSerialNumber, string AntiTheftCode, string CCID, string UserID) {
-            return base.Channel.UploadRendyAntiTheftCCIDAsync(UnitSerialNumber, StageCode, Workstation, ProductSerialNumber, AntiTheftCode, CCID, UserID);
-        }
-        
-        public string UploadTpsUpnInfo(string UnitPartNumber, string StageCode, string InfoName, string InfoValue) {
-            return base.Channel.UploadTpsUpnInfo(UnitPartNumber, StageCode, InfoName, InfoValue);
-        }
-        
-        public System.Threading.Tasks.Task<string> UploadTpsUpnInfoAsync(string UnitPartNumber, string StageCode, string InfoName, string InfoValue) {
-            return base.Channel.UploadTpsUpnInfoAsync(UnitPartNumber, StageCode, InfoName, InfoValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.GetTeNotReadyMoListResponse Tiering.ServiceReference.WebServiceSoap.GetTeNotReadyMoList(Tiering.ServiceReference.GetTeNotReadyMoListRequest request) {
-            return base.Channel.GetTeNotReadyMoList(request);
-        }
-        
-        public string GetTeNotReadyMoList(string StageCode, ref string[] MOs) {
-            Tiering.ServiceReference.GetTeNotReadyMoListRequest inValue = new Tiering.ServiceReference.GetTeNotReadyMoListRequest();
-            inValue.StageCode = StageCode;
-            inValue.MOs = MOs;
-            Tiering.ServiceReference.GetTeNotReadyMoListResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetTeNotReadyMoList(inValue);
-            MOs = retVal.MOs;
-            return retVal.GetTeNotReadyMoListResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetTeNotReadyMoListResponse> GetTeNotReadyMoListAsync(Tiering.ServiceReference.GetTeNotReadyMoListRequest request) {
-            return base.Channel.GetTeNotReadyMoListAsync(request);
-        }
-        
-        public string UpdateTeReadyFlagByMo(string MO, string StageCode, string TeProgramFlag) {
-            return base.Channel.UpdateTeReadyFlagByMo(MO, StageCode, TeProgramFlag);
-        }
-        
-        public System.Threading.Tasks.Task<string> UpdateTeReadyFlagByMoAsync(string MO, string StageCode, string TeProgramFlag) {
-            return base.Channel.UpdateTeReadyFlagByMoAsync(MO, StageCode, TeProgramFlag);
-        }
-        
-        public string GetMoInfoByMo(string MO, string StageCode, string InfoName) {
-            return base.Channel.GetMoInfoByMo(MO, StageCode, InfoName);
-        }
-        
-        public System.Threading.Tasks.Task<string> GetMoInfoByMoAsync(string MO, string StageCode, string InfoName) {
-            return base.Channel.GetMoInfoByMoAsync(MO, StageCode, InfoName);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.GetMOItemByMoResponse Tiering.ServiceReference.WebServiceSoap.GetMOItemByMo(Tiering.ServiceReference.GetMOItemByMoRequest request) {
-            return base.Channel.GetMOItemByMo(request);
-        }
-        
-        public string GetMOItemByMo(string MO, string StageCode, string Category, ref Tiering.ServiceReference.clsMOItem1[] MOItems) {
-            Tiering.ServiceReference.GetMOItemByMoRequest inValue = new Tiering.ServiceReference.GetMOItemByMoRequest();
-            inValue.MO = MO;
-            inValue.StageCode = StageCode;
-            inValue.Category = Category;
-            inValue.MOItems = MOItems;
-            Tiering.ServiceReference.GetMOItemByMoResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetMOItemByMo(inValue);
-            MOItems = retVal.MOItems;
-            return retVal.GetMOItemByMoResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetMOItemByMoResponse> GetMOItemByMoAsync(Tiering.ServiceReference.GetMOItemByMoRequest request) {
-            return base.Channel.GetMOItemByMoAsync(request);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.GetTVKeyResponse Tiering.ServiceReference.WebServiceSoap.GetTVKey(Tiering.ServiceReference.GetTVKeyRequest request) {
-            return base.Channel.GetTVKey(request);
-        }
-        
-        public string GetTVKey(string UnitSerialNumber, string StageCode, ref Tiering.ServiceReference.clsTVKeyData clsTVKeyData) {
-            Tiering.ServiceReference.GetTVKeyRequest inValue = new Tiering.ServiceReference.GetTVKeyRequest();
-            inValue.UnitSerialNumber = UnitSerialNumber;
-            inValue.StageCode = StageCode;
-            inValue.clsTVKeyData = clsTVKeyData;
-            Tiering.ServiceReference.GetTVKeyResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetTVKey(inValue);
-            clsTVKeyData = retVal.clsTVKeyData;
-            return retVal.GetTVKeyResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetTVKeyResponse> GetTVKeyAsync(Tiering.ServiceReference.GetTVKeyRequest request) {
-            return base.Channel.GetTVKeyAsync(request);
-        }
-        
-        public string UploadTVKey(string UnitSerialNumber, string StageCode, string WorkStation, Tiering.ServiceReference.clsTVKeyItem[] TVKeyItems, bool UniqueCheckFlag) {
-            return base.Channel.UploadTVKey(UnitSerialNumber, StageCode, WorkStation, TVKeyItems, UniqueCheckFlag);
-        }
-        
-        public System.Threading.Tasks.Task<string> UploadTVKeyAsync(string UnitSerialNumber, string StageCode, string WorkStation, Tiering.ServiceReference.clsTVKeyItem[] TVKeyItems, bool UniqueCheckFlag) {
-            return base.Channel.UploadTVKeyAsync(UnitSerialNumber, StageCode, WorkStation, TVKeyItems, UniqueCheckFlag);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.GetDefectUsnListResponse Tiering.ServiceReference.WebServiceSoap.GetDefectUsnList(Tiering.ServiceReference.GetDefectUsnListRequest request) {
-            return base.Channel.GetDefectUsnList(request);
-        }
-        
-        public string GetDefectUsnList(string StageCode, System.DateTime DefectDateFrom, System.DateTime DefectDateTo, ref string[] UnitSerialNumbers) {
-            Tiering.ServiceReference.GetDefectUsnListRequest inValue = new Tiering.ServiceReference.GetDefectUsnListRequest();
-            inValue.StageCode = StageCode;
-            inValue.DefectDateFrom = DefectDateFrom;
-            inValue.DefectDateTo = DefectDateTo;
-            inValue.UnitSerialNumbers = UnitSerialNumbers;
-            Tiering.ServiceReference.GetDefectUsnListResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetDefectUsnList(inValue);
-            UnitSerialNumbers = retVal.UnitSerialNumbers;
-            return retVal.GetDefectUsnListResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetDefectUsnListResponse> GetDefectUsnListAsync(Tiering.ServiceReference.GetDefectUsnListRequest request) {
-            return base.Channel.GetDefectUsnListAsync(request);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.GetUsnDefectResponse Tiering.ServiceReference.WebServiceSoap.GetUsnDefect(Tiering.ServiceReference.GetUsnDefectRequest request) {
-            return base.Channel.GetUsnDefect(request);
-        }
-        
-        public string GetUsnDefect(string UnitSerialNumber, string StageCode, ref System.Data.DataSet DataTable) {
-            Tiering.ServiceReference.GetUsnDefectRequest inValue = new Tiering.ServiceReference.GetUsnDefectRequest();
-            inValue.UnitSerialNumber = UnitSerialNumber;
-            inValue.StageCode = StageCode;
-            inValue.DataTable = DataTable;
-            Tiering.ServiceReference.GetUsnDefectResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetUsnDefect(inValue);
-            DataTable = retVal.DataTable;
-            return retVal.GetUsnDefectResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetUsnDefectResponse> GetUsnDefectAsync(Tiering.ServiceReference.GetUsnDefectRequest request) {
-            return base.Channel.GetUsnDefectAsync(request);
-        }
-        
-        public string RosaHddMoLinkCRUD(string MO, string HDDPPID, string CRUDType) {
-            return base.Channel.RosaHddMoLinkCRUD(MO, HDDPPID, CRUDType);
-        }
-        
-        public System.Threading.Tasks.Task<string> RosaHddMoLinkCRUDAsync(string MO, string HDDPPID, string CRUDType) {
-            return base.Channel.RosaHddMoLinkCRUDAsync(MO, HDDPPID, CRUDType);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.GetLastTransactionDataResponse Tiering.ServiceReference.WebServiceSoap.GetLastTransactionData(Tiering.ServiceReference.GetLastTransactionDataRequest request) {
-            return base.Channel.GetLastTransactionData(request);
-        }
-        
-        public string GetLastTransactionData(string UnitSerialNumber, string StageCode, ref string Workstation, ref string TransactionDate) {
-            Tiering.ServiceReference.GetLastTransactionDataRequest inValue = new Tiering.ServiceReference.GetLastTransactionDataRequest();
-            inValue.UnitSerialNumber = UnitSerialNumber;
-            inValue.StageCode = StageCode;
-            inValue.Workstation = Workstation;
-            inValue.TransactionDate = TransactionDate;
-            Tiering.ServiceReference.GetLastTransactionDataResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetLastTransactionData(inValue);
-            Workstation = retVal.Workstation;
-            TransactionDate = retVal.TransactionDate;
-            return retVal.GetLastTransactionDataResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetLastTransactionDataResponse> GetLastTransactionDataAsync(Tiering.ServiceReference.GetLastTransactionDataRequest request) {
-            return base.Channel.GetLastTransactionDataAsync(request);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.GetLastFixtureIdResponse Tiering.ServiceReference.WebServiceSoap.GetLastFixtureId(Tiering.ServiceReference.GetLastFixtureIdRequest request) {
-            return base.Channel.GetLastFixtureId(request);
-        }
-        
-        public string GetLastFixtureId(string UnitSerialNumber, string StageCode, ref string FixtureId) {
-            Tiering.ServiceReference.GetLastFixtureIdRequest inValue = new Tiering.ServiceReference.GetLastFixtureIdRequest();
-            inValue.UnitSerialNumber = UnitSerialNumber;
-            inValue.StageCode = StageCode;
-            inValue.FixtureId = FixtureId;
-            Tiering.ServiceReference.GetLastFixtureIdResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetLastFixtureId(inValue);
-            FixtureId = retVal.FixtureId;
-            return retVal.GetLastFixtureIdResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetLastFixtureIdResponse> GetLastFixtureIdAsync(Tiering.ServiceReference.GetLastFixtureIdRequest request) {
-            return base.Channel.GetLastFixtureIdAsync(request);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.GetUsnRepairResponse Tiering.ServiceReference.WebServiceSoap.GetUsnRepair(Tiering.ServiceReference.GetUsnRepairRequest request) {
-            return base.Channel.GetUsnRepair(request);
-        }
-        
-        public string GetUsnRepair(string UnitSerialNumber, string StageCode, ref System.Data.DataSet DataTable) {
-            Tiering.ServiceReference.GetUsnRepairRequest inValue = new Tiering.ServiceReference.GetUsnRepairRequest();
-            inValue.UnitSerialNumber = UnitSerialNumber;
-            inValue.StageCode = StageCode;
-            inValue.DataTable = DataTable;
-            Tiering.ServiceReference.GetUsnRepairResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetUsnRepair(inValue);
-            DataTable = retVal.DataTable;
-            return retVal.GetUsnRepairResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetUsnRepairResponse> GetUsnRepairAsync(Tiering.ServiceReference.GetUsnRepairRequest request) {
-            return base.Channel.GetUsnRepairAsync(request);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.GetUsnInfoAtStageResponse Tiering.ServiceReference.WebServiceSoap.GetUsnInfoAtStage(Tiering.ServiceReference.GetUsnInfoAtStageRequest request) {
-            return base.Channel.GetUsnInfoAtStage(request);
-        }
-        
-        public string GetUsnInfoAtStage(string UnitSerialNumber, string StageCode, ref Tiering.ServiceReference.clsKeyValue[] KeyValues) {
-            Tiering.ServiceReference.GetUsnInfoAtStageRequest inValue = new Tiering.ServiceReference.GetUsnInfoAtStageRequest();
-            inValue.UnitSerialNumber = UnitSerialNumber;
-            inValue.StageCode = StageCode;
-            inValue.KeyValues = KeyValues;
-            Tiering.ServiceReference.GetUsnInfoAtStageResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetUsnInfoAtStage(inValue);
-            KeyValues = retVal.KeyValues;
-            return retVal.GetUsnInfoAtStageResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetUsnInfoAtStageResponse> GetUsnInfoAtStageAsync(Tiering.ServiceReference.GetUsnInfoAtStageRequest request) {
-            return base.Channel.GetUsnInfoAtStageAsync(request);
-        }
-        
-        public string UploadRfEquTestTime(string PlantCode, string UnitSerialNumber, string StageCode, string EquipmentId, string TestStage, string TestStartTime, string TestEndTime, bool TestResult) {
-            return base.Channel.UploadRfEquTestTime(PlantCode, UnitSerialNumber, StageCode, EquipmentId, TestStage, TestStartTime, TestEndTime, TestResult);
-        }
-        
-        public System.Threading.Tasks.Task<string> UploadRfEquTestTimeAsync(string PlantCode, string UnitSerialNumber, string StageCode, string EquipmentId, string TestStage, string TestStartTime, string TestEndTime, bool TestResult) {
-            return base.Channel.UploadRfEquTestTimeAsync(PlantCode, UnitSerialNumber, StageCode, EquipmentId, TestStage, TestStartTime, TestEndTime, TestResult);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.GetAutoStickLabelPNResponse Tiering.ServiceReference.WebServiceSoap.GetAutoStickLabelPN(Tiering.ServiceReference.GetAutoStickLabelPNRequest request) {
-            return base.Channel.GetAutoStickLabelPN(request);
-        }
-        
-        public string GetAutoStickLabelPN(string UnitSerialNumber, string StageCode, ref Tiering.ServiceReference.clsAutoStickLabelPN[] AutoStickLabelPNs) {
-            Tiering.ServiceReference.GetAutoStickLabelPNRequest inValue = new Tiering.ServiceReference.GetAutoStickLabelPNRequest();
-            inValue.UnitSerialNumber = UnitSerialNumber;
-            inValue.StageCode = StageCode;
-            inValue.AutoStickLabelPNs = AutoStickLabelPNs;
-            Tiering.ServiceReference.GetAutoStickLabelPNResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetAutoStickLabelPN(inValue);
-            AutoStickLabelPNs = retVal.AutoStickLabelPNs;
-            return retVal.GetAutoStickLabelPNResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetAutoStickLabelPNResponse> GetAutoStickLabelPNAsync(Tiering.ServiceReference.GetAutoStickLabelPNRequest request) {
-            return base.Channel.GetAutoStickLabelPNAsync(request);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.RosaSwPoNackRuleCheckResponse Tiering.ServiceReference.WebServiceSoap.RosaSwPoNackRuleCheck(Tiering.ServiceReference.RosaSwPoNackRuleCheckRequest request) {
-            return base.Channel.RosaSwPoNackRuleCheck(request);
-        }
-        
-        public int RosaSwPoNackRuleCheck(string CustomerPO, string CustomerPOLine, string UsingInType, ref string Message) {
-            Tiering.ServiceReference.RosaSwPoNackRuleCheckRequest inValue = new Tiering.ServiceReference.RosaSwPoNackRuleCheckRequest();
-            inValue.CustomerPO = CustomerPO;
-            inValue.CustomerPOLine = CustomerPOLine;
-            inValue.UsingInType = UsingInType;
-            inValue.Message = Message;
-            Tiering.ServiceReference.RosaSwPoNackRuleCheckResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).RosaSwPoNackRuleCheck(inValue);
-            Message = retVal.Message;
-            return retVal.RosaSwPoNackRuleCheckResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.RosaSwPoNackRuleCheckResponse> RosaSwPoNackRuleCheckAsync(Tiering.ServiceReference.RosaSwPoNackRuleCheckRequest request) {
-            return base.Channel.RosaSwPoNackRuleCheckAsync(request);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.UpdateEDI860SignalResponse Tiering.ServiceReference.WebServiceSoap.UpdateEDI860Signal(Tiering.ServiceReference.UpdateEDI860SignalRequest request) {
-            return base.Channel.UpdateEDI860Signal(request);
-        }
-        
-        public string UpdateEDI860Signal(string WOMSCHANGENO, string WOMSNO, string PLANT, string CUSTOMERPO, string TIEGROUP, string SIGNAL, ref string MESSAGE, string CUSTOMERSO) {
-            Tiering.ServiceReference.UpdateEDI860SignalRequest inValue = new Tiering.ServiceReference.UpdateEDI860SignalRequest();
-            inValue.WOMSCHANGENO = WOMSCHANGENO;
-            inValue.WOMSNO = WOMSNO;
-            inValue.PLANT = PLANT;
-            inValue.CUSTOMERPO = CUSTOMERPO;
-            inValue.TIEGROUP = TIEGROUP;
-            inValue.SIGNAL = SIGNAL;
-            inValue.MESSAGE = MESSAGE;
-            inValue.CUSTOMERSO = CUSTOMERSO;
-            Tiering.ServiceReference.UpdateEDI860SignalResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).UpdateEDI860Signal(inValue);
-            MESSAGE = retVal.MESSAGE;
-            return retVal.UpdateEDI860SignalResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.UpdateEDI860SignalResponse> UpdateEDI860SignalAsync(Tiering.ServiceReference.UpdateEDI860SignalRequest request) {
-            return base.Channel.UpdateEDI860SignalAsync(request);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.GetUsnByIdResponse Tiering.ServiceReference.WebServiceSoap.GetUsnById(Tiering.ServiceReference.GetUsnByIdRequest request) {
-            return base.Channel.GetUsnById(request);
-        }
-        
-        public string GetUsnById(string ID, string StageCode, int IDType, ref string UnitSerialNumber) {
-            Tiering.ServiceReference.GetUsnByIdRequest inValue = new Tiering.ServiceReference.GetUsnByIdRequest();
-            inValue.ID = ID;
-            inValue.StageCode = StageCode;
-            inValue.IDType = IDType;
-            inValue.UnitSerialNumber = UnitSerialNumber;
-            Tiering.ServiceReference.GetUsnByIdResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetUsnById(inValue);
-            UnitSerialNumber = retVal.UnitSerialNumber;
-            return retVal.GetUsnByIdResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetUsnByIdResponse> GetUsnByIdAsync(Tiering.ServiceReference.GetUsnByIdRequest request) {
-            return base.Channel.GetUsnByIdAsync(request);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.UploadPcbLotResponse Tiering.ServiceReference.WebServiceSoap.UploadPcbLot(Tiering.ServiceReference.UploadPcbLotRequest request) {
-            return base.Channel.UploadPcbLot(request);
-        }
-        
-        public string UploadPcbLot(ref string UnitSerialNumber, string StageCode, string Barcode, string LotNo, string UserID) {
-            Tiering.ServiceReference.UploadPcbLotRequest inValue = new Tiering.ServiceReference.UploadPcbLotRequest();
-            inValue.UnitSerialNumber = UnitSerialNumber;
-            inValue.StageCode = StageCode;
-            inValue.Barcode = Barcode;
-            inValue.LotNo = LotNo;
-            inValue.UserID = UserID;
-            Tiering.ServiceReference.UploadPcbLotResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).UploadPcbLot(inValue);
-            UnitSerialNumber = retVal.UnitSerialNumber;
-            return retVal.UploadPcbLotResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.UploadPcbLotResponse> UploadPcbLotAsync(Tiering.ServiceReference.UploadPcbLotRequest request) {
-            return base.Channel.UploadPcbLotAsync(request);
-        }
-        
-        public string UploadEngravingResult(string UnitSerialNumber, string StageCode, string UserID, string EngravingResult) {
-            return base.Channel.UploadEngravingResult(UnitSerialNumber, StageCode, UserID, EngravingResult);
-        }
-        
-        public System.Threading.Tasks.Task<string> UploadEngravingResultAsync(string UnitSerialNumber, string StageCode, string UserID, string EngravingResult) {
-            return base.Channel.UploadEngravingResultAsync(UnitSerialNumber, StageCode, UserID, EngravingResult);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.UploadAstroMoInfoResponse Tiering.ServiceReference.WebServiceSoap.UploadAstroMoInfo(Tiering.ServiceReference.UploadAstroMoInfoRequest request) {
-            return base.Channel.UploadAstroMoInfo(request);
-        }
-        
-        public string UploadAstroMoInfo(string MO, string StageCode, Tiering.ServiceReference.clsInfoNameValue[] InfoNameValues) {
-            Tiering.ServiceReference.UploadAstroMoInfoRequest inValue = new Tiering.ServiceReference.UploadAstroMoInfoRequest();
-            inValue.MO = MO;
-            inValue.StageCode = StageCode;
-            inValue.InfoNameValues = InfoNameValues;
-            Tiering.ServiceReference.UploadAstroMoInfoResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).UploadAstroMoInfo(inValue);
-            return retVal.UploadAstroMoInfoResult;
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.UploadAstroMoInfoResponse> Tiering.ServiceReference.WebServiceSoap.UploadAstroMoInfoAsync(Tiering.ServiceReference.UploadAstroMoInfoRequest request) {
-            return base.Channel.UploadAstroMoInfoAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.UploadAstroMoInfoResponse> UploadAstroMoInfoAsync(string MO, string StageCode, Tiering.ServiceReference.clsInfoNameValue[] InfoNameValues) {
-            Tiering.ServiceReference.UploadAstroMoInfoRequest inValue = new Tiering.ServiceReference.UploadAstroMoInfoRequest();
-            inValue.MO = MO;
-            inValue.StageCode = StageCode;
-            inValue.InfoNameValues = InfoNameValues;
-            return ((Tiering.ServiceReference.WebServiceSoap)(this)).UploadAstroMoInfoAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.GetUpnInfoFromViewResponse Tiering.ServiceReference.WebServiceSoap.GetUpnInfoFromView(Tiering.ServiceReference.GetUpnInfoFromViewRequest request) {
-            return base.Channel.GetUpnInfoFromView(request);
-        }
-        
-        public string GetUpnInfoFromView(string UnitPartNumber, string StageCode, string UpnInfoType, ref Tiering.ServiceReference.clsInfoNameValue[] InfoNameValues) {
-            Tiering.ServiceReference.GetUpnInfoFromViewRequest inValue = new Tiering.ServiceReference.GetUpnInfoFromViewRequest();
-            inValue.UnitPartNumber = UnitPartNumber;
-            inValue.StageCode = StageCode;
-            inValue.UpnInfoType = UpnInfoType;
-            inValue.InfoNameValues = InfoNameValues;
-            Tiering.ServiceReference.GetUpnInfoFromViewResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetUpnInfoFromView(inValue);
-            InfoNameValues = retVal.InfoNameValues;
-            return retVal.GetUpnInfoFromViewResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetUpnInfoFromViewResponse> GetUpnInfoFromViewAsync(Tiering.ServiceReference.GetUpnInfoFromViewRequest request) {
-            return base.Channel.GetUpnInfoFromViewAsync(request);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.GetKeyInfoFromViewResponse Tiering.ServiceReference.WebServiceSoap.GetKeyInfoFromView(Tiering.ServiceReference.GetKeyInfoFromViewRequest request) {
-            return base.Channel.GetKeyInfoFromView(request);
-        }
-        
-        public string GetKeyInfoFromView(string Key, string StageCode, string KeyInfoType, ref Tiering.ServiceReference.clsInfoNameValue[] InfoNameValues) {
-            Tiering.ServiceReference.GetKeyInfoFromViewRequest inValue = new Tiering.ServiceReference.GetKeyInfoFromViewRequest();
-            inValue.Key = Key;
-            inValue.StageCode = StageCode;
-            inValue.KeyInfoType = KeyInfoType;
-            inValue.InfoNameValues = InfoNameValues;
-            Tiering.ServiceReference.GetKeyInfoFromViewResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetKeyInfoFromView(inValue);
-            InfoNameValues = retVal.InfoNameValues;
-            return retVal.GetKeyInfoFromViewResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetKeyInfoFromViewResponse> GetKeyInfoFromViewAsync(Tiering.ServiceReference.GetKeyInfoFromViewRequest request) {
-            return base.Channel.GetKeyInfoFromViewAsync(request);
-        }
-        
-        public string UploadRuninRackStatus(string MAC, string StageCode, string RuninRackID) {
-            return base.Channel.UploadRuninRackStatus(MAC, StageCode, RuninRackID);
-        }
-        
-        public System.Threading.Tasks.Task<string> UploadRuninRackStatusAsync(string MAC, string StageCode, string RuninRackID) {
-            return base.Channel.UploadRuninRackStatusAsync(MAC, StageCode, RuninRackID);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.AllocateAndroidKeyResponse Tiering.ServiceReference.WebServiceSoap.AllocateAndroidKey(Tiering.ServiceReference.AllocateAndroidKeyRequest request) {
-            return base.Channel.AllocateAndroidKey(request);
-        }
-        
-        public string AllocateAndroidKey(string UnitSerialNumber, string StageCode, string Workstation, string ActionType, string ReturnField, ref string ResultValue) {
-            Tiering.ServiceReference.AllocateAndroidKeyRequest inValue = new Tiering.ServiceReference.AllocateAndroidKeyRequest();
-            inValue.UnitSerialNumber = UnitSerialNumber;
-            inValue.StageCode = StageCode;
-            inValue.Workstation = Workstation;
-            inValue.ActionType = ActionType;
-            inValue.ReturnField = ReturnField;
-            inValue.ResultValue = ResultValue;
-            Tiering.ServiceReference.AllocateAndroidKeyResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).AllocateAndroidKey(inValue);
-            ResultValue = retVal.ResultValue;
-            return retVal.AllocateAndroidKeyResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.AllocateAndroidKeyResponse> AllocateAndroidKeyAsync(Tiering.ServiceReference.AllocateAndroidKeyRequest request) {
-            return base.Channel.AllocateAndroidKeyAsync(request);
-        }
-        
-        public string CheckEngravingBoradBarcLotNo(string StageCode, string Barcode, string LotNo) {
-            return base.Channel.CheckEngravingBoradBarcLotNo(StageCode, Barcode, LotNo);
-        }
-        
-        public System.Threading.Tasks.Task<string> CheckEngravingBoradBarcLotNoAsync(string StageCode, string Barcode, string LotNo) {
-            return base.Channel.CheckEngravingBoradBarcLotNoAsync(StageCode, Barcode, LotNo);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.AllocateAwaitingUnitSnListResponse Tiering.ServiceReference.WebServiceSoap.AllocateAwaitingUnitSnList(Tiering.ServiceReference.AllocateAwaitingUnitSnListRequest request) {
-            return base.Channel.AllocateAwaitingUnitSnList(request);
-        }
-        
-        public string AllocateAwaitingUnitSnList(string MO, string StageCode, string MachineID, ref string UnitSerialNumberList) {
-            Tiering.ServiceReference.AllocateAwaitingUnitSnListRequest inValue = new Tiering.ServiceReference.AllocateAwaitingUnitSnListRequest();
-            inValue.MO = MO;
-            inValue.StageCode = StageCode;
-            inValue.MachineID = MachineID;
-            inValue.UnitSerialNumberList = UnitSerialNumberList;
-            Tiering.ServiceReference.AllocateAwaitingUnitSnListResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).AllocateAwaitingUnitSnList(inValue);
-            UnitSerialNumberList = retVal.UnitSerialNumberList;
-            return retVal.AllocateAwaitingUnitSnListResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.AllocateAwaitingUnitSnListResponse> AllocateAwaitingUnitSnListAsync(Tiering.ServiceReference.AllocateAwaitingUnitSnListRequest request) {
-            return base.Channel.AllocateAwaitingUnitSnListAsync(request);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.AllocateAwaitingUnitSnListForExtendCodeZack1 Tiering.ServiceReference.WebServiceSoap.AllocateAwaitingUnitSnListForExtendCode(Tiering.ServiceReference.AllocateAwaitingUnitSnListForExtendCodeZack request) {
-            return base.Channel.AllocateAwaitingUnitSnListForExtendCode(request);
-        }
-        
-        public string AllocateAwaitingUnitSnListForExtendCode(string MO, string StageCode, string MachineID, ref string UnitSerialNumberList, string ExtendCode) {
-            Tiering.ServiceReference.AllocateAwaitingUnitSnListForExtendCodeZack inValue = new Tiering.ServiceReference.AllocateAwaitingUnitSnListForExtendCodeZack();
-            inValue.MO = MO;
-            inValue.StageCode = StageCode;
-            inValue.MachineID = MachineID;
-            inValue.UnitSerialNumberList = UnitSerialNumberList;
-            inValue.ExtendCode = ExtendCode;
-            Tiering.ServiceReference.AllocateAwaitingUnitSnListForExtendCodeZack1 retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).AllocateAwaitingUnitSnListForExtendCode(inValue);
-            UnitSerialNumberList = retVal.UnitSerialNumberList;
-            return retVal.AllocateAwaitingUnitSnListForExtendCodeZackResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.AllocateAwaitingUnitSnListForExtendCodeZack1> AllocateAwaitingUnitSnListForExtendCodeAsync(Tiering.ServiceReference.AllocateAwaitingUnitSnListForExtendCodeZack request) {
-            return base.Channel.AllocateAwaitingUnitSnListForExtendCodeAsync(request);
-        }
-        
-        public string UploadCompleteEngravingUnitSn(string UnitSerialNumberList, string StageCode, string MachineID) {
-            return base.Channel.UploadCompleteEngravingUnitSn(UnitSerialNumberList, StageCode, MachineID);
-        }
-        
-        public System.Threading.Tasks.Task<string> UploadCompleteEngravingUnitSnAsync(string UnitSerialNumberList, string StageCode, string MachineID) {
-            return base.Channel.UploadCompleteEngravingUnitSnAsync(UnitSerialNumberList, StageCode, MachineID);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.GetMoAndBoardInfoResponse Tiering.ServiceReference.WebServiceSoap.GetMoAndBoardInfo(Tiering.ServiceReference.GetMoAndBoardInfoRequest request) {
-            return base.Channel.GetMoAndBoardInfo(request);
-        }
-        
-        public string GetMoAndBoardInfo(string SheetNo, ref Tiering.ServiceReference.clsMOAndBoardInfo ClassMOAndBoardInfo) {
-            Tiering.ServiceReference.GetMoAndBoardInfoRequest inValue = new Tiering.ServiceReference.GetMoAndBoardInfoRequest();
-            inValue.SheetNo = SheetNo;
-            inValue.ClassMOAndBoardInfo = ClassMOAndBoardInfo;
-            Tiering.ServiceReference.GetMoAndBoardInfoResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetMoAndBoardInfo(inValue);
-            ClassMOAndBoardInfo = retVal.ClassMOAndBoardInfo;
-            return retVal.GetMoAndBoardInfoResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetMoAndBoardInfoResponse> GetMoAndBoardInfoAsync(Tiering.ServiceReference.GetMoAndBoardInfoRequest request) {
-            return base.Channel.GetMoAndBoardInfoAsync(request);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.Get2SLabelInfoResponse Tiering.ServiceReference.WebServiceSoap.Get2SLabelInfo(Tiering.ServiceReference.Get2SLabelInfoRequest request) {
-            return base.Channel.Get2SLabelInfo(request);
-        }
-        
-        public string Get2SLabelInfo(string SheetNo, string Item2DBarcode, ref Tiering.ServiceReference.cls2SLabelInfo Class2SLabelInfo) {
-            Tiering.ServiceReference.Get2SLabelInfoRequest inValue = new Tiering.ServiceReference.Get2SLabelInfoRequest();
-            inValue.SheetNo = SheetNo;
-            inValue.Item2DBarcode = Item2DBarcode;
-            inValue.Class2SLabelInfo = Class2SLabelInfo;
-            Tiering.ServiceReference.Get2SLabelInfoResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).Get2SLabelInfo(inValue);
-            Class2SLabelInfo = retVal.Class2SLabelInfo;
-            return retVal.Get2SLabelInfoResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.Get2SLabelInfoResponse> Get2SLabelInfoAsync(Tiering.ServiceReference.Get2SLabelInfoRequest request) {
-            return base.Channel.Get2SLabelInfoAsync(request);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.Upload2SLabelInfoResponse Tiering.ServiceReference.WebServiceSoap.Upload2SLabelInfo(Tiering.ServiceReference.Upload2SLabelInfoRequest request) {
-            return base.Channel.Upload2SLabelInfo(request);
-        }
-        
-        public string Upload2SLabelInfo(string SheetNo, string Item2DBarcode, string Brand, string UserID) {
-            Tiering.ServiceReference.Upload2SLabelInfoRequest inValue = new Tiering.ServiceReference.Upload2SLabelInfoRequest();
-            inValue.SheetNo = SheetNo;
-            inValue.Item2DBarcode = Item2DBarcode;
-            inValue.Brand = Brand;
-            inValue.UserID = UserID;
-            Tiering.ServiceReference.Upload2SLabelInfoResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).Upload2SLabelInfo(inValue);
-            return retVal.Upload2SLabelInfoResult;
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.Upload2SLabelInfoResponse> Tiering.ServiceReference.WebServiceSoap.Upload2SLabelInfoAsync(Tiering.ServiceReference.Upload2SLabelInfoRequest request) {
-            return base.Channel.Upload2SLabelInfoAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.Upload2SLabelInfoResponse> Upload2SLabelInfoAsync(string SheetNo, string Item2DBarcode, string Brand, string UserID) {
-            Tiering.ServiceReference.Upload2SLabelInfoRequest inValue = new Tiering.ServiceReference.Upload2SLabelInfoRequest();
-            inValue.SheetNo = SheetNo;
-            inValue.Item2DBarcode = Item2DBarcode;
-            inValue.Brand = Brand;
-            inValue.UserID = UserID;
-            return ((Tiering.ServiceReference.WebServiceSoap)(this)).Upload2SLabelInfoAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.GetUsnInformationListResponse Tiering.ServiceReference.WebServiceSoap.GetUsnInformationList(Tiering.ServiceReference.GetUsnInformationListRequest request) {
-            return base.Channel.GetUsnInformationList(request);
-        }
-        
-        public string GetUsnInformationList(string UnitSerialNumber, string StageCode, ref Tiering.ServiceReference.clsInfoNameValue[] InfoNameValues) {
-            Tiering.ServiceReference.GetUsnInformationListRequest inValue = new Tiering.ServiceReference.GetUsnInformationListRequest();
-            inValue.UnitSerialNumber = UnitSerialNumber;
-            inValue.StageCode = StageCode;
-            inValue.InfoNameValues = InfoNameValues;
-            Tiering.ServiceReference.GetUsnInformationListResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetUsnInformationList(inValue);
-            InfoNameValues = retVal.InfoNameValues;
-            return retVal.GetUsnInformationListResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetUsnInformationListResponse> GetUsnInformationListAsync(Tiering.ServiceReference.GetUsnInformationListRequest request) {
-            return base.Channel.GetUsnInformationListAsync(request);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.GetTvDacDataListResponse Tiering.ServiceReference.WebServiceSoap.GetTvDacDataList(Tiering.ServiceReference.GetTvDacDataListRequest request) {
-            return base.Channel.GetTvDacDataList(request);
-        }
-        
-        public string GetTvDacDataList(string UnitSerialNumber, string StageCode, ref Tiering.ServiceReference.clsTvDacData[] TvDacDataArray) {
-            Tiering.ServiceReference.GetTvDacDataListRequest inValue = new Tiering.ServiceReference.GetTvDacDataListRequest();
-            inValue.UnitSerialNumber = UnitSerialNumber;
-            inValue.StageCode = StageCode;
-            inValue.TvDacDataArray = TvDacDataArray;
-            Tiering.ServiceReference.GetTvDacDataListResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetTvDacDataList(inValue);
-            TvDacDataArray = retVal.TvDacDataArray;
-            return retVal.GetTvDacDataListResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetTvDacDataListResponse> GetTvDacDataListAsync(Tiering.ServiceReference.GetTvDacDataListRequest request) {
-            return base.Channel.GetTvDacDataListAsync(request);
-        }
-        
-        public string SwapUSN(string UnitSerialNumber, string StageCode, string ViceUnitSN) {
-            return base.Channel.SwapUSN(UnitSerialNumber, StageCode, ViceUnitSN);
-        }
-        
-        public System.Threading.Tasks.Task<string> SwapUSNAsync(string UnitSerialNumber, string StageCode, string ViceUnitSN) {
-            return base.Channel.SwapUSNAsync(UnitSerialNumber, StageCode, ViceUnitSN);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.GetEllaRackLoctionResponse Tiering.ServiceReference.WebServiceSoap.GetEllaRackLoction(Tiering.ServiceReference.GetEllaRackLoctionRequest request) {
-            return base.Channel.GetEllaRackLoction(request);
-        }
-        
-        public string GetEllaRackLoction(string UnitSerialNumber, string Line, string StageCode, ref Tiering.ServiceReference.clsInfoNameValue[] InfoNameValues) {
-            Tiering.ServiceReference.GetEllaRackLoctionRequest inValue = new Tiering.ServiceReference.GetEllaRackLoctionRequest();
-            inValue.UnitSerialNumber = UnitSerialNumber;
-            inValue.Line = Line;
-            inValue.StageCode = StageCode;
-            inValue.InfoNameValues = InfoNameValues;
-            Tiering.ServiceReference.GetEllaRackLoctionResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetEllaRackLoction(inValue);
-            InfoNameValues = retVal.InfoNameValues;
-            return retVal.GetEllaRackLoctionResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetEllaRackLoctionResponse> GetEllaRackLoctionAsync(Tiering.ServiceReference.GetEllaRackLoctionRequest request) {
-            return base.Channel.GetEllaRackLoctionAsync(request);
-        }
-        
-        public string UploadOCRInfo(string UnitSerialNumber, string StageCode, string CustomerPN, string LotNo, string VendorCode, string UserID) {
-            return base.Channel.UploadOCRInfo(UnitSerialNumber, StageCode, CustomerPN, LotNo, VendorCode, UserID);
-        }
-        
-        public System.Threading.Tasks.Task<string> UploadOCRInfoAsync(string UnitSerialNumber, string StageCode, string CustomerPN, string LotNo, string VendorCode, string UserID) {
-            return base.Channel.UploadOCRInfoAsync(UnitSerialNumber, StageCode, CustomerPN, LotNo, VendorCode, UserID);
-        }
-        
-        public Tiering.ServiceReference.clsBomPnDescription[] GetBomPnDescription(string TopPN, string Level) {
-            return base.Channel.GetBomPnDescription(TopPN, Level);
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.clsBomPnDescription[]> GetBomPnDescriptionAsync(string TopPN, string Level) {
-            return base.Channel.GetBomPnDescriptionAsync(TopPN, Level);
-        }
-        
-        public string UploadBomTransferUPN(string UnitPartNumber) {
-            return base.Channel.UploadBomTransferUPN(UnitPartNumber);
-        }
-        
-        public System.Threading.Tasks.Task<string> UploadBomTransferUPNAsync(string UnitPartNumber) {
-            return base.Channel.UploadBomTransferUPNAsync(UnitPartNumber);
-        }
-        
-        public string RecordLogMessage(string ProcessID, string FileName, string DocumentNumber, string Status) {
-            return base.Channel.RecordLogMessage(ProcessID, FileName, DocumentNumber, Status);
-        }
-        
-        public System.Threading.Tasks.Task<string> RecordLogMessageAsync(string ProcessID, string FileName, string DocumentNumber, string Status) {
-            return base.Channel.RecordLogMessageAsync(ProcessID, FileName, DocumentNumber, Status);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.RecordESOPInfoResponse Tiering.ServiceReference.WebServiceSoap.RecordESOPInfo(Tiering.ServiceReference.RecordESOPInfoRequest request) {
-            return base.Channel.RecordESOPInfo(request);
-        }
-        
-        public string RecordESOPInfo(string ProcessID, string FileName, string DocumentNumber, string Model, string Stage, string[] MappingRelation) {
-            Tiering.ServiceReference.RecordESOPInfoRequest inValue = new Tiering.ServiceReference.RecordESOPInfoRequest();
-            inValue.ProcessID = ProcessID;
-            inValue.FileName = FileName;
-            inValue.DocumentNumber = DocumentNumber;
-            inValue.Model = Model;
-            inValue.Stage = Stage;
-            inValue.MappingRelation = MappingRelation;
-            Tiering.ServiceReference.RecordESOPInfoResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).RecordESOPInfo(inValue);
-            return retVal.RecordESOPInfoResult;
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<Tiering.ServiceReference.RecordESOPInfoResponse> Tiering.ServiceReference.WebServiceSoap.RecordESOPInfoAsync(Tiering.ServiceReference.RecordESOPInfoRequest request) {
-            return base.Channel.RecordESOPInfoAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.RecordESOPInfoResponse> RecordESOPInfoAsync(string ProcessID, string FileName, string DocumentNumber, string Model, string Stage, string[] MappingRelation) {
-            Tiering.ServiceReference.RecordESOPInfoRequest inValue = new Tiering.ServiceReference.RecordESOPInfoRequest();
-            inValue.ProcessID = ProcessID;
-            inValue.FileName = FileName;
-            inValue.DocumentNumber = DocumentNumber;
-            inValue.Model = Model;
-            inValue.Stage = Stage;
-            inValue.MappingRelation = MappingRelation;
-            return ((Tiering.ServiceReference.WebServiceSoap)(this)).RecordESOPInfoAsync(inValue);
-        }
-        
-        public string LinkUsnWorkingPalletId(string UnitSerialNumber, string WorkingPalletID, string StageCode) {
-            return base.Channel.LinkUsnWorkingPalletId(UnitSerialNumber, WorkingPalletID, StageCode);
-        }
-        
-        public System.Threading.Tasks.Task<string> LinkUsnWorkingPalletIdAsync(string UnitSerialNumber, string WorkingPalletID, string StageCode) {
-            return base.Channel.LinkUsnWorkingPalletIdAsync(UnitSerialNumber, WorkingPalletID, StageCode);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        Tiering.ServiceReference.GetLinkUSNResponse Tiering.ServiceReference.WebServiceSoap.GetLinkUSN(Tiering.ServiceReference.GetLinkUSNRequest request) {
-            return base.Channel.GetLinkUSN(request);
-        }
-        
-        public string[] GetLinkUSN(string UnitSerialNumber, ref string ResultMessage) {
-            Tiering.ServiceReference.GetLinkUSNRequest inValue = new Tiering.ServiceReference.GetLinkUSNRequest();
-            inValue.UnitSerialNumber = UnitSerialNumber;
-            inValue.ResultMessage = ResultMessage;
-            Tiering.ServiceReference.GetLinkUSNResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetLinkUSN(inValue);
-            ResultMessage = retVal.ResultMessage;
-            return retVal.GetLinkUSNResult;
-        }
-        
-        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetLinkUSNResponse> GetLinkUSNAsync(Tiering.ServiceReference.GetLinkUSNRequest request) {
-            return base.Channel.GetLinkUSNAsync(request);
-        }
-        
-        public string BarcodeValidationWithGivenCategory(string UnitSerialNumber, string StageCode, string ComponentSerialNumber, string CheckUsedCategory, string Line, string Workstation, string UserID, string ValidateCategory) {
-            return base.Channel.BarcodeValidationWithGivenCategory(UnitSerialNumber, StageCode, ComponentSerialNumber, CheckUsedCategory, Line, Workstation, UserID, ValidateCategory);
-        }
-        
-        public System.Threading.Tasks.Task<string> BarcodeValidationWithGivenCategoryAsync(string UnitSerialNumber, string StageCode, string ComponentSerialNumber, string CheckUsedCategory, string Line, string Workstation, string UserID, string ValidateCategory) {
-            return base.Channel.BarcodeValidationWithGivenCategoryAsync(UnitSerialNumber, StageCode, ComponentSerialNumber, CheckUsedCategory, Line, Workstation, UserID, ValidateCategory);
-        }
-        
-        public string SetMoOnLine(string MO, string Line, string UserID, bool CheckDipCpnFlag, string StageCode) {
-            return base.Channel.SetMoOnLine(MO, Line, UserID, CheckDipCpnFlag, StageCode);
-        }
-        
-        public System.Threading.Tasks.Task<string> SetMoOnLineAsync(string MO, string Line, string UserID, bool CheckDipCpnFlag, string StageCode) {
-            return base.Channel.SetMoOnLineAsync(MO, Line, UserID, CheckDipCpnFlag, StageCode);
-        }
-        
-        public string LinkWorkingPalletCSN(string MO, string WorkingPalletID, string ComponentSerialNumber, string StageCode) {
-            return base.Channel.LinkWorkingPalletCSN(MO, WorkingPalletID, ComponentSerialNumber, StageCode);
-        }
-        
-        public System.Threading.Tasks.Task<string> LinkWorkingPalletCSNAsync(string MO, string WorkingPalletID, string ComponentSerialNumber, string StageCode) {
-            return base.Channel.LinkWorkingPalletCSNAsync(MO, WorkingPalletID, ComponentSerialNumber, StageCode);
-        }
-        
-        public string SwapPalletIDUSN(string WorkingPalletID, string UnitSerialNumber, string UserID, string WorkStation, string StageCode) {
-            return base.Channel.SwapPalletIDUSN(WorkingPalletID, UnitSerialNumber, UserID, WorkStation, StageCode);
-        }
-        
-        public System.Threading.Tasks.Task<string> SwapPalletIDUSNAsync(string WorkingPalletID, string UnitSerialNumber, string UserID, string WorkStation, string StageCode) {
-            return base.Channel.SwapPalletIDUSNAsync(WorkingPalletID, UnitSerialNumber, UserID, WorkStation, StageCode);
-        }
-        
-        public string SwapWorkingPallet(string WorkingPalletID1, string WorkingPalletID2, string StageCode, string UserID, string WorkStation, bool CheckMOFlag) {
-            return base.Channel.SwapWorkingPallet(WorkingPalletID1, WorkingPalletID2, StageCode, UserID, WorkStation, CheckMOFlag);
-        }
-        
-        public System.Threading.Tasks.Task<string> SwapWorkingPalletAsync(string WorkingPalletID1, string WorkingPalletID2, string StageCode, string UserID, string WorkStation, bool CheckMOFlag) {
-            return base.Channel.SwapWorkingPalletAsync(WorkingPalletID1, WorkingPalletID2, StageCode, UserID, WorkStation, CheckMOFlag);
-        }
-        
-        public string UnlinkWorkingPallet(string WorkingPalletID, string StageCode) {
-            return base.Channel.UnlinkWorkingPallet(WorkingPalletID, StageCode);
-        }
-        
-        public System.Threading.Tasks.Task<string> UnlinkWorkingPalletAsync(string WorkingPalletID, string StageCode) {
-            return base.Channel.UnlinkWorkingPalletAsync(WorkingPalletID, StageCode);
+        System.Threading.Tasks.Task<Tiering.ServiceReference.Register2SLabelResponse> Tiering.ServiceReference.WebServiceSoap.Register2SLabelAsync(Tiering.ServiceReference.Register2SLabelRequest request) {
+            return base.Channel.Register2SLabelAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.Register2SLabelResponse> Register2SLabelAsync(string[] WO, string Plant, string PN, string supplierCode, string brandCode, string vendorPN, string traceID, int QTY, int LabelQty, string workStation, string printerName, string userId, int labelType) {
+            Tiering.ServiceReference.Register2SLabelRequest inValue = new Tiering.ServiceReference.Register2SLabelRequest();
+            inValue.WO = WO;
+            inValue.Plant = Plant;
+            inValue.PN = PN;
+            inValue.supplierCode = supplierCode;
+            inValue.brandCode = brandCode;
+            inValue.vendorPN = vendorPN;
+            inValue.traceID = traceID;
+            inValue.QTY = QTY;
+            inValue.LabelQty = LabelQty;
+            inValue.workStation = workStation;
+            inValue.printerName = printerName;
+            inValue.userId = userId;
+            inValue.labelType = labelType;
+            return ((Tiering.ServiceReference.WebServiceSoap)(this)).Register2SLabelAsync(inValue);
         }
         
         public System.Data.DataSet GetDynamicData(string DynQueryID, string CriteriaName, string CriteriaValue) {
@@ -14732,11 +15149,11 @@ namespace Tiering.ServiceReference {
             return base.Channel.GetCIPlusKeyAsync(request);
         }
         
-        public string GetUSNItem(string UnitSerialNumber, string StageCode, string Category, int Sequence) {
+        public string GetUSNItem(string UnitSerialNumber, string StageCode, string Category, string Sequence) {
             return base.Channel.GetUSNItem(UnitSerialNumber, StageCode, Category, Sequence);
         }
         
-        public System.Threading.Tasks.Task<string> GetUSNItemAsync(string UnitSerialNumber, string StageCode, string Category, int Sequence) {
+        public System.Threading.Tasks.Task<string> GetUSNItemAsync(string UnitSerialNumber, string StageCode, string Category, string Sequence) {
             return base.Channel.GetUSNItemAsync(UnitSerialNumber, StageCode, Category, Sequence);
         }
         
@@ -15458,6 +15875,487 @@ namespace Tiering.ServiceReference {
         
         public System.Threading.Tasks.Task<string> UploadTestEquipmentsWithStringAsync(string StageCode, string TestEquipments, string Model) {
             return base.Channel.UploadTestEquipmentsWithStringAsync(StageCode, TestEquipments, Model);
+        }
+        
+        public string UploadTestDataWithString(string StageCode, string UnitSerialNumber, string TestDataType, string TestData) {
+            return base.Channel.UploadTestDataWithString(StageCode, UnitSerialNumber, TestDataType, TestData);
+        }
+        
+        public System.Threading.Tasks.Task<string> UploadTestDataWithStringAsync(string StageCode, string UnitSerialNumber, string TestDataType, string TestData) {
+            return base.Channel.UploadTestDataWithStringAsync(StageCode, UnitSerialNumber, TestDataType, TestData);
+        }
+        
+        public string UploadFGCode(string ProductCode, string Status) {
+            return base.Channel.UploadFGCode(ProductCode, Status);
+        }
+        
+        public System.Threading.Tasks.Task<string> UploadFGCodeAsync(string ProductCode, string Status) {
+            return base.Channel.UploadFGCodeAsync(ProductCode, Status);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.GetPreparedMOListResponse Tiering.ServiceReference.WebServiceSoap.GetPreparedMOList(Tiering.ServiceReference.GetPreparedMOListRequest request) {
+            return base.Channel.GetPreparedMOList(request);
+        }
+        
+        public Tiering.ServiceReference.clsPreparedMO[] GetPreparedMOList(string StageCode, ref string GetResult) {
+            Tiering.ServiceReference.GetPreparedMOListRequest inValue = new Tiering.ServiceReference.GetPreparedMOListRequest();
+            inValue.StageCode = StageCode;
+            inValue.GetResult = GetResult;
+            Tiering.ServiceReference.GetPreparedMOListResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetPreparedMOList(inValue);
+            GetResult = retVal.GetResult;
+            return retVal.GetPreparedMOListResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetPreparedMOListResponse> GetPreparedMOListAsync(Tiering.ServiceReference.GetPreparedMOListRequest request) {
+            return base.Channel.GetPreparedMOListAsync(request);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.GetUSNlistByRangeResponse Tiering.ServiceReference.WebServiceSoap.GetUSNlistByRange(Tiering.ServiceReference.GetUSNlistByRangeRequest request) {
+            return base.Channel.GetUSNlistByRange(request);
+        }
+        
+        public string[] GetUSNlistByRange(string MO, short MinSeq, short MaxSeq, string StageCode, ref string GetResult) {
+            Tiering.ServiceReference.GetUSNlistByRangeRequest inValue = new Tiering.ServiceReference.GetUSNlistByRangeRequest();
+            inValue.MO = MO;
+            inValue.MinSeq = MinSeq;
+            inValue.MaxSeq = MaxSeq;
+            inValue.StageCode = StageCode;
+            inValue.GetResult = GetResult;
+            Tiering.ServiceReference.GetUSNlistByRangeResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetUSNlistByRange(inValue);
+            GetResult = retVal.GetResult;
+            return retVal.GetUSNlistByRangeResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetUSNlistByRangeResponse> GetUSNlistByRangeAsync(Tiering.ServiceReference.GetUSNlistByRangeRequest request) {
+            return base.Channel.GetUSNlistByRangeAsync(request);
+        }
+        
+        public string UploadRuninRackUnitState(string UnitSerialNumber, string StageCode, int State, int TimeOutMinutes) {
+            return base.Channel.UploadRuninRackUnitState(UnitSerialNumber, StageCode, State, TimeOutMinutes);
+        }
+        
+        public System.Threading.Tasks.Task<string> UploadRuninRackUnitStateAsync(string UnitSerialNumber, string StageCode, int State, int TimeOutMinutes) {
+            return base.Channel.UploadRuninRackUnitStateAsync(UnitSerialNumber, StageCode, State, TimeOutMinutes);
+        }
+        
+        public string UploadFixtureUsedTimes(string UnitSerialNumber, string StageCode, string ECID, int UsedTimes) {
+            return base.Channel.UploadFixtureUsedTimes(UnitSerialNumber, StageCode, ECID, UsedTimes);
+        }
+        
+        public System.Threading.Tasks.Task<string> UploadFixtureUsedTimesAsync(string UnitSerialNumber, string StageCode, string ECID, int UsedTimes) {
+            return base.Channel.UploadFixtureUsedTimesAsync(UnitSerialNumber, StageCode, ECID, UsedTimes);
+        }
+        
+        public string CheckSFCDLSkill(string EmployeeID, string StageCode) {
+            return base.Channel.CheckSFCDLSkill(EmployeeID, StageCode);
+        }
+        
+        public System.Threading.Tasks.Task<string> CheckSFCDLSkillAsync(string EmployeeID, string StageCode) {
+            return base.Channel.CheckSFCDLSkillAsync(EmployeeID, StageCode);
+        }
+        
+        public string UploadSonyIDData(string UnitSerialNumber, string StageCode, string Workstation, string IDCode, string IDData, string IDTag) {
+            return base.Channel.UploadSonyIDData(UnitSerialNumber, StageCode, Workstation, IDCode, IDData, IDTag);
+        }
+        
+        public System.Threading.Tasks.Task<string> UploadSonyIDDataAsync(string UnitSerialNumber, string StageCode, string Workstation, string IDCode, string IDData, string IDTag) {
+            return base.Channel.UploadSonyIDDataAsync(UnitSerialNumber, StageCode, Workstation, IDCode, IDData, IDTag);
+        }
+        
+        public string UploadSonyIDDatas(string UnitSerialNumber, string StageCode, string Workstation, Tiering.ServiceReference.clsSonyIDData[] SonyIDDatas) {
+            return base.Channel.UploadSonyIDDatas(UnitSerialNumber, StageCode, Workstation, SonyIDDatas);
+        }
+        
+        public System.Threading.Tasks.Task<string> UploadSonyIDDatasAsync(string UnitSerialNumber, string StageCode, string Workstation, Tiering.ServiceReference.clsSonyIDData[] SonyIDDatas) {
+            return base.Channel.UploadSonyIDDatasAsync(UnitSerialNumber, StageCode, Workstation, SonyIDDatas);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.AllocateSonyKeyResponse Tiering.ServiceReference.WebServiceSoap.AllocateSonyKey(Tiering.ServiceReference.AllocateSonyKeyRequest request) {
+            return base.Channel.AllocateSonyKey(request);
+        }
+        
+        public string AllocateSonyKey(string UnitSerialNumber, string StageCode, string IDCode, ref string IDData) {
+            Tiering.ServiceReference.AllocateSonyKeyRequest inValue = new Tiering.ServiceReference.AllocateSonyKeyRequest();
+            inValue.UnitSerialNumber = UnitSerialNumber;
+            inValue.StageCode = StageCode;
+            inValue.IDCode = IDCode;
+            inValue.IDData = IDData;
+            Tiering.ServiceReference.AllocateSonyKeyResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).AllocateSonyKey(inValue);
+            IDData = retVal.IDData;
+            return retVal.AllocateSonyKeyResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.AllocateSonyKeyResponse> AllocateSonyKeyAsync(Tiering.ServiceReference.AllocateSonyKeyRequest request) {
+            return base.Channel.AllocateSonyKeyAsync(request);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.AllocateSonyKeysResponse Tiering.ServiceReference.WebServiceSoap.AllocateSonyKeys(Tiering.ServiceReference.AllocateSonyKeysRequest request) {
+            return base.Channel.AllocateSonyKeys(request);
+        }
+        
+        public string AllocateSonyKeys(string UnitSerialNumber, string StageCode, string IDCode, ref string KeyQuantity, ref string[] IDDatas) {
+            Tiering.ServiceReference.AllocateSonyKeysRequest inValue = new Tiering.ServiceReference.AllocateSonyKeysRequest();
+            inValue.UnitSerialNumber = UnitSerialNumber;
+            inValue.StageCode = StageCode;
+            inValue.IDCode = IDCode;
+            inValue.KeyQuantity = KeyQuantity;
+            inValue.IDDatas = IDDatas;
+            Tiering.ServiceReference.AllocateSonyKeysResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).AllocateSonyKeys(inValue);
+            KeyQuantity = retVal.KeyQuantity;
+            IDDatas = retVal.IDDatas;
+            return retVal.AllocateSonyKeysResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.AllocateSonyKeysResponse> AllocateSonyKeysAsync(Tiering.ServiceReference.AllocateSonyKeysRequest request) {
+            return base.Channel.AllocateSonyKeysAsync(request);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.BindingUSNRIPalletIDResponse Tiering.ServiceReference.WebServiceSoap.BindingUSNRIPalletID(Tiering.ServiceReference.BindingUSNRIPalletIDRequest request) {
+            return base.Channel.BindingUSNRIPalletID(request);
+        }
+        
+        public string BindingUSNRIPalletID(short Type, string StageCode, ref string RIPalletID, ref string UnitSerialNumber) {
+            Tiering.ServiceReference.BindingUSNRIPalletIDRequest inValue = new Tiering.ServiceReference.BindingUSNRIPalletIDRequest();
+            inValue.Type = Type;
+            inValue.StageCode = StageCode;
+            inValue.RIPalletID = RIPalletID;
+            inValue.UnitSerialNumber = UnitSerialNumber;
+            Tiering.ServiceReference.BindingUSNRIPalletIDResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).BindingUSNRIPalletID(inValue);
+            RIPalletID = retVal.RIPalletID;
+            UnitSerialNumber = retVal.UnitSerialNumber;
+            return retVal.BindingUSNRIPalletIDResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.BindingUSNRIPalletIDResponse> BindingUSNRIPalletIDAsync(Tiering.ServiceReference.BindingUSNRIPalletIDRequest request) {
+            return base.Channel.BindingUSNRIPalletIDAsync(request);
+        }
+        
+        public string LinkUSNRIPalletID(string StageCode, string RIPalletID, string UnitSerialNumber) {
+            return base.Channel.LinkUSNRIPalletID(StageCode, RIPalletID, UnitSerialNumber);
+        }
+        
+        public System.Threading.Tasks.Task<string> LinkUSNRIPalletIDAsync(string StageCode, string RIPalletID, string UnitSerialNumber) {
+            return base.Channel.LinkUSNRIPalletIDAsync(StageCode, RIPalletID, UnitSerialNumber);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.GetDcsChassisInfoResponse Tiering.ServiceReference.WebServiceSoap.GetDcsChassisInfo(Tiering.ServiceReference.GetDcsChassisInfoRequest request) {
+            return base.Channel.GetDcsChassisInfo(request);
+        }
+        
+        public Tiering.ServiceReference.clsDcsChassisInfo GetDcsChassisInfo(string UnitSerialNumber, string StageCode, string ComponentCategory, ref string GetResult) {
+            Tiering.ServiceReference.GetDcsChassisInfoRequest inValue = new Tiering.ServiceReference.GetDcsChassisInfoRequest();
+            inValue.UnitSerialNumber = UnitSerialNumber;
+            inValue.StageCode = StageCode;
+            inValue.ComponentCategory = ComponentCategory;
+            inValue.GetResult = GetResult;
+            Tiering.ServiceReference.GetDcsChassisInfoResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetDcsChassisInfo(inValue);
+            GetResult = retVal.GetResult;
+            return retVal.GetDcsChassisInfoResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetDcsChassisInfoResponse> GetDcsChassisInfoAsync(Tiering.ServiceReference.GetDcsChassisInfoRequest request) {
+            return base.Channel.GetDcsChassisInfoAsync(request);
+        }
+        
+        public string GetCfiNewSiList(string NeedRecordQty) {
+            return base.Channel.GetCfiNewSiList(NeedRecordQty);
+        }
+        
+        public System.Threading.Tasks.Task<string> GetCfiNewSiListAsync(string NeedRecordQty) {
+            return base.Channel.GetCfiNewSiListAsync(NeedRecordQty);
+        }
+        
+        public Tiering.ServiceReference.clsSINumberInfo GetCfiSiInfo(string SINumber) {
+            return base.Channel.GetCfiSiInfo(SINumber);
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.clsSINumberInfo> GetCfiSiInfoAsync(string SINumber) {
+            return base.Channel.GetCfiSiInfoAsync(SINumber);
+        }
+        
+        public string UpdateCfiSiStatus(string SINumber, string SISyncStatus) {
+            return base.Channel.UpdateCfiSiStatus(SINumber, SISyncStatus);
+        }
+        
+        public System.Threading.Tasks.Task<string> UpdateCfiSiStatusAsync(string SINumber, string SISyncStatus) {
+            return base.Channel.UpdateCfiSiStatusAsync(SINumber, SISyncStatus);
+        }
+        
+        public Tiering.ServiceReference.clsUnitCfiData GetCfiData(string UnitSerialNumber) {
+            return base.Channel.GetCfiData(UnitSerialNumber);
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.clsUnitCfiData> GetCfiDataAsync(string UnitSerialNumber) {
+            return base.Channel.GetCfiDataAsync(UnitSerialNumber);
+        }
+        
+        public string UploadCfiHwInfo(Tiering.ServiceReference.clsUnitCfiHwInfo UnitCfiHwInfo) {
+            return base.Channel.UploadCfiHwInfo(UnitCfiHwInfo);
+        }
+        
+        public System.Threading.Tasks.Task<string> UploadCfiHwInfoAsync(Tiering.ServiceReference.clsUnitCfiHwInfo UnitCfiHwInfo) {
+            return base.Channel.UploadCfiHwInfoAsync(UnitCfiHwInfo);
+        }
+        
+        public string UploadBurnInRoomTemperature(string BurnInRoomID, string Temperature) {
+            return base.Channel.UploadBurnInRoomTemperature(BurnInRoomID, Temperature);
+        }
+        
+        public System.Threading.Tasks.Task<string> UploadBurnInRoomTemperatureAsync(string BurnInRoomID, string Temperature) {
+            return base.Channel.UploadBurnInRoomTemperatureAsync(BurnInRoomID, Temperature);
+        }
+        
+        public string IPCUSNPositionLinkage(string USN, string PositionID, string Command, string UserID) {
+            return base.Channel.IPCUSNPositionLinkage(USN, PositionID, Command, UserID);
+        }
+        
+        public System.Threading.Tasks.Task<string> IPCUSNPositionLinkageAsync(string USN, string PositionID, string Command, string UserID) {
+            return base.Channel.IPCUSNPositionLinkageAsync(USN, PositionID, Command, UserID);
+        }
+        
+        public string CheckInOutIPCBurnInRoom(string CartID, string LocationID, string Command, string UserID) {
+            return base.Channel.CheckInOutIPCBurnInRoom(CartID, LocationID, Command, UserID);
+        }
+        
+        public System.Threading.Tasks.Task<string> CheckInOutIPCBurnInRoomAsync(string CartID, string LocationID, string Command, string UserID) {
+            return base.Channel.CheckInOutIPCBurnInRoomAsync(CartID, LocationID, Command, UserID);
+        }
+        
+        public string TransferIPCBurnInLocation(string OriginalLocID, string NewLocID, string UserID) {
+            return base.Channel.TransferIPCBurnInLocation(OriginalLocID, NewLocID, UserID);
+        }
+        
+        public System.Threading.Tasks.Task<string> TransferIPCBurnInLocationAsync(string OriginalLocID, string NewLocID, string UserID) {
+            return base.Channel.TransferIPCBurnInLocationAsync(OriginalLocID, NewLocID, UserID);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.LinkMultiBoardUSNResponse Tiering.ServiceReference.WebServiceSoap.LinkMultiBoardUSN(Tiering.ServiceReference.LinkMultiBoardUSNRequest request) {
+            return base.Channel.LinkMultiBoardUSN(request);
+        }
+        
+        public string LinkMultiBoardUSN(string StageCode, string[] UnitSerialNumbers) {
+            Tiering.ServiceReference.LinkMultiBoardUSNRequest inValue = new Tiering.ServiceReference.LinkMultiBoardUSNRequest();
+            inValue.StageCode = StageCode;
+            inValue.UnitSerialNumbers = UnitSerialNumbers;
+            Tiering.ServiceReference.LinkMultiBoardUSNResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).LinkMultiBoardUSN(inValue);
+            return retVal.LinkMultiBoardUSNResult;
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.LinkMultiBoardUSNResponse> Tiering.ServiceReference.WebServiceSoap.LinkMultiBoardUSNAsync(Tiering.ServiceReference.LinkMultiBoardUSNRequest request) {
+            return base.Channel.LinkMultiBoardUSNAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.LinkMultiBoardUSNResponse> LinkMultiBoardUSNAsync(string StageCode, string[] UnitSerialNumbers) {
+            Tiering.ServiceReference.LinkMultiBoardUSNRequest inValue = new Tiering.ServiceReference.LinkMultiBoardUSNRequest();
+            inValue.StageCode = StageCode;
+            inValue.UnitSerialNumbers = UnitSerialNumbers;
+            return ((Tiering.ServiceReference.WebServiceSoap)(this)).LinkMultiBoardUSNAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.RequstJDMD3FileJobResponse Tiering.ServiceReference.WebServiceSoap.RequstJDMD3FileJob(Tiering.ServiceReference.RequstJDMD3FileJobRequest request) {
+            return base.Channel.RequstJDMD3FileJob(request);
+        }
+        
+        public string RequstJDMD3FileJob(string RequestPlantCode, string RequestType, string RequestDate, string[] UnitSerialNumbers) {
+            Tiering.ServiceReference.RequstJDMD3FileJobRequest inValue = new Tiering.ServiceReference.RequstJDMD3FileJobRequest();
+            inValue.RequestPlantCode = RequestPlantCode;
+            inValue.RequestType = RequestType;
+            inValue.RequestDate = RequestDate;
+            inValue.UnitSerialNumbers = UnitSerialNumbers;
+            Tiering.ServiceReference.RequstJDMD3FileJobResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).RequstJDMD3FileJob(inValue);
+            return retVal.RequstJDMD3FileJobResult;
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<Tiering.ServiceReference.RequstJDMD3FileJobResponse> Tiering.ServiceReference.WebServiceSoap.RequstJDMD3FileJobAsync(Tiering.ServiceReference.RequstJDMD3FileJobRequest request) {
+            return base.Channel.RequstJDMD3FileJobAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.RequstJDMD3FileJobResponse> RequstJDMD3FileJobAsync(string RequestPlantCode, string RequestType, string RequestDate, string[] UnitSerialNumbers) {
+            Tiering.ServiceReference.RequstJDMD3FileJobRequest inValue = new Tiering.ServiceReference.RequstJDMD3FileJobRequest();
+            inValue.RequestPlantCode = RequestPlantCode;
+            inValue.RequestType = RequestType;
+            inValue.RequestDate = RequestDate;
+            inValue.UnitSerialNumbers = UnitSerialNumbers;
+            return ((Tiering.ServiceReference.WebServiceSoap)(this)).RequstJDMD3FileJobAsync(inValue);
+        }
+        
+        public Tiering.ServiceReference.clsJDMD3FileJobInfo[] GetJDMD3FileJobInfo(string RequestPlantCode, string Status) {
+            return base.Channel.GetJDMD3FileJobInfo(RequestPlantCode, Status);
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.clsJDMD3FileJobInfo[]> GetJDMD3FileJobInfoAsync(string RequestPlantCode, string Status) {
+            return base.Channel.GetJDMD3FileJobInfoAsync(RequestPlantCode, Status);
+        }
+        
+        public string UpdateJDMD3FileJobStatus(string RequstID, string Status) {
+            return base.Channel.UpdateJDMD3FileJobStatus(RequstID, Status);
+        }
+        
+        public System.Threading.Tasks.Task<string> UpdateJDMD3FileJobStatusAsync(string RequstID, string Status) {
+            return base.Channel.UpdateJDMD3FileJobStatusAsync(RequstID, Status);
+        }
+        
+        public string GetAISImageFileName(string UnitSerialNumber, string Category, string StageCode) {
+            return base.Channel.GetAISImageFileName(UnitSerialNumber, Category, StageCode);
+        }
+        
+        public System.Threading.Tasks.Task<string> GetAISImageFileNameAsync(string UnitSerialNumber, string Category, string StageCode) {
+            return base.Channel.GetAISImageFileNameAsync(UnitSerialNumber, Category, StageCode);
+        }
+        
+        public string GetAISImageFileNameSplit(string UnitSerialNumber, string Category, string StageCode, string FileNameSplitter) {
+            return base.Channel.GetAISImageFileNameSplit(UnitSerialNumber, Category, StageCode, FileNameSplitter);
+        }
+        
+        public System.Threading.Tasks.Task<string> GetAISImageFileNameSplitAsync(string UnitSerialNumber, string Category, string StageCode, string FileNameSplitter) {
+            return base.Channel.GetAISImageFileNameSplitAsync(UnitSerialNumber, Category, StageCode, FileNameSplitter);
+        }
+        
+        public Tiering.ServiceReference.clsMOIDValue GetIDValueByMO(string MO, string StageCode, int IDType) {
+            return base.Channel.GetIDValueByMO(MO, StageCode, IDType);
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.clsMOIDValue> GetIDValueByMOAsync(string MO, string StageCode, int IDType) {
+            return base.Channel.GetIDValueByMOAsync(MO, StageCode, IDType);
+        }
+        
+        public string GetICPN(string UnitSerialNumber, string StageCode, string Location) {
+            return base.Channel.GetICPN(UnitSerialNumber, StageCode, Location);
+        }
+        
+        public System.Threading.Tasks.Task<string> GetICPNAsync(string UnitSerialNumber, string StageCode, string Location) {
+            return base.Channel.GetICPNAsync(UnitSerialNumber, StageCode, Location);
+        }
+        
+        public Tiering.ServiceReference.clsEngravingInfo GetEngravingInfo(string UnitSerialNumber, string StageCode) {
+            return base.Channel.GetEngravingInfo(UnitSerialNumber, StageCode);
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.clsEngravingInfo> GetEngravingInfoAsync(string UnitSerialNumber, string StageCode) {
+            return base.Channel.GetEngravingInfoAsync(UnitSerialNumber, StageCode);
+        }
+        
+        public string GetMacSecurityKey(string MAC, string StageCode) {
+            return base.Channel.GetMacSecurityKey(MAC, StageCode);
+        }
+        
+        public System.Threading.Tasks.Task<string> GetMacSecurityKeyAsync(string MAC, string StageCode) {
+            return base.Channel.GetMacSecurityKeyAsync(MAC, StageCode);
+        }
+        
+        public string UploadRendyResult(string UnitSerialNumber, string StageCode, string Workstation, string Name, string SubName, string MinValue, string MaxValue, string MeasuredValue, string Unit, string UserID, bool Pass) {
+            return base.Channel.UploadRendyResult(UnitSerialNumber, StageCode, Workstation, Name, SubName, MinValue, MaxValue, MeasuredValue, Unit, UserID, Pass);
+        }
+        
+        public System.Threading.Tasks.Task<string> UploadRendyResultAsync(string UnitSerialNumber, string StageCode, string Workstation, string Name, string SubName, string MinValue, string MaxValue, string MeasuredValue, string Unit, string UserID, bool Pass) {
+            return base.Channel.UploadRendyResultAsync(UnitSerialNumber, StageCode, Workstation, Name, SubName, MinValue, MaxValue, MeasuredValue, Unit, UserID, Pass);
+        }
+        
+        public string UploadRendyAntiTheftCCID(string UnitSerialNumber, string StageCode, string Workstation, string ProductSerialNumber, string AntiTheftCode, string CCID, string UserID) {
+            return base.Channel.UploadRendyAntiTheftCCID(UnitSerialNumber, StageCode, Workstation, ProductSerialNumber, AntiTheftCode, CCID, UserID);
+        }
+        
+        public System.Threading.Tasks.Task<string> UploadRendyAntiTheftCCIDAsync(string UnitSerialNumber, string StageCode, string Workstation, string ProductSerialNumber, string AntiTheftCode, string CCID, string UserID) {
+            return base.Channel.UploadRendyAntiTheftCCIDAsync(UnitSerialNumber, StageCode, Workstation, ProductSerialNumber, AntiTheftCode, CCID, UserID);
+        }
+        
+        public string UploadTpsUpnInfo(string UnitPartNumber, string StageCode, string InfoName, string InfoValue) {
+            return base.Channel.UploadTpsUpnInfo(UnitPartNumber, StageCode, InfoName, InfoValue);
+        }
+        
+        public System.Threading.Tasks.Task<string> UploadTpsUpnInfoAsync(string UnitPartNumber, string StageCode, string InfoName, string InfoValue) {
+            return base.Channel.UploadTpsUpnInfoAsync(UnitPartNumber, StageCode, InfoName, InfoValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.GetTeNotReadyMoListResponse Tiering.ServiceReference.WebServiceSoap.GetTeNotReadyMoList(Tiering.ServiceReference.GetTeNotReadyMoListRequest request) {
+            return base.Channel.GetTeNotReadyMoList(request);
+        }
+        
+        public string GetTeNotReadyMoList(string StageCode, ref string[] MOs) {
+            Tiering.ServiceReference.GetTeNotReadyMoListRequest inValue = new Tiering.ServiceReference.GetTeNotReadyMoListRequest();
+            inValue.StageCode = StageCode;
+            inValue.MOs = MOs;
+            Tiering.ServiceReference.GetTeNotReadyMoListResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetTeNotReadyMoList(inValue);
+            MOs = retVal.MOs;
+            return retVal.GetTeNotReadyMoListResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetTeNotReadyMoListResponse> GetTeNotReadyMoListAsync(Tiering.ServiceReference.GetTeNotReadyMoListRequest request) {
+            return base.Channel.GetTeNotReadyMoListAsync(request);
+        }
+        
+        public string UpdateTeReadyFlagByMo(string MO, string StageCode, string TeProgramFlag) {
+            return base.Channel.UpdateTeReadyFlagByMo(MO, StageCode, TeProgramFlag);
+        }
+        
+        public System.Threading.Tasks.Task<string> UpdateTeReadyFlagByMoAsync(string MO, string StageCode, string TeProgramFlag) {
+            return base.Channel.UpdateTeReadyFlagByMoAsync(MO, StageCode, TeProgramFlag);
+        }
+        
+        public string GetMoInfoByMo(string MO, string StageCode, string InfoName) {
+            return base.Channel.GetMoInfoByMo(MO, StageCode, InfoName);
+        }
+        
+        public System.Threading.Tasks.Task<string> GetMoInfoByMoAsync(string MO, string StageCode, string InfoName) {
+            return base.Channel.GetMoInfoByMoAsync(MO, StageCode, InfoName);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.GetMOItemByMoResponse Tiering.ServiceReference.WebServiceSoap.GetMOItemByMo(Tiering.ServiceReference.GetMOItemByMoRequest request) {
+            return base.Channel.GetMOItemByMo(request);
+        }
+        
+        public string GetMOItemByMo(string MO, string StageCode, string Category, ref Tiering.ServiceReference.clsMOItem1[] MOItems) {
+            Tiering.ServiceReference.GetMOItemByMoRequest inValue = new Tiering.ServiceReference.GetMOItemByMoRequest();
+            inValue.MO = MO;
+            inValue.StageCode = StageCode;
+            inValue.Category = Category;
+            inValue.MOItems = MOItems;
+            Tiering.ServiceReference.GetMOItemByMoResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetMOItemByMo(inValue);
+            MOItems = retVal.MOItems;
+            return retVal.GetMOItemByMoResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetMOItemByMoResponse> GetMOItemByMoAsync(Tiering.ServiceReference.GetMOItemByMoRequest request) {
+            return base.Channel.GetMOItemByMoAsync(request);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        Tiering.ServiceReference.GetTVKeyResponse Tiering.ServiceReference.WebServiceSoap.GetTVKey(Tiering.ServiceReference.GetTVKeyRequest request) {
+            return base.Channel.GetTVKey(request);
+        }
+        
+        public string GetTVKey(string UnitSerialNumber, string StageCode, ref Tiering.ServiceReference.clsTVKeyData clsTVKeyData) {
+            Tiering.ServiceReference.GetTVKeyRequest inValue = new Tiering.ServiceReference.GetTVKeyRequest();
+            inValue.UnitSerialNumber = UnitSerialNumber;
+            inValue.StageCode = StageCode;
+            inValue.clsTVKeyData = clsTVKeyData;
+            Tiering.ServiceReference.GetTVKeyResponse retVal = ((Tiering.ServiceReference.WebServiceSoap)(this)).GetTVKey(inValue);
+            clsTVKeyData = retVal.clsTVKeyData;
+            return retVal.GetTVKeyResult;
+        }
+        
+        public System.Threading.Tasks.Task<Tiering.ServiceReference.GetTVKeyResponse> GetTVKeyAsync(Tiering.ServiceReference.GetTVKeyRequest request) {
+            return base.Channel.GetTVKeyAsync(request);
+        }
+        
+        public string UploadTVKey(string UnitSerialNumber, string StageCode, string WorkStation, Tiering.ServiceReference.clsTVKeyItem[] TVKeyItems, bool UniqueCheckFlag) {
+            return base.Channel.UploadTVKey(UnitSerialNumber, StageCode, WorkStation, TVKeyItems, UniqueCheckFlag);
+        }
+        
+        public System.Threading.Tasks.Task<string> UploadTVKeyAsync(string UnitSerialNumber, string StageCode, string WorkStation, Tiering.ServiceReference.clsTVKeyItem[] TVKeyItems, bool UniqueCheckFlag) {
+            return base.Channel.UploadTVKeyAsync(UnitSerialNumber, StageCode, WorkStation, TVKeyItems, UniqueCheckFlag);
         }
     }
 }

@@ -82,6 +82,11 @@
             this.backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
             this.button6 = new System.Windows.Forms.Button();
             this.lab_ShowError = new System.Windows.Forms.Label();
+            this.button8 = new System.Windows.Forms.Button();
+            this.button9 = new System.Windows.Forms.Button();
+            this.button10 = new System.Windows.Forms.Button();
+            this.button11 = new System.Windows.Forms.Button();
+            this.button12 = new System.Windows.Forms.Button();
             this.groupBox1.SuspendLayout();
             this.groupBox3.SuspendLayout();
             this.groupBox4.SuspendLayout();
@@ -96,11 +101,11 @@
             // 
             this.TB_Log.BackColor = System.Drawing.SystemColors.ControlLight;
             this.TB_Log.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.TB_Log.Location = new System.Drawing.Point(237, 259);
+            this.TB_Log.Location = new System.Drawing.Point(290, 259);
             this.TB_Log.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
             this.TB_Log.Name = "TB_Log";
             this.TB_Log.ReadOnly = true;
-            this.TB_Log.Size = new System.Drawing.Size(469, 259);
+            this.TB_Log.Size = new System.Drawing.Size(504, 259);
             this.TB_Log.TabIndex = 1;
             this.TB_Log.Text = "";
             // 
@@ -112,16 +117,20 @@
             this.button1.Location = new System.Drawing.Point(6, 28);
             this.button1.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(100, 30);
+            this.button1.Size = new System.Drawing.Size(86, 30);
             this.button1.TabIndex = 2;
             this.button1.Text = "1号发车";
             this.button1.UseVisualStyleBackColor = true;
             this.button1.Click += new System.EventHandler(this.Button1_Click);
-            this.button1.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button1_MouseDown);
             // 
             // groupBox1
             // 
             this.groupBox1.BackColor = System.Drawing.Color.Transparent;
+            this.groupBox1.Controls.Add(this.button12);
+            this.groupBox1.Controls.Add(this.button11);
+            this.groupBox1.Controls.Add(this.button10);
+            this.groupBox1.Controls.Add(this.button9);
+            this.groupBox1.Controls.Add(this.button8);
             this.groupBox1.Controls.Add(this.button7);
             this.groupBox1.Controls.Add(this.button17);
             this.groupBox1.Controls.Add(this.button3);
@@ -142,7 +151,7 @@
             this.groupBox1.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
             this.groupBox1.Name = "groupBox1";
             this.groupBox1.Padding = new System.Windows.Forms.Padding(3, 1, 3, 1);
-            this.groupBox1.Size = new System.Drawing.Size(220, 405);
+            this.groupBox1.Size = new System.Drawing.Size(276, 405);
             this.groupBox1.TabIndex = 3;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "手动操作";
@@ -158,7 +167,7 @@
             this.button7.Location = new System.Drawing.Point(9, 240);
             this.button7.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
             this.button7.Name = "button7";
-            this.button7.Size = new System.Drawing.Size(205, 41);
+            this.button7.Size = new System.Drawing.Size(260, 41);
             this.button7.TabIndex = 23;
             this.button7.Text = "OOB计数清空";
             this.button7.UseVisualStyleBackColor = false;
@@ -169,10 +178,10 @@
             this.button17.FlatAppearance.BorderSize = 0;
             this.button17.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button17.ForeColor = System.Drawing.Color.Black;
-            this.button17.Location = new System.Drawing.Point(114, 114);
+            this.button17.Location = new System.Drawing.Point(188, 112);
             this.button17.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
             this.button17.Name = "button17";
-            this.button17.Size = new System.Drawing.Size(100, 30);
+            this.button17.Size = new System.Drawing.Size(81, 30);
             this.button17.TabIndex = 22;
             this.button17.Text = "3补货架";
             this.button17.UseVisualStyleBackColor = true;
@@ -186,12 +195,11 @@
             this.button3.Location = new System.Drawing.Point(6, 112);
             this.button3.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
             this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(100, 30);
+            this.button3.Size = new System.Drawing.Size(86, 30);
             this.button3.TabIndex = 21;
             this.button3.Text = "3号发车";
             this.button3.UseVisualStyleBackColor = true;
             this.button3.Click += new System.EventHandler(this.button3_Click_2);
-            this.button3.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button1_MouseDown);
             // 
             // button5
             // 
@@ -201,7 +209,7 @@
             this.button5.Location = new System.Drawing.Point(6, 196);
             this.button5.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
             this.button5.Name = "button5";
-            this.button5.Size = new System.Drawing.Size(100, 30);
+            this.button5.Size = new System.Drawing.Size(86, 30);
             this.button5.TabIndex = 2;
             this.button5.Text = "5号发车";
             this.button5.UseVisualStyleBackColor = true;
@@ -216,12 +224,11 @@
             this.button4.Location = new System.Drawing.Point(6, 154);
             this.button4.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
             this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(100, 30);
+            this.button4.Size = new System.Drawing.Size(86, 30);
             this.button4.TabIndex = 2;
             this.button4.Text = "4号发车";
             this.button4.UseVisualStyleBackColor = true;
             this.button4.Click += new System.EventHandler(this.button4_Click);
-            this.button4.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button1_MouseDown);
             // 
             // button2
             // 
@@ -231,12 +238,11 @@
             this.button2.Location = new System.Drawing.Point(6, 70);
             this.button2.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
             this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(100, 30);
+            this.button2.Size = new System.Drawing.Size(86, 30);
             this.button2.TabIndex = 2;
             this.button2.Text = "2号发车";
             this.button2.UseVisualStyleBackColor = true;
             this.button2.Click += new System.EventHandler(this.button2_Click);
-            this.button2.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button1_MouseDown);
             // 
             // help
             // 
@@ -248,7 +254,7 @@
             this.help.Location = new System.Drawing.Point(9, 356);
             this.help.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
             this.help.Name = "help";
-            this.help.Size = new System.Drawing.Size(97, 41);
+            this.help.Size = new System.Drawing.Size(125, 41);
             this.help.TabIndex = 20;
             this.help.Text = "帮助";
             this.help.UseVisualStyleBackColor = false;
@@ -263,7 +269,7 @@
             this.clear.Location = new System.Drawing.Point(4, 289);
             this.clear.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
             this.clear.Name = "clear";
-            this.clear.Size = new System.Drawing.Size(211, 56);
+            this.clear.Size = new System.Drawing.Size(265, 56);
             this.clear.TabIndex = 2;
             this.clear.Text = "清空数据";
             this.clear.UseVisualStyleBackColor = false;
@@ -274,10 +280,10 @@
             this.btn5_BackDesk.FlatAppearance.BorderSize = 0;
             this.btn5_BackDesk.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn5_BackDesk.ForeColor = System.Drawing.Color.Black;
-            this.btn5_BackDesk.Location = new System.Drawing.Point(114, 196);
+            this.btn5_BackDesk.Location = new System.Drawing.Point(188, 196);
             this.btn5_BackDesk.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
             this.btn5_BackDesk.Name = "btn5_BackDesk";
-            this.btn5_BackDesk.Size = new System.Drawing.Size(100, 30);
+            this.btn5_BackDesk.Size = new System.Drawing.Size(81, 30);
             this.btn5_BackDesk.TabIndex = 2;
             this.btn5_BackDesk.Text = "5补货架";
             this.btn5_BackDesk.UseVisualStyleBackColor = true;
@@ -288,10 +294,10 @@
             this.btn4_BackDesk.FlatAppearance.BorderSize = 0;
             this.btn4_BackDesk.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn4_BackDesk.ForeColor = System.Drawing.Color.Black;
-            this.btn4_BackDesk.Location = new System.Drawing.Point(114, 154);
+            this.btn4_BackDesk.Location = new System.Drawing.Point(188, 153);
             this.btn4_BackDesk.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
             this.btn4_BackDesk.Name = "btn4_BackDesk";
-            this.btn4_BackDesk.Size = new System.Drawing.Size(100, 30);
+            this.btn4_BackDesk.Size = new System.Drawing.Size(81, 30);
             this.btn4_BackDesk.TabIndex = 2;
             this.btn4_BackDesk.Text = "4补货架";
             this.btn4_BackDesk.UseVisualStyleBackColor = true;
@@ -302,10 +308,10 @@
             this.btn2_BackDesk.FlatAppearance.BorderSize = 0;
             this.btn2_BackDesk.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn2_BackDesk.ForeColor = System.Drawing.Color.Black;
-            this.btn2_BackDesk.Location = new System.Drawing.Point(114, 70);
+            this.btn2_BackDesk.Location = new System.Drawing.Point(188, 70);
             this.btn2_BackDesk.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
             this.btn2_BackDesk.Name = "btn2_BackDesk";
-            this.btn2_BackDesk.Size = new System.Drawing.Size(100, 30);
+            this.btn2_BackDesk.Size = new System.Drawing.Size(81, 30);
             this.btn2_BackDesk.TabIndex = 2;
             this.btn2_BackDesk.Text = "2补货架";
             this.btn2_BackDesk.UseVisualStyleBackColor = true;
@@ -316,10 +322,10 @@
             this.btn1_BackDesk.FlatAppearance.BorderSize = 0;
             this.btn1_BackDesk.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn1_BackDesk.ForeColor = System.Drawing.Color.Black;
-            this.btn1_BackDesk.Location = new System.Drawing.Point(114, 28);
+            this.btn1_BackDesk.Location = new System.Drawing.Point(188, 28);
             this.btn1_BackDesk.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
             this.btn1_BackDesk.Name = "btn1_BackDesk";
-            this.btn1_BackDesk.Size = new System.Drawing.Size(100, 30);
+            this.btn1_BackDesk.Size = new System.Drawing.Size(81, 30);
             this.btn1_BackDesk.TabIndex = 2;
             this.btn1_BackDesk.Text = "1补货架";
             this.btn1_BackDesk.UseVisualStyleBackColor = true;
@@ -332,10 +338,10 @@
             this.setting.FlatAppearance.BorderSize = 0;
             this.setting.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.setting.ForeColor = System.Drawing.Color.Black;
-            this.setting.Location = new System.Drawing.Point(114, 356);
+            this.setting.Location = new System.Drawing.Point(140, 356);
             this.setting.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
             this.setting.Name = "setting";
-            this.setting.Size = new System.Drawing.Size(100, 41);
+            this.setting.Size = new System.Drawing.Size(129, 41);
             this.setting.TabIndex = 20;
             this.setting.Text = "设置";
             this.setting.UseVisualStyleBackColor = false;
@@ -512,11 +518,11 @@
             // 
             this.groupBox4.Controls.Add(this.listBox_Codes);
             this.groupBox4.Font = new System.Drawing.Font("微软雅黑", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.groupBox4.Location = new System.Drawing.Point(716, 60);
+            this.groupBox4.Location = new System.Drawing.Point(801, 60);
             this.groupBox4.Margin = new System.Windows.Forms.Padding(4);
             this.groupBox4.Name = "groupBox4";
             this.groupBox4.Padding = new System.Windows.Forms.Padding(4);
-            this.groupBox4.Size = new System.Drawing.Size(300, 174);
+            this.groupBox4.Size = new System.Drawing.Size(215, 174);
             this.groupBox4.TabIndex = 31;
             this.groupBox4.TabStop = false;
             this.groupBox4.Text = "称重机扫条码";
@@ -530,7 +536,7 @@
             this.listBox_Codes.Location = new System.Drawing.Point(4, 20);
             this.listBox_Codes.Margin = new System.Windows.Forms.Padding(4);
             this.listBox_Codes.Name = "listBox_Codes";
-            this.listBox_Codes.Size = new System.Drawing.Size(292, 150);
+            this.listBox_Codes.Size = new System.Drawing.Size(207, 150);
             this.listBox_Codes.TabIndex = 0;
             // 
             // contextMenuStrip1
@@ -553,11 +559,11 @@
             this.AGVTextBox.BackColor = System.Drawing.SystemColors.ControlLight;
             this.AGVTextBox.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.AGVTextBox.ForeColor = System.Drawing.Color.Black;
-            this.AGVTextBox.Location = new System.Drawing.Point(237, 70);
+            this.AGVTextBox.Location = new System.Drawing.Point(291, 70);
             this.AGVTextBox.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
             this.AGVTextBox.Name = "AGVTextBox";
             this.AGVTextBox.ReadOnly = true;
-            this.AGVTextBox.Size = new System.Drawing.Size(469, 152);
+            this.AGVTextBox.Size = new System.Drawing.Size(503, 152);
             this.AGVTextBox.TabIndex = 33;
             this.AGVTextBox.Text = "";
             // 
@@ -565,7 +571,7 @@
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("微軟正黑體", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
-            this.label1.Location = new System.Drawing.Point(241, 43);
+            this.label1.Location = new System.Drawing.Point(291, 45);
             this.label1.Margin = new System.Windows.Forms.Padding(1, 0, 1, 0);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(65, 18);
@@ -576,7 +582,7 @@
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("微軟正黑體", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
-            this.label2.Location = new System.Drawing.Point(241, 237);
+            this.label2.Location = new System.Drawing.Point(288, 233);
             this.label2.Margin = new System.Windows.Forms.Padding(1, 0, 1, 0);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(36, 18);
@@ -612,11 +618,11 @@
             // 
             this.groupBox5.Controls.Add(this.listBox_OutBoxResult);
             this.groupBox5.Font = new System.Drawing.Font("微软雅黑", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.groupBox5.Location = new System.Drawing.Point(716, 305);
+            this.groupBox5.Location = new System.Drawing.Point(801, 308);
             this.groupBox5.Margin = new System.Windows.Forms.Padding(4);
             this.groupBox5.Name = "groupBox5";
             this.groupBox5.Padding = new System.Windows.Forms.Padding(4);
-            this.groupBox5.Size = new System.Drawing.Size(300, 168);
+            this.groupBox5.Size = new System.Drawing.Size(215, 168);
             this.groupBox5.TabIndex = 36;
             this.groupBox5.TabStop = false;
             this.groupBox5.Text = "外箱结果";
@@ -631,7 +637,7 @@
             this.listBox_OutBoxResult.Location = new System.Drawing.Point(4, 20);
             this.listBox_OutBoxResult.Margin = new System.Windows.Forms.Padding(4);
             this.listBox_OutBoxResult.Name = "listBox_OutBoxResult";
-            this.listBox_OutBoxResult.Size = new System.Drawing.Size(292, 144);
+            this.listBox_OutBoxResult.Size = new System.Drawing.Size(207, 144);
             this.listBox_OutBoxResult.TabIndex = 0;
             // 
             // contextMenuStrip2
@@ -652,10 +658,10 @@
             // btn_MDeleteSerialNumber
             // 
             this.btn_MDeleteSerialNumber.Font = new System.Drawing.Font("新宋体", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.btn_MDeleteSerialNumber.Location = new System.Drawing.Point(709, 247);
+            this.btn_MDeleteSerialNumber.Location = new System.Drawing.Point(805, 237);
             this.btn_MDeleteSerialNumber.Margin = new System.Windows.Forms.Padding(4);
             this.btn_MDeleteSerialNumber.Name = "btn_MDeleteSerialNumber";
-            this.btn_MDeleteSerialNumber.Size = new System.Drawing.Size(145, 29);
+            this.btn_MDeleteSerialNumber.Size = new System.Drawing.Size(207, 29);
             this.btn_MDeleteSerialNumber.TabIndex = 37;
             this.btn_MDeleteSerialNumber.Text = "手动删除所有条码";
             this.btn_MDeleteSerialNumber.UseVisualStyleBackColor = true;
@@ -664,7 +670,7 @@
             // btn_MDeleteOutBoxResult
             // 
             this.btn_MDeleteOutBoxResult.Font = new System.Drawing.Font("新宋体", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.btn_MDeleteOutBoxResult.Location = new System.Drawing.Point(716, 485);
+            this.btn_MDeleteOutBoxResult.Location = new System.Drawing.Point(845, 489);
             this.btn_MDeleteOutBoxResult.Margin = new System.Windows.Forms.Padding(4);
             this.btn_MDeleteOutBoxResult.Name = "btn_MDeleteOutBoxResult";
             this.btn_MDeleteOutBoxResult.Size = new System.Drawing.Size(171, 29);
@@ -698,10 +704,10 @@
             // button6
             // 
             this.button6.Font = new System.Drawing.Font("新宋体", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.button6.Location = new System.Drawing.Point(859, 248);
+            this.button6.Location = new System.Drawing.Point(805, 274);
             this.button6.Margin = new System.Windows.Forms.Padding(4);
             this.button6.Name = "button6";
-            this.button6.Size = new System.Drawing.Size(163, 29);
+            this.button6.Size = new System.Drawing.Size(209, 29);
             this.button6.TabIndex = 37;
             this.button6.Text = "手动删除第一个条码";
             this.button6.UseVisualStyleBackColor = true;
@@ -709,11 +715,81 @@
             // 
             // lab_ShowError
             // 
-            this.lab_ShowError.Location = new System.Drawing.Point(309, 226);
+            this.lab_ShowError.Location = new System.Drawing.Point(397, 226);
             this.lab_ShowError.Name = "lab_ShowError";
             this.lab_ShowError.Size = new System.Drawing.Size(397, 30);
             this.lab_ShowError.TabIndex = 39;
             this.lab_ShowError.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // button8
+            // 
+            this.button8.FlatAppearance.BorderSize = 0;
+            this.button8.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.button8.ForeColor = System.Drawing.Color.Black;
+            this.button8.Location = new System.Drawing.Point(98, 28);
+            this.button8.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
+            this.button8.Name = "button8";
+            this.button8.Size = new System.Drawing.Size(84, 30);
+            this.button8.TabIndex = 24;
+            this.button8.Text = "1号OOB";
+            this.button8.UseVisualStyleBackColor = true;
+            this.button8.Click += new System.EventHandler(this.button8_Click);
+            // 
+            // button9
+            // 
+            this.button9.FlatAppearance.BorderSize = 0;
+            this.button9.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.button9.ForeColor = System.Drawing.Color.Black;
+            this.button9.Location = new System.Drawing.Point(98, 70);
+            this.button9.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
+            this.button9.Name = "button9";
+            this.button9.Size = new System.Drawing.Size(84, 30);
+            this.button9.TabIndex = 25;
+            this.button9.Text = "2号OOB";
+            this.button9.UseVisualStyleBackColor = true;
+            this.button9.Click += new System.EventHandler(this.button9_Click);
+            // 
+            // button10
+            // 
+            this.button10.FlatAppearance.BorderSize = 0;
+            this.button10.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.button10.ForeColor = System.Drawing.Color.Black;
+            this.button10.Location = new System.Drawing.Point(98, 112);
+            this.button10.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
+            this.button10.Name = "button10";
+            this.button10.Size = new System.Drawing.Size(84, 30);
+            this.button10.TabIndex = 26;
+            this.button10.Text = "3号OOB";
+            this.button10.UseVisualStyleBackColor = true;
+            this.button10.Click += new System.EventHandler(this.button10_Click);
+            // 
+            // button11
+            // 
+            this.button11.FlatAppearance.BorderSize = 0;
+            this.button11.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.button11.ForeColor = System.Drawing.Color.Black;
+            this.button11.Location = new System.Drawing.Point(98, 154);
+            this.button11.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
+            this.button11.Name = "button11";
+            this.button11.Size = new System.Drawing.Size(84, 30);
+            this.button11.TabIndex = 27;
+            this.button11.Text = "4号OOB";
+            this.button11.UseVisualStyleBackColor = true;
+            this.button11.Click += new System.EventHandler(this.button11_Click);
+            // 
+            // button12
+            // 
+            this.button12.FlatAppearance.BorderSize = 0;
+            this.button12.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.button12.ForeColor = System.Drawing.Color.Black;
+            this.button12.Location = new System.Drawing.Point(98, 196);
+            this.button12.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
+            this.button12.Name = "button12";
+            this.button12.Size = new System.Drawing.Size(84, 30);
+            this.button12.TabIndex = 28;
+            this.button12.Text = "5号OOB";
+            this.button12.UseVisualStyleBackColor = true;
+            this.button12.Click += new System.EventHandler(this.button12_Click);
             // 
             // Tiering_Frm
             // 
@@ -816,6 +892,11 @@
         private System.Windows.Forms.Button button6;
         private System.Windows.Forms.Label lab_ShowError;
         private System.Windows.Forms.Button button7;
+        private System.Windows.Forms.Button button12;
+        private System.Windows.Forms.Button button11;
+        private System.Windows.Forms.Button button10;
+        private System.Windows.Forms.Button button9;
+        private System.Windows.Forms.Button button8;
     }
 }
 

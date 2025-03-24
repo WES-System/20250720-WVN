@@ -149,6 +149,7 @@ namespace Tiering
         //初始化类
         private static ModbusTcpNet busTcpClient = null;
         private List<string> SerialNumbers = new List<string>();
+        private List<string> OutBoxSerialNumbers = new List<string>();
         //private List<string> OutBoxSerialNumbers = new List<string>();
         /// <summary>
         /// 称重贴标条码队列集合
@@ -165,6 +166,7 @@ namespace Tiering
         //private List<string> outBoxInspectResults = new List<string>();
 
         #endregion
+
         public Tiering_Frm()
         {
             InitializeComponent();
@@ -252,9 +254,9 @@ namespace Tiering
             #endregion
             LogInit();                      //日志输出界面初始化
             _logger.Info("开始初始化");
-            SocketClientInit();
-            TCP_CommunicationInit();
-            RobotTCP_CommunicationInit();//TCP服务初始化
+            //SocketClientInit();
+            TCP_CommunicationInit();     // 条码 TCP服务初始化
+            RobotTCP_CommunicationInit();//UR TCP服务初始化
             TCP1_CommunicationInit();               //与UR和外箱检测机的TCP通讯
             #region 读取配置文件
             List<TieringXMLmodel> list = readXML();
@@ -281,6 +283,7 @@ namespace Tiering
             kstart5 = list[0].KStart5;
             model2 = list[0].AGVmodel2;
             txtvalue = list[0].Txtvalue;
+            oobmodel = list[0].AGVOOBmodel;
             //新增
             AA6 = IniHelper.INIGetStringValue(Global.gApplicationDirectory, Global.AGV, "TaskType1", "AA6");
             AA7 = IniHelper.INIGetStringValue(Global.gApplicationDirectory, Global.AGV, "TaskType2", "AA7");
@@ -288,11 +291,14 @@ namespace Tiering
 
             Global.TYPE = IniHelper.INIGetStringValue(Global.gApplicationDirectory, Global.AGV, "TYPE", "SITE");
             Global.ThreadTime = int.Parse(IniHelper.INIGetStringValue(Global.gApplicationDirectory, Global.Section, "RunTime", "1000"));
-            buttontxtchange();
+            //buttontxtchange();
             try
             {
                 connect_modbus();
-                Task.Run(() => { soapClient.Open(); soapClient.CheckRoute("1S20VK0019USPW038LYT", "SN"); FUNC_WHLCSRACK("1S20VK0019USPW038LYT"); });
+                Task.Run(() => { 
+                    soapClient.Open(); 
+                    soapClient.CheckRoute("SA00024CSAN0B5515002", "SN"); 
+                    FUNC_WHLCSRACK("SA00024CSAN0B5515002"); });
             }
             catch (Exception ex)
             {
@@ -362,12 +368,24 @@ namespace Tiering
                         listBox_Codes.BeginInvoke(new MethodInvoker(delegate { listBox_Codes.Items.Add(item); }));
                     }
                 }
+
+                if (listBox_OutBoxResult.Items.Count > 0)
+                {
+                    listBox_OutBoxResult.BeginInvoke(new MethodInvoker(delegate { listBox_OutBoxResult.Items.Clear(); }));
+                }
+                if (OutBoxSerialNumbers.Count > 0)
+                {
+                    foreach (var item in OutBoxSerialNumbers)
+                    {
+                        listBox_OutBoxResult.BeginInvoke(new MethodInvoker(delegate { listBox_OutBoxResult.Items.Add(item); }));
+                    }
+                }
             }
             catch (Exception ex)
             {
                 _logger.Error("SN更新错误：" + ex.Message);
             }
-            
+
         }
 
         private void RobotTCP_CommunicationInit()
@@ -756,7 +774,7 @@ namespace Tiering
                         {
                             SocketCom.SendData("#duqu#");//查询可用的台车位置
                             _logger.Info($"查询可用的空台车地码位置");
-                            Thread.Sleep(3000);
+                            //Thread.Sleep(3000);
 
                             //string[] code1 = new string[]
                             //{
@@ -785,7 +803,7 @@ namespace Tiering
                         {
                             SocketCom.SendData("#duqu#");//查询可用的台车位置
                             _logger.Info($"查询可用的空台车地码位置");
-                            Thread.Sleep(3000);
+                            //Thread.Sleep(3000);
                             //    string[] code2 = new string[]
                             //{
                             //    statecode,
@@ -812,7 +830,7 @@ namespace Tiering
                         {
                             SocketCom.SendData("#duqu#");//查询可用的台车位置
                             _logger.Info($"查询可用的空台车地码位置");
-                            Thread.Sleep(3000);
+                            //Thread.Sleep(3000);
                             //    string[] code3 = new string[]
                             //{
                             //    statecode,
@@ -839,7 +857,7 @@ namespace Tiering
                         {
                             SocketCom.SendData("#duqu#");//查询可用的台车位置
                             _logger.Info($"查询可用的空台车地码位置");
-                            Thread.Sleep(3000);
+                            //Thread.Sleep(3000);
                             //    string[] code4 = new string[]
                             //{
                             //    statecode,
@@ -867,7 +885,7 @@ namespace Tiering
                         {
                             SocketCom.SendData("#duqu#");//查询可用的台车位置
                             _logger.Info($"查询可用的空台车地码位置");
-                            Thread.Sleep(3000);
+                            //Thread.Sleep(3000);
                             //string[] code5 = new string[]
                             //{
                             //statecode,
@@ -900,6 +918,7 @@ namespace Tiering
                         break;
                     #endregion
 
+
                     #region 发送信号给UR
                     case "star":
 
@@ -928,11 +947,11 @@ namespace Tiering
                                 {
                                     _logger.Info("SN包含：" + item);
                                 }
-                                
+
                                 SNcompare = SerialNumbers.FirstOrDefault();
                                 SerialNumbers.Remove(SNcompare);
                                 boxLocation = FUNC_WHLCSRACK(SNcompare);
-                                
+
                             }
                             else if (SerialNumbers.Count > 4)
                             {
@@ -947,29 +966,41 @@ namespace Tiering
                             Thread.Sleep(100);
                             if (isUserOutBoxInspectResult)
                             {
-                                if (listBox_OutBoxResult.Items.Count > 0)
+                                if (OutBoxSerialNumbers.Count > 0)
                                 {
-                                    for (int i = 0; i < listBox_OutBoxResult.Items.Count; i++)
-                                    {
 
-                                        if (listBox_OutBoxResult.Items[i].ToString().Contains(SNcompare))
-                                        {
-                                            wxBoxResult = listBox_OutBoxResult.Items[i].ToString();
-                                            listBox_OutBoxResult.BeginInvoke(new Action(() => { listBox_OutBoxResult.Items.RemoveAt(i); }));
-                                        }
-                                    }
-                                    //wxBoxResult = listBox_OutBoxResult.Items[0].ToString();
-                                    //Task.Run(() => { UpdateListCode(listBox_OutBoxResult, false, null); });
-                                    if (wxBoxResult.Contains("WXOK-") && wxBoxResult.Contains(SNcompare))
+                                    if (OutBoxSerialNumbers.Contains(SNcompare))
                                     {
-                                        _logger.Info($"1.外箱结果OK2.码垛：{SNcompare}--外箱：{wxBoxResult}");
+                                        OutBoxSerialNumbers.Remove(SNcompare);
                                         outBoxResult = "OK";
                                     }
                                     else
                                     {
                                         outBoxResult = "NG";
-                                        _logger.Info($"1.外箱结果NG2.外箱条码和码垛条码不一致，码垛：{SNcompare}--外箱：{wxBoxResult}");
+                                        _logger.Info($"1.外箱结果NG，码垛：{SNcompare}");
                                     }
+
+                                    //for (int i = 0; i < listBox_OutBoxResult.Items.Count; i++)
+                                    //{
+
+                                    //    if (listBox_OutBoxResult.Items[i].ToString().Contains(SNcompare))
+                                    //    {
+                                    //        wxBoxResult = listBox_OutBoxResult.Items[i].ToString();
+                                    //        listBox_OutBoxResult.BeginInvoke(new Action(() => { listBox_OutBoxResult.Items.RemoveAt(i); }));
+                                    //    }
+                                    //}
+                                    //wxBoxResult = listBox_OutBoxResult.Items[0].ToString();
+                                    //Task.Run(() => { UpdateListCode(listBox_OutBoxResult, false, null); });
+                                    //if (wxBoxResult.Contains("WXOK-") && wxBoxResult.Contains(SNcompare))
+                                    //{
+                                    //    _logger.Info($"1.外箱结果OK2.码垛：{SNcompare}--外箱：{wxBoxResult}");
+                                    //    outBoxResult = "OK";
+                                    //}
+                                    //else
+                                    //{
+                                    //    outBoxResult = "NG";
+                                    //    _logger.Info($"1.外箱结果NG2.外箱条码和码垛条码不一致，码垛：{SNcompare}--外箱：{wxBoxResult}");
+                                    //}
                                 }
                                 else
                                 {
@@ -1014,12 +1045,14 @@ namespace Tiering
                 _logger.Error($"手臂传入信息格式错误" + e.Message);
             }
         }
+
         private void _robotServer_DisconnectEventHandler(LocalEndclient obj)
         {
             _logger.Info($"{obj.IP}:{obj.Port}断开连接。");
             listBox_CommunicationStatus.BeginInvoke(new Action(() => { listBox_CommunicationStatus.Items.Add($"{obj.IP}:{obj.Port} UR断开连接"); }));
             _robotEndclients.Remove(obj.IP);
         }
+
         private void _robotServer_ConnectEventHandler(LocalEndclient obj)
         {
             _logger.Info($"{obj.IP}:{obj.Port}连接成功。");
@@ -1065,9 +1098,9 @@ namespace Tiering
             bool Parseflag = int.TryParse(SeverPortstr, out _port);
             if (Parseflag != true)
             {
-                _logger.Error("配置ServerPort数据出错，请检查！");
+                _logger.Error("配置ServerPort5555数据出错，请检查！");
             }
-            _mServer = new TcpIpServer(_port, Encoding.Unicode);
+            _mServer = new TcpIpServer(_port, Encoding.UTF8);
             _mServer.ConnectEventHandler += mServer_ConnectEventHandler;        //客户端连接事件
             _mServer.DisconnectEventHandler += mServer_DisconnectEventHandler;  //客户端断开事件
             _mServer.ReceiveEventHandler += mServer_ReceiveHandler;             //接收到消息事件
@@ -1345,10 +1378,16 @@ namespace Tiering
 
                 if (isUserOutBoxInspectResult)
                 {
-                    if (MsgFromClient.Contains("-"))
+                    if (MsgFromClient.Contains("WXOK-"))
                     {
-                        //outBoxInspectResults.Add(MsgFromClient);
-                        UpdateListCode(listBox_OutBoxResult, true, MsgFromClient);
+                        string result = MsgFromClient.Split('-')[1];
+                        if (string.IsNullOrWhiteSpace(result))
+                        {
+                            OutBoxSerialNumbers.Add(result);
+                            _logger.Info($"接收到外箱结果：{MsgFromClient}");
+                            //outBoxInspectResults.Add(MsgFromClient);
+                            //UpdateListCode(listBox_OutBoxResult, true, MsgFromClient);
+                        }
                     }
                 }
 
@@ -1522,7 +1561,6 @@ namespace Tiering
                 _logger.Error($"机台的架位写入UR失败！");
                 _logger.Warn("请检查UR是否连接，或寄存器地址是否更改");
             }
-
             #endregion
 
 
@@ -1546,36 +1584,13 @@ namespace Tiering
             switch (login_Form.ShowDialog())
             {
                 case DialogResult.OK:
-                    if (button18.Text != "入库机台优先")
+                    List<TaskLocation> usercode2 = new List<TaskLocation>
                     {
-                        //    string[] usercode = new string[2]
-                        //    {
-                        //start1,
-                        //endOOB
-                        //    };
-                        List<TaskLocation> usercode = new List<TaskLocation>
-                        {
-                            new TaskLocation { seq = 0, type = Global.TYPE, code = start1 },
-                            new TaskLocation { seq = 1, type = Global.TYPE, code = endOOB }
-                        };
-                        CreateTask(start1 + "SD1", OOBType, usercode, 1, "x");
-                        A_logger.Error("手动发1号车，OOB机台");
-                    }
-                    else
-                    {
-                        //    string[] usercode2 = new string[2]
-                        //    {
-                        //start1,
-                        //"E9K"
-                        //    };
-                        List<TaskLocation> usercode2 = new List<TaskLocation>
-                        {
-                            new TaskLocation { seq = 0, type = Global.TYPE, code = start1 },
-                            new TaskLocation { seq = 1, type = Global.TYPE, code = end1 }
-                        };
-                        CreateTask(start1 + "SD1", AA6, usercode2, 1, "x");
-                        A_logger.Error("手动发1号车，入库机台");
-                    }
+                        new TaskLocation { seq = 0, type = Global.TYPE, code = start1 },
+                        new TaskLocation { seq = 1, type = Global.TYPE, code = end1 }
+                    };
+                    CreateTask(start1 + "SD1", AA6, usercode2, 1, "x");
+                    A_logger.Error("手动发1号车，入库机台");
                     break;
                 case DialogResult.No:
                     MessageBox.Show("密码错误！");
@@ -1588,42 +1603,14 @@ namespace Tiering
             DialogResult result = login.ShowDialog();
             if (result == DialogResult.OK)
             {
-                if (button18.Text != "入库机台优先")
-                {
-//                    string[] pushCode = new string[]
-//{
-//                    start2,
-//                    "E9K"
-//};
-                    List<TaskLocation> pushCode = new List<TaskLocation>
+
+                List<TaskLocation> pushCode = new List<TaskLocation>
                         {
                             new TaskLocation { seq = 0, type = Global.TYPE, code = start2 },
                             new TaskLocation { seq = 1, type = Global.TYPE, code = end1 }
                         };
-                    CreateTask(start1 + "SD2", AA6, pushCode, 2, "x");
-
-                    A_logger.Error("手动发2号车，OOB机台");
-                }
-                else
-                {
-                   // string[] pushCode = new string[]
-                   //{
-                   // start2,
-                   //     endOOB ,
-                   //};
-                    List<TaskLocation> pushCode = new List<TaskLocation>
-                        {
-                            new TaskLocation { seq = 0, type = Global.TYPE, code = start2 },
-                            new TaskLocation { seq = 1, type = Global.TYPE, code = end1 }
-                        };
-                    CreateTask(start1 + "SD2", AA6, pushCode, 2, "x");
-                    A_logger.Error("手动发2号车，入库机台");
-                }
-
-            }
-            else if (result == DialogResult.No)
-            {
-                MessageBox.Show("密码错误！");
+                CreateTask(start1 + "SD2", AA6, pushCode, 2, "x");
+                A_logger.Error("手动发2号车，入库机台");
             }
         }
 
@@ -1634,40 +1621,14 @@ namespace Tiering
             DialogResult result = login.ShowDialog();
             if (result == DialogResult.OK)
             {
-
-                if (button18.Text == "入库机台优先")
-                {
-                    //     string[] pushCode32 = new string[]
-                    //{
-
-                    //             start3,
-                    //              endOOB ,
-                    //};
-                    List<TaskLocation> pushCode32 = new List<TaskLocation>
-                        {
-                            new TaskLocation { seq = 0, type = Global.TYPE, code = start3 },
-                            new TaskLocation { seq = 1, type = Global.TYPE, code = endOOB }
-                        };
-                    CreateTask(start3 + "SD3", OOBType, pushCode32, 3, "OOB");
-                    statecode = kstart3;
-                    // _mServer1.SendString("Go #3 OK", _robotClient.mSocket);
-                    A_logger.Error("自动拉走OOB货架");
-                }
-                else
-                {
-                //    string[] pushCode = new string[]
-                //{
-                //            start3,
-                //            "E9K",
-                //};
-                    List<TaskLocation> pushCode = new List<TaskLocation>
+                List<TaskLocation> pushCode = new List<TaskLocation>
                         {
                             new TaskLocation { seq = 0, type = Global.TYPE, code = start3 },
                             new TaskLocation { seq = 1, type = Global.TYPE, code = end1 }
                         };
-                    CreateTask(start3 + "SD3", AA6, pushCode, 3, "x");
-                    A_logger.Error("手动发3号车，入库机台");
-                }
+                CreateTask(start3 + "SD3", AA6, pushCode, 3, "x");
+                A_logger.Error("手动发3号车，入库机台");
+
             }
             else if (result == DialogResult.No)
             {
@@ -1682,7 +1643,7 @@ namespace Tiering
             {
                 SocketCom.SendData("#duqu#");//查询可用的台车位置
                 _logger.Info($"查询可用的空台车地码位置");
-                Thread.Sleep(3000);
+                //Thread.Sleep(3000);
                 //    string[] backCode = new string[]
                 //{
                 //       statecode,
@@ -1708,36 +1669,15 @@ namespace Tiering
             DialogResult result = login.ShowDialog();
             if (result == DialogResult.OK)
             {
-                if (button18.Text == "入库机台优先")
-                {
-                    //        string[] pushCode = new string[]
-                    //{
-                    //        start4,
-                    //        "E9K",
-                    //};
-                    List<TaskLocation> pushCode = new List<TaskLocation>
+
+                List<TaskLocation> pushCode = new List<TaskLocation>
                         {
                             new TaskLocation { seq = 0, type = Global.TYPE, code = start4 },
                             new TaskLocation { seq = 1, type = Global.TYPE, code = end1 }
                         };
-                    CreateTask(start1 + "SD4", AA6, pushCode, 4, "x");
-                    A_logger.Error("手动发4号车，OOB机台");
-                }
-                else
-                {
-                   // string[] pushCode = new string[]
-                   //{
-                   // start4,
-                   //     endOOB ,
-                   //};
-                    List<TaskLocation> pushCode = new List<TaskLocation>
-                        {
-                            new TaskLocation { seq = 0, type = Global.TYPE, code = start4 },
-                            new TaskLocation { seq = 1, type = Global.TYPE, code = end1 }
-                        };
-                    CreateTask(start1 + "SD4", AA6, pushCode, 4, "x");
-                    A_logger.Error("手动发4号车，入库机台");
-                }
+                CreateTask(start1 + "SD4", AA6, pushCode, 4, "x");
+                A_logger.Error("手动发4号车，入库机台");
+
             }
             else if (result == DialogResult.No)
             {
@@ -1751,37 +1691,13 @@ namespace Tiering
             DialogResult result = login.ShowDialog();
             if (result == DialogResult.OK)
             {
-                if (button18.Text == "入库机台优先")
+                List<TaskLocation> pushCode = new List<TaskLocation>
                 {
-                    //string[] pushCode = new string[]
-                    //{
-                    //start5,
-                    //"E9K",
-                    //};
-                    List<TaskLocation> pushCode = new List<TaskLocation>
-                        {
-                            new TaskLocation { seq = 0, type = Global.TYPE, code = start5 },
-                            new TaskLocation { seq = 1, type = Global.TYPE, code = end1 }
-                        };
-                    CreateTask(start1 + "SD5", AA6, pushCode, 5, "x");
-                    A_logger.Error("手动发5号车，OOB机台");
-                }
-                else
-                {
-                    // string[] pushCode = new string[]
-                    //{
-                    // start5,
-                    //    endOOB ,
-                    //};
-                    List<TaskLocation> pushCode = new List<TaskLocation>
-                        {
-                            new TaskLocation { seq = 0, type = Global.TYPE, code = start5 },
-                            new TaskLocation { seq = 1, type = Global.TYPE, code = end1 }
-                        };
-                    CreateTask(start1 + "SD5", AA6, pushCode, 5, "x");
-                    A_logger.Error("手动发5号车,入库机台");
-                }
-
+                    new TaskLocation { seq = 0, type = Global.TYPE, code = start5 },
+                    new TaskLocation { seq = 1, type = Global.TYPE, code = end1 }
+                };
+                CreateTask(start1 + "SD5", AA6, pushCode, 5, "x");
+                A_logger.Error("手动发5号车，入库机台");
             }
             else if (result == DialogResult.No)
             {
@@ -1795,6 +1711,7 @@ namespace Tiering
             //produceSN.Clear();
             //usableCodes.Clear();
             SerialNumbers.Clear();
+            OutBoxSerialNumbers.Clear();
             //outBoxInspectResults.Clear();
             TB_Log.Text = null;
             AGVTextBox.Text = null;
@@ -2147,7 +2064,7 @@ namespace Tiering
             {
                 SocketCom.SendData("#duqu#");//查询可用的台车位置
                 _logger.Info($"查询可用的空台车地码位置");
-                Thread.Sleep(3000);
+                //Thread.Sleep(3000);
                 //string[] backCode = new string[]{
                 //    statecode,
                 //    start1,
@@ -2176,7 +2093,7 @@ namespace Tiering
             {
                 SocketCom.SendData("#duqu#");//查询可用的台车位置
                 _logger.Info($"查询可用的空台车地码位置");
-                Thread.Sleep(3000);
+                //Thread.Sleep(3000);
                 //    string[] backCode = new string[]
                 //{
                 //       statecode,
@@ -2233,7 +2150,7 @@ namespace Tiering
             {
                 SocketCom.SendData("#duqu#");//查询可用的台车位置
                 _logger.Info($"查询可用的空台车地码位置");
-                Thread.Sleep(3000);
+                //Thread.Sleep(3000);
                 //    string[] backCode = new string[]
                 //{
                 //      statecode,
@@ -2263,7 +2180,7 @@ namespace Tiering
             {
                 SocketCom.SendData("#duqu#");//查询可用的台车位置
                 _logger.Info($"查询可用的空台车地码位置");
-                Thread.Sleep(3000);
+                //Thread.Sleep(3000);
 
                 //    string[] backCode = new string[]
                 //{
@@ -2343,7 +2260,7 @@ namespace Tiering
             //DialogResult result = login.ShowDialog();
             //if (result == DialogResult.OK)
             //{
-                
+
             //}
             //else if (result == DialogResult.No)
             //{
@@ -2360,17 +2277,23 @@ namespace Tiering
 
         private void btn_MDeleteOutBoxResult_Click(object sender, EventArgs e)
         {
-            if (listBox_OutBoxResult.SelectedIndex >= 0)
+            //if (listBox_OutBoxResult.SelectedIndex >= 0)
+            //{
+            //    //outBoxInspectResults.RemoveAt(listBox_OutBoxResult.SelectedIndex);
+            //    listBox_OutBoxResult.BeginInvoke(new Action(() =>
+            //    {
+            //        listBox_OutBoxResult.Items.RemoveAt(listBox_OutBoxResult.SelectedIndex);
+            //    }));
+            //}
+            //else
+            //{
+            //    MessageBox.Show("选中外箱结果");
+            //}
+            if (OutBoxSerialNumbers.Count > 0)
             {
-                //outBoxInspectResults.RemoveAt(listBox_OutBoxResult.SelectedIndex);
-                listBox_OutBoxResult.BeginInvoke(new Action(() =>
-                {
-                    listBox_OutBoxResult.Items.RemoveAt(listBox_OutBoxResult.SelectedIndex);
-                }));
-            }
-            else
-            {
-                MessageBox.Show("选中外箱结果");
+                OutBoxSerialNumbers.Clear();
+                listBox_OutBoxResult.BeginInvoke(new MethodInvoker(delegate { listBox_OutBoxResult.Items.Clear(); }));
+                _logger.Info("手动删除所有外箱结果SN");
             }
         }
 
@@ -2468,7 +2391,7 @@ namespace Tiering
             try
             {
                 Login_Form login_Form = new Login_Form();
-                if (login_Form.ShowDialog()==DialogResult.OK)
+                if (login_Form.ShowDialog() == DialogResult.OK)
                 {
                     busTcpClient.ConnectServer();
                     OperateResult operateResult = busTcpClient.WriteOneRegister("240", 1);
@@ -2479,7 +2402,7 @@ namespace Tiering
                 {
                     MessageBox.Show("密码错误");
                 }
-                
+
             }
             catch (Exception ex)
             {
@@ -2489,10 +2412,9 @@ namespace Tiering
 
         private void button1_MouseDown(object sender, MouseEventArgs e)
         {
-
-            if (e.Button==MouseButtons.Right)
+            if (e.Button == MouseButtons.Right)
             {
-                if (new Login_Form().ShowDialog()==DialogResult.OK)
+                if (new Login_Form().ShowDialog() == DialogResult.OK)
                 {
                     Button btn = sender as Button;
                     if (btn.Name == "button1")
@@ -2551,7 +2473,108 @@ namespace Tiering
                         }
                     }
                 }
-                
+
+            }
+        }
+
+        private void button8_Click(object sender, EventArgs e)
+        {
+            Login_Form login_Form = new Login_Form();
+            switch (login_Form.ShowDialog())
+            {
+                case DialogResult.OK:
+
+                    List<TaskLocation> usercode = new List<TaskLocation>
+                    {
+                        new TaskLocation { seq = 0, type = Global.TYPE, code = start1 },
+                        new TaskLocation { seq = 1, type = Global.TYPE, code = endOOB }
+                    };
+                    CreateTask(start1 + "SD1", OOBType, usercode, 1, "x");
+                    A_logger.Error("手动发1号车，OOB机台");
+                    break;
+                case DialogResult.No:
+                    MessageBox.Show("密码错误！");
+                    break;
+            }
+        }
+
+        private void button9_Click(object sender, EventArgs e)
+        {
+            Login_Form login_Form = new Login_Form();
+            switch (login_Form.ShowDialog())
+            {
+                case DialogResult.OK:
+                    List<TaskLocation> pushCode = new List<TaskLocation>
+                        {
+                            new TaskLocation { seq = 0, type = Global.TYPE, code = start2 },
+                            new TaskLocation { seq = 1, type = Global.TYPE, code = endOOB }
+                        };
+                    CreateTask(start1 + "SD2", OOBType, pushCode, 2, "x");
+                    A_logger.Error("手动发2号车，OOB机台");
+                    break;
+                case DialogResult.No:
+                    MessageBox.Show("密码错误！");
+                    break;
+            }
+        }
+
+        private void button10_Click(object sender, EventArgs e)
+        {
+            Login_Form login_Form = new Login_Form();
+            switch (login_Form.ShowDialog())
+            {
+                case DialogResult.OK:
+                    List<TaskLocation> pushCode = new List<TaskLocation>
+                        {
+                            new TaskLocation { seq = 0, type = Global.TYPE, code = start3 },
+                            new TaskLocation { seq = 1, type = Global.TYPE, code = endOOB }
+                        };
+                    CreateTask(start1 + "SD3", OOBType, pushCode, 3, "x");
+                    A_logger.Error("手动发3号车，OOB机台");
+                    break;
+                case DialogResult.No:
+                    MessageBox.Show("密码错误！");
+                    break;
+            }
+        }
+
+        private void button11_Click(object sender, EventArgs e)
+        {
+            Login_Form login_Form = new Login_Form();
+            switch (login_Form.ShowDialog())
+            {
+                case DialogResult.OK:
+                    List<TaskLocation> pushCode = new List<TaskLocation>
+                        {
+                            new TaskLocation { seq = 0, type = Global.TYPE, code = start4 },
+                            new TaskLocation { seq = 1, type = Global.TYPE, code = endOOB }
+                        };
+                    CreateTask(start1 + "SD4", OOBType, pushCode, 4, "x");
+                    A_logger.Error("手动发4号车，OOB机台");
+                    break;
+                case DialogResult.No:
+                    MessageBox.Show("密码错误！");
+                    break;
+            }
+        }
+
+        private void button12_Click(object sender, EventArgs e)
+        {
+            Login_Form login_Form = new Login_Form();
+            switch (login_Form.ShowDialog())
+            {
+                case DialogResult.OK:
+                    List<TaskLocation> pushCode = new List<TaskLocation>
+                        {
+                            new TaskLocation { seq = 0, type = Global.TYPE, code = start5 },
+                            new TaskLocation { seq = 1, type = Global.TYPE, code = endOOB }
+                        };
+                    CreateTask(start1 + "SD5", OOBType, pushCode, 5, "x");
+                    A_logger.Error("手动发5号车，OOB机台");
+                    break;
+                case DialogResult.No:
+                    MessageBox.Show("密码错误！");
+                    break;
             }
         }
     }

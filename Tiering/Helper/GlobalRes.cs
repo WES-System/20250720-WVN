@@ -137,6 +137,7 @@ namespace Tiering
             }
             return str;
         }
+
         public static async Task<string> GetAgvStatus(MapInfo taskInfo, TcpIpServer Server, LocalEndclient Endclient)
         {
             if (_httpMethod == null)
@@ -193,7 +194,7 @@ namespace Tiering
             _urlCancelTask = "/cencelTask";
             _urlGetAdress = "/syncMapDatas";
             _httpMethod = "https://";
-            _masterSeverIP = "10.60.209.74:443";
+            _masterSeverIP = "10.60.240.184:443";
             _masterUrl = "/rcs/rtas/api/robot/controller";
             _urlQueryTaskStatus = "/queryTaskStatus";
             _urlGetAgvStatus = "/queryAgvStatus";
